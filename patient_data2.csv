@@ -1,0 +1,2001 @@
+PatientID,Age,Gender,State,Tenure_Months,Specialty,Insurance_Type,Visits_Last_Year,Missed_Appointments,Days_Since_Last_Visit,Last_Interaction_Date,Overall_Satisfaction,Wait_Time_Satisfaction,Staff_Satisfaction,Provider_Rating,Avg_Out_Of_Pocket_Cost,Billing_Issues,Portal_Usage,Referrals_Made,Distance_To_Facility_Miles,Churned
+Autre,41,Female,PA,62,Pediatrics,Medicaid,1,0,564,Autre,3.5,4.9,3.8,4.2,306,0,0,3,21.4,1
+Autre,43,Female,GA,44,Internal Medicine,Self-Pay,7,4,254,Autre,2.6,3.1,4.7,4.3,1851,0,0,0,47.6,1
+Autre,21,Male,MI,120,Internal Medicine,Medicaid,15,5,89,Autre,1.6,4.4,2.1,4.7,391,0,0,2,7.1,0
+Autre,65,Male,FL,118,General Practice,Private,10,3,135,Autre,2.6,4.3,4.3,4.9,808,0,0,0,11.6,1
+Autre,18,Female,CA,70,Cardiology,Medicaid,5,4,696,Autre,2.2,4.0,4.1,4.4,866,0,0,0,10.3,1
+Autre,65,Male,MI,82,Orthopedics,Self-Pay,15,1,629,Autre,1.7,4.9,2.3,4.6,1548,0,0,1,5.6,0
+Autre,82,Female,FL,56,Pediatrics,Medicare,10,1,520,Autre,2.9,4.7,3.2,4.5,423,0,0,2,15.8,1
+Autre,66,Male,MI,22,General Practice,Private,7,0,178,Autre,2.7,4.7,2.3,4.0,1771,0,0,1,32.1,1
+Autre,18,Female,FL,39,Orthopedics,Medicare,5,4,492,Autre,2.9,2.2,2.9,3.3,122,0,0,2,37.7,1
+Autre,47,Male,NY,15,Internal Medicine,Self-Pay,2,2,298,Autre,4.4,1.5,2.2,4.2,1685,0,0,2,12.9,0
+Autre,75,Male,TX,53,Neurology,Private,14,3,530,Autre,2.0,3.3,2.1,3.6,770,0,0,3,47.7,0
+Autre,69,Female,NY,98,Family Medicine,Self-Pay,5,5,152,Autre,3.4,4.9,2.8,3.6,962,0,0,0,7.2,0
+Autre,47,Male,MI,25,Family Medicine,Private,12,3,457,Autre,3.7,2.5,2.3,3.6,265,0,0,0,22.0,1
+Autre,28,Male,MI,72,Orthopedics,Medicaid,12,0,640,Autre,2.7,3.4,3.0,3.0,493,0,0,1,45.1,1
+Autre,20,Male,MI,40,Orthopedics,Self-Pay,8,4,535,Autre,2.3,1.7,2.7,4.6,1164,0,0,0,30.8,1
+Autre,58,Male,TX,84,Orthopedics,Private,2,2,289,Autre,2.2,2.1,3.9,4.9,874,0,0,2,15.4,1
+Autre,47,Female,OH,62,Neurology,Medicare,15,0,227,Autre,2.4,3.5,3.4,3.3,120,0,0,2,6.5,0
+Autre,18,Male,PA,73,Family Medicine,Medicaid,6,5,282,Autre,4.4,3.8,2.7,3.9,1434,0,0,3,36.8,1
+Autre,38,Male,CA,98,Cardiology,Self-Pay,4,1,25,Autre,2.0,3.5,4.2,4.5,1030,0,0,2,23.5,0
+Autre,82,Female,IL,63,Internal Medicine,Self-Pay,9,1,525,Autre,4.2,3.4,4.4,4.5,1498,0,0,1,34.9,0
+Autre,63,Female,FL,83,Neurology,Private,5,3,132,Autre,3.6,2.0,3.3,3.5,960,0,0,1,44.8,0
+Autre,78,Male,FL,72,Cardiology,Medicare,0,0,586,Autre,4.6,2.9,2.3,4.8,125,0,0,3,16.7,1
+Autre,63,Male,MI,90,Orthopedics,Self-Pay,3,1,336,Autre,2.8,3.8,4.0,4.7,278,0,0,0,27.8,1
+Autre,34,Male,IL,36,Family Medicine,Self-Pay,7,0,451,Autre,3.1,4.5,2.9,4.5,1242,0,0,2,1.8,1
+Autre,68,Male,MI,105,General Practice,Medicaid,7,4,42,Autre,2.8,4.5,4.9,4.1,352,0,0,2,48.5,1
+Autre,52,Male,PA,93,Pediatrics,Private,14,0,100,Autre,3.0,2.9,4.0,5.0,1957,0,0,2,41.1,0
+Autre,46,Male,PA,52,Pediatrics,Medicaid,4,3,317,Autre,2.1,2.9,4.6,3.0,777,0,0,1,9.4,1
+Autre,60,Female,MI,94,Pediatrics,Medicare,15,3,543,Autre,3.8,2.9,2.8,4.3,62,0,0,3,21.9,1
+Autre,55,Female,FL,73,Pediatrics,Medicare,8,5,205,Autre,4.8,2.8,2.5,3.1,20,0,0,0,25.8,0
+Autre,75,Female,TX,41,General Practice,Self-Pay,5,5,497,Autre,3.9,1.6,4.7,2.7,515,0,0,3,33.5,1
+Autre,58,Female,FL,45,Neurology,Medicaid,4,0,324,Autre,4.0,3.9,3.2,3.5,1656,0,0,3,14.4,0
+Autre,43,Male,IL,17,General Practice,Self-Pay,5,1,161,Autre,2.6,1.5,4.5,3.2,662,0,0,3,25.2,0
+Autre,23,Female,NY,69,Pediatrics,Private,0,0,51,Autre,3.2,3.5,4.3,3.1,1999,0,0,3,8.6,0
+Autre,44,Female,PA,30,Neurology,Self-Pay,4,1,71,Autre,3.0,2.4,3.4,2.9,1139,0,0,2,26.0,0
+Autre,63,Male,PA,103,Orthopedics,Medicaid,12,5,140,Autre,4.1,4.9,4.3,4.4,1325,0,0,1,46.6,0
+Autre,48,Male,FL,88,Internal Medicine,Self-Pay,3,3,454,Autre,3.8,1.9,4.8,3.8,1179,0,0,3,11.5,1
+Autre,32,Female,CA,27,Family Medicine,Medicaid,8,2,169,Autre,3.4,4.3,2.0,4.0,392,0,0,3,17.4,0
+Autre,33,Female,NY,77,Pediatrics,Medicaid,4,4,510,Autre,2.2,3.5,2.2,2.9,173,0,0,1,30.1,1
+Autre,71,Female,FL,30,General Practice,Self-Pay,13,3,659,Autre,3.8,2.4,2.5,3.3,838,0,0,2,2.8,0
+Autre,69,Male,IL,32,Internal Medicine,Medicaid,5,1,290,Autre,4.0,4.1,3.9,4.8,1689,0,0,2,18.7,1
+Autre,56,Female,PA,25,Neurology,Self-Pay,8,1,421,Autre,2.0,2.6,3.4,3.9,242,0,0,1,8.6,0
+Autre,50,Female,NC,78,Internal Medicine,Private,3,0,189,Autre,3.3,3.2,3.0,3.9,331,0,0,3,13.6,0
+Autre,40,Female,MI,72,Orthopedics,Medicare,6,0,325,Autre,1.6,3.6,3.8,4.7,328,0,0,1,31.6,0
+Autre,79,Male,IL,54,Family Medicine,Medicare,14,0,332,Autre,2.4,2.5,4.4,2.9,486,0,0,3,40.7,1
+Autre,53,Male,IL,42,Cardiology,Private,5,2,36,Autre,2.2,2.4,2.3,2.6,808,0,0,1,45.7,0
+Autre,41,Male,GA,120,General Practice,Private,14,0,585,Autre,3.7,3.1,3.8,4.5,1540,0,0,0,16.6,1
+Autre,34,Male,IL,57,General Practice,Private,2,1,29,Autre,3.4,2.1,2.2,5.0,1548,0,0,2,16.8,1
+Autre,48,Male,FL,112,Pediatrics,Self-Pay,9,3,186,Autre,2.7,3.1,4.9,3.2,1907,0,0,2,19.1,1
+Autre,40,Male,IL,77,Cardiology,Medicare,10,0,492,Autre,1.9,2.1,3.5,3.5,476,0,0,3,17.9,1
+Autre,51,Female,NY,3,Pediatrics,Self-Pay,8,5,175,Autre,2.4,2.1,3.1,2.8,1862,0,0,2,11.3,1
+Autre,25,Female,NC,113,Neurology,Self-Pay,0,0,324,Autre,2.5,3.7,2.2,4.6,898,0,0,3,19.8,0
+Autre,28,Female,OH,85,Internal Medicine,Medicare,15,1,368,Autre,3.6,4.4,3.2,3.7,104,0,0,0,29.8,1
+Autre,69,Male,NC,80,Cardiology,Self-Pay,3,3,175,Autre,3.9,4.6,2.2,3.3,1235,0,0,0,31.8,1
+Autre,50,Female,IL,75,Orthopedics,Private,14,3,501,Autre,1.7,3.9,2.9,3.8,917,0,0,3,39.9,1
+Autre,63,Female,CA,77,Pediatrics,Private,2,2,418,Autre,4.9,3.9,4.2,4.0,980,0,0,1,46.0,0
+Autre,54,Male,IL,31,Internal Medicine,Private,3,1,277,Autre,4.5,2.9,4.8,2.7,1100,0,0,2,42.4,1
+Autre,37,Male,MI,84,Neurology,Medicaid,0,0,33,Autre,1.5,1.8,3.7,4.4,1399,0,0,3,37.0,1
+Autre,66,Male,NY,12,Family Medicine,Self-Pay,11,5,245,Autre,4.5,3.0,3.7,4.1,494,0,0,2,7.0,1
+Autre,59,Female,CA,120,Neurology,Medicare,10,3,464,Autre,1.9,2.3,2.8,3.7,345,0,0,0,22.5,0
+Autre,35,Female,FL,3,Cardiology,Medicare,1,0,686,Autre,3.7,2.9,2.9,4.6,396,0,0,3,33.0,1
+Autre,49,Female,OH,93,Pediatrics,Medicare,10,3,152,Autre,3.1,3.4,2.5,3.6,418,0,0,3,35.9,0
+Autre,31,Male,NC,27,Internal Medicine,Private,13,3,637,Autre,4.4,4.3,2.8,3.6,1859,0,0,2,43.3,1
+Autre,65,Female,TX,56,Cardiology,Medicare,11,4,438,Autre,4.5,4.7,2.8,4.1,76,0,0,2,33.7,1
+Autre,70,Male,FL,23,Cardiology,Medicaid,14,3,565,Autre,3.1,3.9,2.2,3.3,1496,0,0,2,16.1,1
+Autre,61,Male,NC,90,Family Medicine,Medicare,3,1,586,Autre,3.1,2.5,3.2,4.3,363,0,0,1,10.3,0
+Autre,44,Male,OH,118,Neurology,Private,12,4,23,Autre,3.0,2.6,2.5,3.1,1437,0,0,2,23.4,1
+Autre,77,Female,GA,35,Pediatrics,Private,5,4,648,Autre,1.8,4.9,4.5,3.6,1442,0,0,2,23.1,0
+Autre,39,Female,IL,10,Pediatrics,Self-Pay,10,4,469,Autre,2.6,3.5,4.0,5.0,851,0,0,3,29.9,1
+Autre,55,Male,NC,116,General Practice,Self-Pay,6,4,549,Autre,2.0,3.3,4.7,4.0,1763,0,0,3,24.1,1
+Autre,50,Male,GA,58,Family Medicine,Private,10,0,308,Autre,3.9,4.4,3.5,4.3,1449,0,0,1,9.2,0
+Autre,53,Female,MI,99,Neurology,Medicaid,7,3,632,Autre,4.6,4.1,4.1,4.6,593,0,0,1,21.5,0
+Autre,79,Female,IL,104,Neurology,Self-Pay,15,5,18,Autre,2.1,2.8,4.8,4.9,971,0,0,1,6.6,0
+Autre,62,Male,MI,77,Neurology,Medicaid,8,4,282,Autre,3.7,4.7,2.3,4.1,1655,0,0,1,1.4,0
+Autre,55,Male,FL,103,Pediatrics,Medicaid,0,0,691,Autre,2.6,3.7,2.7,3.3,1484,0,0,3,20.1,1
+Autre,55,Female,GA,84,Family Medicine,Self-Pay,6,2,713,Autre,4.2,3.8,4.5,4.0,1849,0,0,0,19.2,1
+Autre,67,Male,FL,13,Cardiology,Self-Pay,14,4,386,Autre,4.4,2.5,4.0,2.6,1363,0,0,0,24.6,1
+Autre,60,Female,NC,46,Family Medicine,Private,7,4,115,Autre,2.6,2.7,3.4,2.9,537,0,0,1,29.0,1
+Autre,40,Female,PA,87,General Practice,Private,4,2,60,Autre,3.0,4.4,2.5,3.2,808,0,0,3,14.6,0
+Autre,24,Male,FL,58,Family Medicine,Self-Pay,9,2,423,Autre,4.0,2.0,2.6,4.8,1891,0,0,0,40.1,1
+Autre,79,Female,CA,117,Internal Medicine,Medicaid,2,2,267,Autre,2.8,3.0,2.2,3.6,1551,0,0,2,21.8,1
+Autre,64,Female,TX,29,Cardiology,Private,1,1,717,Autre,2.0,1.9,4.7,4.4,368,0,0,1,31.8,0
+Autre,47,Female,IL,53,Family Medicine,Medicare,7,0,362,Autre,3.2,3.9,2.4,3.6,139,0,0,0,41.3,1
+Autre,74,Female,CA,15,Neurology,Medicaid,2,0,507,Autre,1.8,5.0,2.2,4.6,981,0,0,2,12.3,1
+Autre,49,Male,NY,108,Orthopedics,Medicare,1,1,510,Autre,2.0,4.1,3.1,4.5,292,0,0,2,18.9,1
+Autre,22,Male,PA,70,Cardiology,Private,6,1,518,Autre,1.5,2.3,2.4,3.2,1255,0,0,1,2.4,1
+Autre,52,Male,NY,115,Family Medicine,Self-Pay,12,2,291,Autre,2.7,2.5,4.4,3.1,994,0,0,1,28.1,1
+Autre,68,Male,TX,37,General Practice,Self-Pay,11,0,131,Autre,1.6,3.6,2.1,2.5,688,0,0,3,2.0,1
+Autre,89,Female,GA,81,Neurology,Medicaid,8,4,597,Autre,4.4,5.0,2.5,4.5,1636,0,0,1,14.5,1
+Autre,76,Female,FL,59,Family Medicine,Private,8,0,277,Autre,4.0,4.6,3.1,2.9,1529,0,0,0,10.7,1
+Autre,69,Female,FL,19,General Practice,Private,10,3,637,Autre,3.6,4.4,4.3,3.9,1241,0,0,1,31.2,1
+Autre,66,Male,MI,99,Orthopedics,Private,1,1,317,Autre,4.9,5.0,2.3,3.9,1839,0,0,3,7.1,1
+Autre,44,Male,PA,20,Pediatrics,Private,4,1,87,Autre,2.1,2.5,5.0,4.2,1605,0,0,2,39.6,1
+Autre,55,Male,GA,11,Pediatrics,Private,1,1,277,Autre,1.6,3.5,4.4,4.9,872,0,0,2,28.5,1
+Autre,67,Female,TX,52,Cardiology,Medicare,11,4,540,Autre,1.8,4.7,2.7,4.5,64,0,0,2,27.5,0
+Autre,69,Female,CA,40,General Practice,Medicaid,14,2,447,Autre,3.3,4.7,2.3,3.0,679,0,0,0,36.6,1
+Autre,20,Male,IL,37,General Practice,Private,8,3,138,Autre,2.6,4.2,3.5,2.7,542,0,0,0,41.9,1
+Autre,57,Female,IL,114,Cardiology,Medicaid,14,3,294,Autre,4.3,3.1,4.2,4.3,1715,0,0,2,10.8,1
+Autre,73,Female,IL,102,Pediatrics,Private,14,1,695,Autre,2.2,4.7,2.9,3.6,519,0,0,2,47.4,0
+Autre,28,Male,OH,75,Cardiology,Medicaid,9,5,88,Autre,3.0,2.0,2.5,3.4,1307,0,0,3,21.0,1
+Autre,49,Female,NY,104,General Practice,Medicare,4,2,695,Autre,1.8,2.8,4.2,3.2,153,0,0,0,31.1,1
+Autre,60,Female,OH,28,Neurology,Self-Pay,10,2,207,Autre,4.5,3.9,2.9,3.0,741,0,0,3,11.2,0
+Autre,44,Female,GA,39,Pediatrics,Medicare,13,1,231,Autre,2.3,4.8,2.8,2.5,356,0,0,3,1.7,1
+Autre,53,Male,NC,40,Pediatrics,Medicaid,1,0,155,Autre,3.7,2.1,2.8,2.6,1383,0,0,2,19.8,1
+Autre,30,Female,IL,75,Cardiology,Self-Pay,5,0,522,Autre,4.5,4.3,3.8,3.3,184,0,0,0,47.9,1
+Autre,70,Female,FL,54,Cardiology,Private,5,2,119,Autre,4.9,4.8,4.7,4.0,547,0,0,0,35.1,0
+Autre,33,Female,PA,70,General Practice,Medicare,14,0,101,Autre,1.6,3.8,3.7,3.5,213,0,0,2,32.8,1
+Autre,66,Male,GA,100,Neurology,Medicaid,11,4,153,Autre,4.1,4.7,3.4,4.1,1226,0,0,1,14.5,0
+Autre,49,Male,NY,30,Orthopedics,Self-Pay,0,0,274,Autre,1.5,4.7,2.0,3.9,1399,0,0,0,29.9,0
+Autre,49,Male,PA,91,Neurology,Medicaid,3,1,83,Autre,1.7,2.4,4.4,2.8,737,0,0,1,4.4,1
+Autre,50,Male,PA,29,Orthopedics,Private,8,3,306,Autre,4.2,2.3,4.8,2.9,1459,0,0,0,23.2,0
+Autre,58,Male,CA,46,Orthopedics,Medicaid,6,4,681,Autre,4.4,3.5,2.2,3.2,964,0,0,3,13.8,1
+Autre,81,Female,NC,39,General Practice,Medicare,1,1,305,Autre,4.1,4.1,4.4,2.5,361,0,0,3,42.4,1
+Autre,52,Female,IL,8,Family Medicine,Medicare,4,4,464,Autre,1.7,2.0,2.5,3.8,126,0,0,2,30.3,1
+Autre,80,Female,PA,86,Orthopedics,Medicaid,12,4,324,Autre,3.5,2.3,4.9,3.2,285,0,0,0,43.8,1
+Autre,70,Female,OH,92,General Practice,Self-Pay,14,0,305,Autre,3.6,2.2,4.7,3.0,1230,0,0,2,24.1,1
+Autre,64,Male,NY,91,Pediatrics,Medicaid,13,1,527,Autre,3.8,2.1,2.9,4.2,1651,0,0,1,26.0,1
+Autre,66,Female,NY,43,Neurology,Medicaid,3,1,338,Autre,2.7,3.6,3.2,2.8,1480,0,0,0,45.7,1
+Autre,38,Male,NY,105,Cardiology,Medicare,14,4,519,Autre,4.4,3.6,2.5,4.4,82,0,0,2,9.8,0
+Autre,48,Female,FL,97,Neurology,Medicaid,14,3,20,Autre,3.1,3.7,3.1,4.1,1609,0,0,0,16.5,0
+Autre,28,Male,OH,46,Internal Medicine,Medicaid,15,3,683,Autre,1.8,4.6,2.5,4.0,1167,0,0,2,26.1,1
+Autre,54,Female,GA,27,Internal Medicine,Private,11,5,572,Autre,2.9,2.3,3.2,3.3,1493,0,0,3,32.8,1
+Autre,47,Female,NC,114,Orthopedics,Medicaid,6,2,189,Autre,3.6,4.3,4.0,4.9,60,0,0,1,40.2,1
+Autre,38,Female,IL,63,General Practice,Private,10,3,150,Autre,4.7,2.2,4.3,2.5,1965,0,0,2,48.5,1
+Autre,56,Male,IL,10,Pediatrics,Medicaid,6,5,47,Autre,4.7,1.9,3.5,4.2,1016,0,0,2,38.7,0
+Autre,36,Female,GA,116,Cardiology,Private,10,5,347,Autre,4.0,4.4,3.5,4.2,1281,0,0,1,12.4,1
+Autre,34,Female,MI,34,Cardiology,Private,5,0,376,Autre,4.5,2.7,3.3,4.6,1250,0,0,0,25.1,1
+Autre,43,Female,NC,102,Pediatrics,Self-Pay,12,0,347,Autre,2.1,2.5,2.7,4.5,969,0,0,2,48.0,1
+Autre,65,Female,GA,65,General Practice,Medicare,12,0,471,Autre,3.0,2.8,4.6,4.5,220,0,0,1,18.1,0
+Autre,45,Male,TX,22,Cardiology,Self-Pay,4,1,660,Autre,4.5,3.2,4.2,2.9,801,0,0,1,6.2,0
+Autre,53,Female,PA,84,Cardiology,Private,12,2,182,Autre,4.3,3.7,5.0,4.0,1733,0,0,0,7.6,1
+Autre,53,Female,IL,52,Pediatrics,Private,6,0,82,Autre,3.7,3.4,3.4,4.8,1489,0,0,1,12.9,1
+Autre,49,Female,OH,70,Pediatrics,Medicare,6,1,551,Autre,3.3,2.7,4.1,3.4,138,0,0,2,25.9,0
+Autre,32,Male,GA,119,General Practice,Private,5,2,82,Autre,2.6,4.9,2.9,4.8,1080,0,0,1,11.9,1
+Autre,68,Male,NY,54,Neurology,Self-Pay,13,4,412,Autre,3.1,4.1,2.6,2.9,1461,0,0,1,31.9,1
+Autre,38,Female,NC,42,Pediatrics,Self-Pay,0,0,452,Autre,4.4,3.1,3.7,3.2,1877,0,0,1,38.3,1
+Autre,35,Male,NC,108,General Practice,Medicare,9,1,148,Autre,3.5,4.1,4.0,4.1,250,0,0,1,2.5,0
+Autre,42,Male,NC,33,Internal Medicine,Private,7,1,665,Autre,4.5,4.1,4.1,4.5,1829,0,0,0,19.1,1
+Autre,57,Female,OH,65,Pediatrics,Medicare,4,4,246,Autre,4.0,1.7,4.1,4.5,336,0,0,3,12.1,1
+Autre,49,Female,TX,56,Pediatrics,Medicaid,6,5,570,Autre,5.0,3.7,2.3,4.0,1120,0,0,3,6.0,1
+Autre,62,Female,NC,36,Internal Medicine,Medicaid,1,1,684,Autre,4.1,2.9,2.6,3.3,1739,0,0,0,0.8,1
+Autre,41,Male,NY,106,General Practice,Self-Pay,1,0,479,Autre,4.9,3.5,2.4,2.9,158,0,0,2,39.8,0
+Autre,29,Male,MI,21,Neurology,Medicare,15,5,470,Autre,4.0,4.1,4.4,3.8,140,0,0,2,46.5,0
+Autre,34,Male,NC,50,General Practice,Self-Pay,11,5,67,Autre,1.5,4.0,2.9,4.0,52,0,0,3,22.3,1
+Autre,58,Male,OH,61,Internal Medicine,Medicaid,5,0,508,Autre,1.7,1.9,2.5,3.0,258,0,0,0,14.2,1
+Autre,75,Male,NC,110,Cardiology,Private,6,4,342,Autre,2.1,3.4,4.8,3.7,1361,0,0,1,3.7,1
+Autre,75,Male,FL,37,Family Medicine,Medicare,6,2,214,Autre,2.0,1.6,3.5,3.8,73,0,0,2,49.7,1
+Autre,69,Male,MI,51,Neurology,Medicare,11,2,67,Autre,2.6,4.7,3.4,4.0,432,0,0,2,21.0,1
+Autre,56,Male,MI,5,Orthopedics,Medicare,0,0,718,Autre,3.2,1.5,4.0,2.6,482,0,0,3,14.4,0
+Autre,42,Male,NC,114,Cardiology,Medicaid,0,0,40,Autre,3.0,4.9,2.6,3.0,1564,0,0,1,17.3,0
+Autre,60,Female,GA,13,Pediatrics,Medicaid,11,2,234,Autre,3.7,4.2,3.2,3.3,106,0,0,0,31.2,1
+Autre,65,Female,NY,93,Family Medicine,Self-Pay,9,3,172,Autre,3.7,3.8,2.3,4.4,803,0,0,3,31.5,1
+Autre,30,Female,FL,33,General Practice,Medicare,11,5,283,Autre,4.9,3.3,2.2,2.8,425,0,0,3,28.7,1
+Autre,36,Male,IL,91,Pediatrics,Private,0,0,587,Autre,3.9,3.4,4.4,3.1,1780,0,0,1,18.7,0
+Autre,72,Male,PA,87,General Practice,Private,12,0,240,Autre,3.1,2.2,4.8,5.0,1315,0,0,1,16.7,1
+Autre,36,Female,TX,38,Family Medicine,Medicare,4,2,441,Autre,4.2,3.7,3.7,5.0,103,0,0,3,23.1,0
+Autre,47,Female,TX,82,Orthopedics,Private,8,2,260,Autre,2.7,1.8,3.7,2.6,1890,0,0,0,49.3,1
+Autre,49,Female,FL,22,Family Medicine,Self-Pay,10,1,14,Autre,4.9,4.8,2.9,4.2,1484,0,0,2,4.9,0
+Autre,72,Female,MI,13,Pediatrics,Self-Pay,12,1,18,Autre,2.4,4.5,2.1,5.0,1013,0,0,1,29.5,1
+Autre,36,Male,OH,105,Orthopedics,Self-Pay,7,2,258,Autre,3.8,3.6,5.0,3.8,1675,0,0,2,2.7,0
+Autre,44,Female,MI,52,Family Medicine,Medicare,7,1,147,Autre,4.4,1.9,2.1,4.7,383,0,0,1,49.7,1
+Autre,63,Female,OH,75,Internal Medicine,Self-Pay,4,2,706,Autre,4.6,1.7,4.2,4.2,794,0,0,2,26.6,1
+Autre,66,Male,NC,93,Family Medicine,Self-Pay,14,3,293,Autre,1.7,2.6,3.0,5.0,209,0,0,1,33.0,0
+Autre,47,Female,CA,9,Orthopedics,Self-Pay,0,0,259,Autre,4.0,4.9,3.6,2.7,1078,0,0,3,46.1,1
+Autre,57,Male,PA,116,Cardiology,Private,4,4,137,Autre,3.4,3.2,4.6,3.5,1862,0,0,1,31.9,0
+Autre,47,Female,GA,63,Neurology,Private,15,1,2,Autre,3.9,2.3,4.3,4.2,1355,0,0,2,25.6,1
+Autre,33,Male,OH,99,Cardiology,Private,5,2,393,Autre,4.2,4.9,4.1,4.8,1488,0,0,0,4.6,1
+Autre,47,Male,CA,97,Cardiology,Self-Pay,9,4,621,Autre,4.5,3.8,2.9,4.2,1753,0,0,2,36.2,1
+Autre,57,Male,CA,110,Cardiology,Self-Pay,5,2,725,Autre,2.2,4.3,4.3,4.6,84,0,0,1,18.4,1
+Autre,28,Female,CA,33,Orthopedics,Private,3,1,142,Autre,4.1,3.4,4.7,4.5,355,0,0,3,18.0,1
+Autre,80,Female,IL,19,General Practice,Medicaid,12,1,609,Autre,2.6,4.3,3.8,4.9,222,0,0,0,48.5,1
+Autre,53,Female,NY,4,Internal Medicine,Private,3,0,472,Autre,3.7,2.1,3.8,3.3,1188,0,0,2,24.7,1
+Autre,39,Male,GA,36,Pediatrics,Medicaid,1,1,482,Autre,3.7,3.1,2.6,3.1,959,0,0,3,39.3,1
+Autre,26,Male,MI,98,Family Medicine,Medicaid,14,4,125,Autre,3.0,3.7,2.9,4.2,728,0,0,0,10.3,1
+Autre,54,Male,PA,30,Neurology,Self-Pay,2,2,333,Autre,4.1,2.8,2.1,4.5,1586,0,0,2,33.8,1
+Autre,27,Male,NC,95,Family Medicine,Self-Pay,10,4,111,Autre,4.4,4.6,3.0,2.9,1683,0,0,2,35.8,1
+Autre,41,Male,TX,42,Internal Medicine,Medicaid,5,3,177,Autre,3.9,4.3,3.6,3.3,1358,0,0,1,11.5,0
+Autre,58,Female,IL,54,Pediatrics,Private,0,0,32,Autre,3.9,2.6,2.8,4.4,521,0,0,2,42.5,1
+Autre,45,Male,TX,111,Pediatrics,Medicare,11,4,261,Autre,3.9,4.7,3.7,2.6,119,0,0,3,43.1,1
+Autre,52,Female,PA,24,Family Medicine,Medicare,6,4,398,Autre,2.0,2.7,2.1,2.7,216,0,0,0,21.9,0
+Autre,59,Male,FL,1,Orthopedics,Medicaid,10,0,202,Autre,3.0,2.3,4.5,3.3,1160,0,0,1,21.8,1
+Autre,59,Male,PA,56,Orthopedics,Self-Pay,13,0,673,Autre,4.6,2.2,4.3,5.0,620,0,0,3,36.0,1
+Autre,30,Male,TX,71,Neurology,Private,14,1,725,Autre,2.0,3.7,2.2,4.2,1793,0,0,1,36.5,1
+Autre,54,Female,TX,97,Cardiology,Medicare,5,1,460,Autre,2.8,4.1,3.6,3.9,301,0,0,2,38.6,1
+Autre,64,Female,CA,86,Neurology,Medicare,10,0,548,Autre,4.3,4.7,3.5,3.3,254,0,0,0,1.1,1
+Autre,64,Female,IL,115,Pediatrics,Self-Pay,15,4,570,Autre,4.0,4.7,2.1,2.6,1601,0,0,2,31.5,1
+Autre,86,Female,GA,62,Family Medicine,Medicare,13,1,229,Autre,2.5,4.0,4.3,3.3,278,0,0,2,20.9,1
+Autre,33,Male,GA,5,Cardiology,Medicaid,9,0,334,Autre,4.1,2.8,2.1,4.4,1874,0,0,1,2.4,1
+Autre,63,Female,NC,102,Pediatrics,Self-Pay,15,1,609,Autre,4.4,4.2,2.9,4.6,1566,0,0,2,37.4,0
+Autre,31,Female,CA,66,Pediatrics,Private,12,0,496,Autre,3.4,2.0,2.2,2.8,1638,0,0,0,32.5,1
+Autre,33,Male,IL,104,Neurology,Private,5,2,306,Autre,2.4,2.4,2.2,3.3,1290,0,0,2,39.4,1
+Autre,30,Female,IL,78,General Practice,Medicaid,15,4,73,Autre,4.6,3.5,4.7,4.2,1796,0,0,0,42.4,0
+Autre,51,Male,TX,97,Neurology,Medicaid,7,4,323,Autre,4.3,4.1,4.7,4.1,420,0,0,1,3.2,1
+Autre,72,Female,NC,88,Family Medicine,Self-Pay,10,3,446,Autre,4.8,3.5,3.2,2.9,1113,0,0,1,36.2,1
+Autre,18,Female,GA,58,Cardiology,Private,0,0,728,Autre,3.4,2.0,2.4,4.5,305,0,0,1,40.7,0
+Autre,43,Female,OH,111,Neurology,Medicare,12,5,491,Autre,2.3,2.4,2.3,2.6,398,0,0,1,42.4,1
+Autre,36,Male,TX,32,Family Medicine,Self-Pay,15,1,412,Autre,3.0,2.6,4.1,3.4,530,0,0,1,13.7,1
+Autre,41,Male,NC,51,General Practice,Medicare,9,5,504,Autre,2.0,1.5,4.8,3.2,110,0,0,0,28.5,1
+Autre,61,Female,NY,3,Family Medicine,Self-Pay,10,2,235,Autre,2.9,2.0,3.6,3.3,965,0,0,2,3.5,1
+Autre,69,Female,GA,6,Orthopedics,Private,9,5,163,Autre,3.2,3.4,4.5,4.9,119,0,0,1,42.7,0
+Autre,53,Male,FL,30,Cardiology,Medicaid,14,2,593,Autre,2.5,4.9,4.0,3.7,1429,0,0,0,27.4,1
+Autre,41,Female,NY,42,Internal Medicine,Medicare,9,5,321,Autre,3.5,4.3,2.3,2.6,438,0,0,0,32.9,0
+Autre,55,Female,CA,94,General Practice,Self-Pay,15,1,655,Autre,2.5,2.9,3.9,3.6,1352,0,0,2,19.8,1
+Autre,76,Female,OH,6,General Practice,Private,10,3,391,Autre,3.7,4.9,3.6,3.9,417,0,0,0,3.4,1
+Autre,33,Female,OH,9,Pediatrics,Medicare,10,1,696,Autre,3.8,5.0,3.9,3.7,380,0,0,0,1.6,1
+Autre,90,Male,OH,107,Family Medicine,Medicare,14,1,237,Autre,2.1,4.3,3.3,4.5,174,0,0,2,43.9,1
+Autre,50,Female,NY,92,Orthopedics,Self-Pay,2,0,564,Autre,4.7,3.2,4.0,2.8,1389,0,0,1,23.7,0
+Autre,62,Female,TX,39,Neurology,Private,7,1,235,Autre,4.2,2.5,3.9,3.9,997,0,0,3,4.9,1
+Autre,63,Male,NY,41,General Practice,Self-Pay,12,5,593,Autre,4.9,4.2,4.1,5.0,206,0,0,3,45.3,1
+Autre,26,Male,GA,25,General Practice,Medicare,2,2,412,Autre,2.3,3.6,4.6,3.3,198,0,0,2,38.5,1
+Autre,35,Male,TX,37,Orthopedics,Medicaid,5,0,663,Autre,3.9,5.0,4.2,3.1,1054,0,0,0,26.7,1
+Autre,39,Female,CA,108,Internal Medicine,Medicare,15,0,399,Autre,3.7,4.4,3.4,3.2,375,0,0,0,20.5,1
+Autre,75,Female,FL,60,Neurology,Medicare,14,0,620,Autre,4.7,4.8,3.0,2.9,120,0,0,1,16.5,0
+Autre,41,Female,TX,65,General Practice,Medicare,8,5,32,Autre,2.2,3.8,2.3,2.8,465,0,0,0,38.1,1
+Autre,58,Female,NY,4,Neurology,Self-Pay,4,4,4,Autre,4.8,2.1,4.1,3.3,442,0,0,0,19.9,0
+Autre,63,Male,TX,8,Family Medicine,Self-Pay,0,0,613,Autre,2.8,2.4,5.0,2.6,1549,0,0,1,36.7,1
+Autre,45,Female,NC,44,Pediatrics,Medicare,5,2,533,Autre,4.3,4.3,3.2,4.7,400,0,0,0,22.2,1
+Autre,18,Male,NY,90,Pediatrics,Self-Pay,13,0,463,Autre,3.1,2.6,5.0,2.6,920,0,0,2,44.6,1
+Autre,18,Male,NY,8,Internal Medicine,Medicare,6,4,345,Autre,2.8,4.0,4.0,2.9,136,0,0,2,22.2,1
+Autre,26,Female,NC,103,Neurology,Medicare,9,0,313,Autre,3.5,2.7,5.0,4.0,338,0,0,2,23.1,0
+Autre,68,Female,PA,63,Family Medicine,Medicare,9,4,334,Autre,1.8,4.9,3.9,3.2,122,0,0,3,26.9,1
+Autre,59,Female,NY,24,General Practice,Self-Pay,6,5,659,Autre,3.0,4.4,2.9,2.7,1194,0,0,1,30.3,1
+Autre,50,Female,CA,64,Internal Medicine,Medicare,15,5,436,Autre,2.8,2.0,2.9,3.4,294,0,0,0,44.9,1
+Autre,45,Female,NC,40,General Practice,Private,14,4,30,Autre,5.0,3.0,4.7,3.0,1485,0,0,1,8.2,0
+Autre,57,Male,PA,22,Internal Medicine,Medicare,5,0,594,Autre,3.0,4.0,3.2,2.9,360,0,0,2,32.7,1
+Autre,51,Female,NY,87,Internal Medicine,Self-Pay,12,0,373,Autre,4.3,4.8,3.1,4.4,1684,0,0,0,10.2,1
+Autre,81,Male,NY,21,Cardiology,Self-Pay,13,0,137,Autre,4.3,2.6,4.1,4.0,1518,0,0,3,29.1,1
+Autre,75,Female,GA,59,Orthopedics,Self-Pay,10,4,261,Autre,4.4,5.0,3.8,4.8,264,0,0,2,5.1,0
+Autre,76,Male,MI,24,General Practice,Private,7,1,222,Autre,4.3,1.7,2.3,3.2,1888,0,0,2,48.8,1
+Autre,39,Male,CA,45,Pediatrics,Medicaid,3,0,9,Autre,3.8,3.0,2.1,4.1,1356,0,0,2,8.8,1
+Autre,47,Female,FL,63,Orthopedics,Medicare,15,3,646,Autre,2.1,2.4,3.7,3.1,109,0,0,1,49.0,0
+Autre,60,Male,GA,1,Pediatrics,Private,8,1,395,Autre,2.3,2.5,4.1,3.9,1779,0,0,1,27.1,1
+Autre,36,Female,TX,32,Family Medicine,Medicare,9,4,491,Autre,4.6,3.4,3.9,2.9,147,0,0,1,49.0,1
+Autre,73,Male,NY,113,Orthopedics,Medicare,8,1,40,Autre,3.3,2.3,3.8,3.1,361,0,0,0,33.3,1
+Autre,57,Female,IL,37,Internal Medicine,Private,8,2,728,Autre,2.8,2.6,2.1,4.2,1152,0,0,3,41.7,1
+Autre,66,Female,TX,104,Family Medicine,Medicaid,14,1,477,Autre,4.8,4.0,4.7,4.1,149,0,0,1,17.4,0
+Autre,67,Male,OH,66,Pediatrics,Self-Pay,13,4,382,Autre,4.9,4.3,2.4,4.2,1482,0,0,1,12.3,0
+Autre,62,Female,NC,57,Pediatrics,Self-Pay,1,0,645,Autre,4.5,2.2,2.1,3.4,917,0,0,1,31.1,1
+Autre,48,Male,TX,120,Pediatrics,Medicare,5,2,86,Autre,2.9,1.6,4.6,3.1,352,0,0,0,25.3,1
+Autre,76,Female,FL,41,Internal Medicine,Medicare,6,1,108,Autre,2.1,2.7,4.0,3.9,50,0,0,1,26.6,1
+Autre,49,Male,NC,53,Family Medicine,Medicare,10,1,511,Autre,4.4,4.2,2.1,4.2,375,0,0,1,47.3,1
+Autre,58,Female,FL,33,Cardiology,Medicaid,5,3,612,Autre,1.7,4.6,2.3,3.3,1733,0,0,3,8.8,1
+Autre,63,Male,OH,4,Pediatrics,Medicaid,7,0,43,Autre,4.4,3.8,4.3,4.7,922,0,0,3,8.3,1
+Autre,70,Male,GA,113,Cardiology,Self-Pay,12,4,207,Autre,3.8,2.7,4.4,3.9,514,0,0,1,11.4,1
+Autre,18,Female,NC,93,Cardiology,Medicaid,11,3,462,Autre,4.7,4.4,3.3,2.7,171,0,0,1,24.0,1
+Autre,33,Female,IL,62,Orthopedics,Medicare,4,2,498,Autre,3.9,1.6,4.3,3.3,405,0,0,3,29.0,1
+Autre,67,Female,TX,47,Neurology,Medicaid,3,0,449,Autre,4.7,4.3,3.3,5.0,1587,0,0,3,7.5,1
+Autre,65,Male,GA,74,Internal Medicine,Private,3,2,45,Autre,3.7,3.2,3.4,3.4,1414,0,0,0,3.5,1
+Autre,49,Male,CA,86,Pediatrics,Private,14,4,541,Autre,1.8,3.8,4.5,4.5,215,0,0,1,14.8,1
+Autre,57,Male,MI,33,Orthopedics,Medicare,12,1,65,Autre,3.2,4.4,3.1,4.6,464,0,0,3,34.9,0
+Autre,72,Female,PA,67,Neurology,Self-Pay,11,3,651,Autre,2.2,3.6,3.5,4.1,435,0,0,2,49.1,1
+Autre,65,Female,CA,36,Family Medicine,Self-Pay,14,0,342,Autre,3.8,3.3,3.1,4.4,582,0,0,2,24.6,0
+Autre,18,Female,MI,95,Internal Medicine,Medicare,8,4,39,Autre,2.7,2.4,2.2,2.6,199,0,0,1,15.6,1
+Autre,58,Female,FL,67,Cardiology,Medicare,15,0,429,Autre,2.6,2.2,4.0,4.8,155,0,0,1,38.6,1
+Autre,59,Female,CA,50,General Practice,Medicare,1,0,130,Autre,4.6,2.4,3.0,4.6,484,0,0,3,40.3,0
+Autre,67,Female,FL,66,Internal Medicine,Self-Pay,14,2,49,Autre,4.2,3.8,4.6,2.5,1699,0,0,2,11.6,0
+Autre,73,Male,OH,65,Pediatrics,Medicaid,13,5,539,Autre,2.6,5.0,4.3,4.6,1086,0,0,1,9.6,1
+Autre,28,Female,FL,1,Internal Medicine,Private,0,0,521,Autre,4.4,3.0,3.0,2.8,1490,0,0,3,39.3,1
+Autre,68,Female,NY,47,Neurology,Medicare,15,5,509,Autre,4.4,4.1,4.9,3.9,321,0,0,3,37.7,1
+Autre,42,Male,CA,12,Cardiology,Medicaid,4,0,63,Autre,3.3,2.6,4.6,5.0,1945,0,0,1,38.3,1
+Autre,50,Male,GA,53,Pediatrics,Self-Pay,15,0,158,Autre,2.3,4.2,3.5,3.4,345,0,0,3,29.8,0
+Autre,60,Female,CA,73,Pediatrics,Medicare,4,1,179,Autre,2.6,3.2,4.0,3.8,264,0,0,2,25.2,0
+Autre,57,Female,TX,59,Family Medicine,Medicaid,5,4,82,Autre,3.0,3.8,4.4,3.7,1726,0,0,1,34.5,1
+Autre,50,Female,IL,79,Orthopedics,Medicare,7,0,350,Autre,3.7,3.5,4.6,2.5,134,0,0,1,11.5,1
+Autre,42,Female,OH,77,General Practice,Medicaid,11,5,675,Autre,1.5,4.1,2.5,4.9,715,0,0,1,33.2,1
+Autre,49,Male,FL,30,Cardiology,Medicaid,5,1,589,Autre,1.6,3.3,4.4,4.0,809,0,0,3,2.2,0
+Autre,41,Female,GA,106,Pediatrics,Medicare,6,1,156,Autre,3.1,2.3,3.3,3.3,275,0,0,0,24.7,0
+Autre,42,Female,IL,11,Orthopedics,Medicaid,4,3,659,Autre,3.4,4.7,3.2,4.8,1316,0,0,3,45.5,1
+Autre,60,Female,OH,6,Internal Medicine,Self-Pay,10,0,397,Autre,4.2,4.0,4.2,4.6,535,0,0,0,41.0,1
+Autre,81,Male,TX,1,Orthopedics,Medicare,3,3,210,Autre,4.1,4.7,3.1,3.5,51,0,0,3,13.5,1
+Autre,46,Female,NC,110,Internal Medicine,Private,12,1,234,Autre,3.4,3.5,2.9,4.9,1543,0,0,0,47.1,1
+Autre,39,Female,CA,52,Orthopedics,Medicaid,15,1,129,Autre,2.8,3.6,4.1,2.6,1551,0,0,2,20.0,1
+Autre,24,Male,MI,108,Internal Medicine,Private,3,2,141,Autre,4.1,2.6,3.0,3.0,1711,0,0,0,28.4,1
+Autre,75,Female,NY,27,Pediatrics,Private,10,5,68,Autre,4.1,3.4,3.8,2.9,994,0,0,1,4.4,0
+Autre,47,Female,GA,4,Pediatrics,Private,7,3,264,Autre,1.8,3.1,2.8,3.4,52,0,0,2,35.2,1
+Autre,47,Male,MI,41,Family Medicine,Self-Pay,2,0,256,Autre,2.5,5.0,2.9,2.5,1687,0,0,2,37.7,1
+Autre,61,Female,OH,42,Cardiology,Medicaid,5,2,391,Autre,4.9,3.7,4.6,4.7,716,0,0,2,24.8,0
+Autre,56,Male,PA,119,Family Medicine,Medicare,3,2,342,Autre,2.4,2.9,4.0,2.5,87,0,0,0,31.8,1
+Autre,65,Male,NC,16,Neurology,Medicaid,6,0,534,Autre,2.0,1.7,4.4,4.6,763,0,0,1,26.7,0
+Autre,50,Female,OH,68,Family Medicine,Medicaid,5,2,408,Autre,2.3,3.3,2.8,2.8,1318,0,0,1,3.2,1
+Autre,75,Male,TX,20,Orthopedics,Private,15,3,515,Autre,2.9,5.0,2.9,2.7,614,0,0,0,26.9,1
+Autre,57,Male,PA,16,Internal Medicine,Medicare,4,4,277,Autre,3.9,4.5,2.8,4.2,51,0,0,0,0.7,0
+Autre,52,Female,IL,53,Family Medicine,Medicaid,6,4,181,Autre,2.4,1.5,3.1,4.9,1305,0,0,3,21.2,1
+Autre,74,Female,GA,89,Internal Medicine,Self-Pay,5,1,219,Autre,4.9,1.9,2.2,3.9,285,0,0,0,28.3,0
+Autre,53,Female,MI,21,Pediatrics,Medicare,7,5,255,Autre,2.1,2.4,2.7,3.0,172,0,0,2,28.0,1
+Autre,52,Female,MI,1,General Practice,Private,14,4,28,Autre,1.7,2.8,4.0,4.5,600,0,0,3,3.0,1
+Autre,31,Female,OH,77,Orthopedics,Medicare,1,1,655,Autre,4.3,1.6,4.7,2.6,483,0,0,1,3.1,0
+Autre,26,Female,GA,82,Orthopedics,Medicaid,12,4,182,Autre,2.6,3.7,2.7,2.7,784,0,0,3,28.7,1
+Autre,63,Male,NY,53,General Practice,Self-Pay,14,1,572,Autre,2.0,4.6,2.9,4.1,1564,0,0,0,38.7,1
+Autre,35,Female,NC,50,General Practice,Medicare,0,0,227,Autre,3.7,2.7,4.1,2.5,495,0,0,1,40.1,0
+Autre,69,Male,MI,2,Internal Medicine,Self-Pay,12,2,209,Autre,3.4,2.8,2.2,4.9,886,0,0,2,36.1,1
+Autre,33,Male,GA,25,Internal Medicine,Medicaid,13,4,93,Autre,2.1,4.9,3.2,3.1,1377,0,0,2,2.2,0
+Autre,54,Female,OH,85,Cardiology,Self-Pay,8,5,393,Autre,3.2,4.5,3.4,4.3,1166,0,0,3,4.9,0
+Autre,39,Male,NC,30,Cardiology,Medicaid,14,4,484,Autre,3.8,2.6,4.8,3.9,917,0,0,3,45.9,1
+Autre,77,Male,TX,34,Family Medicine,Self-Pay,4,3,357,Autre,1.6,1.7,4.5,2.8,1414,0,0,1,41.0,1
+Autre,30,Male,FL,37,Cardiology,Medicaid,2,0,168,Autre,2.6,4.8,2.7,3.4,1090,0,0,2,5.1,1
+Autre,62,Male,IL,23,Family Medicine,Private,2,2,337,Autre,3.1,1.6,4.1,4.3,199,0,0,3,43.8,1
+Autre,42,Male,IL,111,General Practice,Private,14,1,530,Autre,2.6,2.1,4.4,3.9,1617,0,0,3,29.3,1
+Autre,51,Male,OH,101,Family Medicine,Self-Pay,14,4,478,Autre,4.0,3.1,4.8,3.8,763,0,0,3,20.9,0
+Autre,48,Male,PA,20,Family Medicine,Medicaid,13,5,708,Autre,3.4,2.9,2.5,3.1,1379,0,0,2,2.6,1
+Autre,37,Male,TX,5,Internal Medicine,Medicare,7,1,643,Autre,3.0,1.8,2.2,4.0,39,0,0,3,42.5,1
+Autre,68,Female,IL,35,Pediatrics,Medicare,7,3,200,Autre,3.9,4.0,4.2,4.5,495,0,0,1,45.1,0
+Autre,29,Female,OH,32,Pediatrics,Self-Pay,1,0,121,Autre,3.2,3.0,3.2,4.3,1690,0,0,2,31.7,1
+Autre,23,Male,PA,84,Neurology,Medicare,13,4,284,Autre,2.3,2.4,2.7,4.7,397,0,0,1,8.7,1
+Autre,36,Male,MI,23,Cardiology,Self-Pay,14,3,434,Autre,3.3,3.5,4.9,2.7,617,0,0,3,2.3,0
+Autre,65,Male,PA,94,Pediatrics,Medicaid,2,1,720,Autre,3.4,3.3,3.1,4.5,743,0,0,0,16.5,0
+Autre,66,Female,NC,102,General Practice,Self-Pay,11,4,582,Autre,3.2,2.8,3.0,3.2,958,0,0,0,35.2,1
+Autre,52,Female,GA,110,General Practice,Self-Pay,8,3,260,Autre,3.3,2.6,4.4,2.9,75,0,0,1,33.7,1
+Autre,45,Female,PA,96,Pediatrics,Private,15,4,478,Autre,3.5,4.0,3.0,3.3,582,0,0,1,35.8,1
+Autre,56,Male,IL,42,General Practice,Medicare,0,0,162,Autre,2.9,4.3,2.9,3.9,93,0,0,1,40.2,1
+Autre,32,Female,PA,75,Pediatrics,Private,2,2,552,Autre,1.9,2.9,3.3,3.6,1884,0,0,0,20.0,0
+Autre,34,Female,FL,98,Neurology,Medicare,2,0,524,Autre,2.3,2.6,2.3,4.9,189,0,0,0,37.7,1
+Autre,57,Female,IL,31,Internal Medicine,Private,10,4,519,Autre,4.9,2.1,3.2,4.1,426,0,0,0,40.3,1
+Autre,64,Female,TX,111,Internal Medicine,Self-Pay,4,4,418,Autre,2.6,4.8,4.2,2.8,946,0,0,2,29.0,1
+Autre,49,Female,PA,70,Internal Medicine,Medicaid,8,1,646,Autre,2.6,4.4,3.6,3.3,794,0,0,3,9.2,0
+Autre,80,Male,FL,54,Family Medicine,Medicaid,2,1,217,Autre,2.8,4.6,4.8,3.7,57,0,0,1,8.3,0
+Autre,62,Male,GA,25,Orthopedics,Private,4,1,21,Autre,2.2,4.3,4.2,4.5,1353,0,0,1,19.3,0
+Autre,43,Male,NC,119,General Practice,Self-Pay,10,4,248,Autre,4.6,4.6,2.7,2.7,1311,0,0,2,1.0,0
+Autre,46,Female,GA,90,Orthopedics,Private,13,3,729,Autre,4.0,2.3,2.2,4.7,1734,0,0,3,32.3,1
+Autre,65,Female,IL,11,Neurology,Self-Pay,1,1,32,Autre,3.3,4.2,2.7,3.2,317,0,0,3,49.5,1
+Autre,73,Male,CA,13,General Practice,Medicaid,5,0,632,Autre,1.9,1.7,4.5,3.9,1418,0,0,1,14.8,1
+Autre,64,Male,NC,78,Cardiology,Medicare,1,1,725,Autre,4.8,2.6,4.6,3.5,155,0,0,2,1.9,0
+Autre,55,Male,GA,13,Pediatrics,Private,2,2,633,Autre,1.6,4.0,3.6,2.7,343,0,0,1,42.7,1
+Autre,75,Male,PA,10,General Practice,Private,5,1,422,Autre,4.1,4.2,3.0,2.8,1644,0,0,0,30.6,1
+Autre,56,Male,MI,21,Orthopedics,Private,4,1,294,Autre,2.3,3.6,2.2,3.9,1262,0,0,3,39.8,0
+Autre,65,Male,NY,45,General Practice,Private,14,5,384,Autre,4.0,3.4,3.2,2.8,955,0,0,1,37.9,1
+Autre,62,Male,NC,107,Neurology,Medicaid,4,4,105,Autre,2.2,2.7,2.6,3.0,1610,0,0,3,36.4,1
+Autre,69,Female,GA,72,Family Medicine,Private,14,5,259,Autre,4.1,2.4,3.4,4.7,191,0,0,0,35.7,1
+Autre,69,Female,PA,101,Neurology,Private,1,1,436,Autre,2.0,4.8,3.7,4.4,344,0,0,0,13.8,1
+Autre,74,Female,PA,42,Family Medicine,Medicare,0,0,397,Autre,1.7,1.8,2.2,4.9,66,0,0,3,2.6,0
+Autre,61,Female,CA,24,Family Medicine,Medicaid,3,3,410,Autre,2.6,1.9,2.4,4.2,55,0,0,0,13.0,1
+Autre,78,Female,PA,37,Cardiology,Medicare,3,0,527,Autre,4.9,2.3,4.8,2.9,143,0,0,2,44.0,1
+Autre,56,Female,OH,101,Pediatrics,Medicare,15,5,468,Autre,2.0,1.7,4.2,3.1,369,0,0,3,12.1,1
+Autre,54,Male,GA,76,Internal Medicine,Medicare,14,0,642,Autre,2.5,3.0,2.2,2.6,367,0,0,2,21.6,1
+Autre,28,Male,FL,48,Cardiology,Medicare,13,2,95,Autre,2.8,3.4,4.8,4.6,465,0,0,1,33.3,1
+Autre,20,Male,NY,62,Neurology,Medicare,8,2,398,Autre,2.7,2.3,4.3,2.8,342,0,0,0,20.9,1
+Autre,43,Female,NY,54,General Practice,Self-Pay,6,3,88,Autre,2.8,4.9,4.3,4.0,85,0,0,0,22.1,1
+Autre,79,Male,TX,92,Family Medicine,Self-Pay,1,1,103,Autre,2.7,4.3,2.5,4.5,541,0,0,2,16.6,1
+Autre,58,Female,PA,2,Family Medicine,Medicare,2,0,66,Autre,3.2,3.9,2.4,4.0,385,0,0,1,38.3,0
+Autre,61,Female,CA,9,Pediatrics,Medicaid,10,1,468,Autre,2.2,4.0,4.5,3.9,145,0,0,3,39.1,0
+Autre,73,Male,IL,119,Cardiology,Medicare,13,2,105,Autre,2.7,3.9,3.5,3.7,450,0,0,1,39.2,0
+Autre,43,Male,GA,31,Cardiology,Medicaid,9,1,541,Autre,1.8,2.9,3.9,2.9,1509,0,0,1,44.6,1
+Autre,67,Male,OH,61,Internal Medicine,Private,1,1,561,Autre,4.8,3.2,2.7,2.9,1263,0,0,0,41.1,1
+Autre,73,Female,MI,70,Cardiology,Private,5,5,448,Autre,4.1,4.0,3.8,4.3,762,0,0,0,38.6,1
+Autre,51,Male,FL,59,Orthopedics,Self-Pay,6,5,78,Autre,1.7,2.1,3.7,2.6,355,0,0,3,7.0,1
+Autre,46,Female,NC,111,Family Medicine,Private,2,1,286,Autre,4.2,2.3,4.4,2.6,1652,0,0,3,44.9,1
+Autre,50,Male,GA,109,Pediatrics,Medicaid,9,1,480,Autre,2.2,2.1,2.5,3.7,1585,0,0,3,40.3,0
+Autre,52,Female,NY,120,Orthopedics,Medicaid,4,1,656,Autre,2.5,4.9,4.2,2.9,1243,0,0,2,11.6,0
+Autre,75,Male,PA,66,Family Medicine,Medicare,7,2,239,Autre,4.0,3.9,2.8,4.2,271,0,0,3,11.2,0
+Autre,69,Male,NC,80,Orthopedics,Self-Pay,15,0,38,Autre,3.7,4.4,4.2,3.2,415,0,0,2,40.2,1
+Autre,62,Female,TX,16,Orthopedics,Private,7,2,257,Autre,2.7,2.6,4.3,3.6,1963,0,0,1,22.5,1
+Autre,42,Female,OH,98,Pediatrics,Private,4,0,249,Autre,4.3,5.0,4.9,4.5,730,0,0,1,40.9,0
+Autre,63,Female,PA,74,Neurology,Self-Pay,15,3,729,Autre,1.8,4.7,2.9,3.7,602,0,0,1,41.0,1
+Autre,50,Female,MI,119,Family Medicine,Medicaid,12,2,91,Autre,3.9,1.7,4.9,3.0,1164,0,0,3,46.4,1
+Autre,61,Male,FL,44,General Practice,Medicaid,11,2,343,Autre,2.5,4.6,4.2,4.1,1313,0,0,1,2.4,1
+Autre,55,Female,NC,47,Neurology,Medicaid,5,2,596,Autre,3.2,3.5,2.5,3.0,154,0,0,0,7.1,1
+Autre,58,Male,CA,89,Orthopedics,Self-Pay,13,1,220,Autre,4.0,3.7,3.3,3.1,683,0,0,0,30.0,0
+Autre,53,Female,IL,59,Family Medicine,Self-Pay,0,0,490,Autre,4.9,4.0,4.2,2.7,184,0,0,1,10.4,0
+Autre,69,Female,FL,93,Cardiology,Self-Pay,14,5,402,Autre,3.4,4.6,3.7,2.7,1249,0,0,0,24.2,0
+Autre,52,Female,IL,9,Neurology,Medicare,2,0,148,Autre,4.4,1.7,4.4,4.8,275,0,0,2,7.9,0
+Autre,49,Female,IL,24,Orthopedics,Private,1,0,551,Autre,4.9,3.2,3.2,4.0,1978,0,0,1,49.2,0
+Autre,45,Male,OH,41,Cardiology,Private,11,4,249,Autre,1.7,2.1,2.7,2.9,259,0,0,1,19.3,1
+Autre,71,Female,MI,26,Cardiology,Medicaid,9,3,160,Autre,3.8,4.8,4.8,3.0,307,0,0,3,21.3,0
+Autre,70,Female,FL,107,Internal Medicine,Medicaid,13,1,127,Autre,2.0,3.6,3.1,4.2,388,0,0,2,21.1,0
+Autre,67,Female,NY,58,Pediatrics,Private,1,0,218,Autre,4.9,4.6,3.9,4.7,1159,0,0,3,44.4,1
+Autre,38,Female,TX,62,General Practice,Self-Pay,14,2,559,Autre,1.8,2.1,2.3,4.7,1136,0,0,2,12.5,1
+Autre,46,Female,NC,17,General Practice,Private,13,2,632,Autre,2.3,4.2,4.3,3.6,1597,0,0,2,21.9,0
+Autre,53,Male,GA,1,Orthopedics,Self-Pay,4,3,489,Autre,3.5,3.0,3.1,3.4,453,0,0,3,12.5,1
+Autre,60,Male,TX,7,Family Medicine,Self-Pay,7,3,478,Autre,4.6,2.0,4.1,4.7,572,0,0,1,21.8,0
+Autre,57,Female,OH,93,Neurology,Self-Pay,4,2,267,Autre,3.8,1.9,3.0,4.7,1910,0,0,2,28.0,0
+Autre,60,Male,OH,44,Family Medicine,Self-Pay,10,0,97,Autre,1.8,3.3,4.4,2.5,501,0,0,3,18.0,1
+Autre,39,Female,GA,70,General Practice,Self-Pay,3,2,669,Autre,4.9,4.0,4.0,3.9,1797,0,0,0,5.8,1
+Autre,85,Female,MI,97,Cardiology,Private,11,5,271,Autre,2.3,4.1,4.2,2.5,1153,0,0,0,25.9,1
+Autre,58,Male,NC,68,Pediatrics,Medicaid,10,2,234,Autre,4.0,1.6,4.5,3.3,256,0,0,0,44.9,1
+Autre,72,Female,CA,20,Internal Medicine,Medicaid,8,4,459,Autre,3.8,4.9,3.6,4.7,1173,0,0,2,34.7,0
+Autre,56,Male,NY,49,Orthopedics,Private,2,0,448,Autre,3.5,2.6,4.6,2.8,370,0,0,3,19.0,0
+Autre,77,Male,IL,45,Neurology,Self-Pay,8,1,701,Autre,2.6,4.8,3.7,4.7,74,0,0,1,20.2,0
+Autre,58,Female,GA,97,Pediatrics,Medicaid,3,3,715,Autre,3.7,2.2,4.9,4.6,978,0,0,1,25.0,1
+Autre,49,Female,OH,112,Pediatrics,Private,0,0,145,Autre,1.7,2.0,3.3,4.1,1480,0,0,2,2.4,0
+Autre,19,Male,FL,117,Pediatrics,Self-Pay,10,4,158,Autre,4.4,2.2,3.4,4.4,885,0,0,0,9.7,1
+Autre,60,Male,PA,8,Orthopedics,Private,13,1,338,Autre,4.1,3.9,3.7,3.0,897,0,0,1,20.1,0
+Autre,46,Male,OH,4,General Practice,Private,13,5,630,Autre,1.7,3.2,2.8,3.9,1296,0,0,2,38.3,1
+Autre,71,Male,IL,115,Internal Medicine,Medicare,1,0,694,Autre,2.1,4.1,3.3,4.9,436,0,0,3,0.9,1
+Autre,63,Male,PA,35,General Practice,Medicaid,14,3,284,Autre,4.1,5.0,3.3,2.5,1158,0,0,2,6.7,1
+Autre,68,Female,FL,110,Neurology,Medicaid,11,5,706,Autre,2.3,2.3,2.0,4.8,362,0,0,2,24.2,1
+Autre,48,Male,FL,30,Cardiology,Private,5,2,547,Autre,4.3,4.3,4.7,4.1,1378,0,0,1,18.0,1
+Autre,35,Female,NC,71,Orthopedics,Self-Pay,9,3,577,Autre,4.3,4.1,4.7,3.5,1952,0,0,2,32.0,1
+Autre,59,Male,TX,27,Internal Medicine,Medicaid,8,1,461,Autre,4.6,2.3,2.2,2.8,1695,0,0,0,6.8,1
+Autre,32,Female,CA,51,Neurology,Private,9,4,687,Autre,2.0,4.1,4.5,2.7,213,0,0,0,38.8,1
+Autre,56,Female,NY,54,Family Medicine,Private,0,0,63,Autre,3.4,3.7,3.4,2.7,1388,0,0,1,24.2,1
+Autre,56,Male,GA,52,Orthopedics,Medicare,15,1,477,Autre,3.5,2.8,4.1,4.2,397,0,0,0,46.6,1
+Autre,66,Male,FL,105,Family Medicine,Private,5,4,720,Autre,2.5,2.5,4.3,3.9,960,0,0,2,20.4,1
+Autre,65,Female,TX,100,Family Medicine,Medicare,11,4,204,Autre,1.8,3.1,4.7,3.8,291,0,0,2,46.9,1
+Autre,61,Female,TX,21,Neurology,Medicare,13,4,29,Autre,4.1,3.4,2.4,3.0,297,0,0,0,29.8,0
+Autre,39,Female,NY,6,Neurology,Self-Pay,3,2,47,Autre,3.0,1.6,2.9,4.3,272,0,0,0,9.0,1
+Autre,73,Female,NY,97,Pediatrics,Medicare,11,3,51,Autre,4.7,4.0,2.6,4.6,340,0,0,2,15.2,1
+Autre,73,Male,PA,12,Orthopedics,Medicare,13,1,482,Autre,2.3,4.1,3.6,4.7,134,0,0,2,26.0,1
+Autre,58,Female,NY,93,Cardiology,Medicaid,11,5,184,Autre,2.0,2.4,3.2,4.6,1090,0,0,2,14.9,1
+Autre,61,Male,CA,100,Pediatrics,Private,3,2,650,Autre,1.7,4.5,2.6,3.2,76,0,0,0,29.4,0
+Autre,48,Female,OH,94,Pediatrics,Medicare,4,0,84,Autre,4.6,4.2,3.6,4.9,60,0,0,1,26.6,0
+Autre,77,Female,OH,67,Neurology,Medicare,3,0,228,Autre,2.8,3.3,2.5,4.3,462,0,0,1,35.2,1
+Autre,61,Female,NY,19,Orthopedics,Medicare,11,5,416,Autre,2.2,3.8,2.6,4.5,340,0,0,0,29.5,0
+Autre,46,Male,CA,44,Pediatrics,Medicaid,5,0,299,Autre,4.0,3.8,3.2,4.2,1896,0,0,2,7.3,0
+Autre,74,Male,IL,87,General Practice,Medicare,9,5,650,Autre,1.6,3.4,4.3,3.6,22,0,0,0,13.1,1
+Autre,53,Male,PA,110,Pediatrics,Medicare,7,4,64,Autre,3.2,2.8,3.5,2.5,407,0,0,3,36.4,1
+Autre,64,Male,PA,37,Family Medicine,Medicare,15,1,58,Autre,4.1,3.5,2.5,2.9,448,0,0,1,42.3,1
+Autre,61,Female,IL,87,Internal Medicine,Medicare,1,0,19,Autre,2.2,2.9,3.8,4.2,65,0,0,1,19.3,1
+Autre,68,Male,MI,94,Neurology,Self-Pay,4,1,727,Autre,2.0,2.3,4.6,3.3,1463,0,0,0,9.9,1
+Autre,51,Female,GA,63,Neurology,Private,3,3,729,Autre,3.4,2.5,4.0,4.4,1682,0,0,0,12.7,1
+Autre,38,Male,IL,112,Cardiology,Private,15,2,610,Autre,4.7,4.9,3.9,4.4,1903,0,0,1,9.3,1
+Autre,63,Female,TX,78,Neurology,Self-Pay,8,4,327,Autre,1.7,2.5,4.9,4.1,915,0,0,0,36.5,1
+Autre,66,Male,FL,45,Internal Medicine,Medicaid,10,0,68,Autre,1.6,3.8,4.4,2.7,1035,0,0,2,36.2,1
+Autre,25,Male,NY,5,General Practice,Medicare,14,3,495,Autre,2.6,3.6,3.0,2.7,243,0,0,3,22.7,1
+Autre,40,Male,FL,16,General Practice,Private,15,4,7,Autre,1.6,1.6,5.0,4.5,1112,0,0,1,41.4,1
+Autre,65,Female,PA,114,General Practice,Medicare,5,5,576,Autre,4.7,4.6,2.5,3.2,408,0,0,2,32.4,1
+Autre,33,Female,CA,96,Family Medicine,Private,11,0,291,Autre,3.0,2.3,4.5,3.9,591,0,0,0,26.1,1
+Autre,57,Female,MI,87,Family Medicine,Medicaid,11,1,648,Autre,3.6,3.9,2.7,3.9,815,0,0,1,24.3,0
+Autre,42,Female,OH,111,Cardiology,Medicaid,12,5,67,Autre,3.4,3.6,3.8,4.5,1068,0,0,2,1.4,1
+Autre,66,Female,NY,79,Internal Medicine,Self-Pay,10,5,72,Autre,2.4,2.7,2.7,4.1,1638,0,0,2,16.6,1
+Autre,52,Female,NC,113,Family Medicine,Self-Pay,7,2,512,Autre,4.0,4.4,3.8,4.3,1886,0,0,2,48.3,1
+Autre,33,Female,NC,5,General Practice,Medicare,0,0,375,Autre,2.9,4.6,3.9,4.6,358,0,0,3,46.1,1
+Autre,65,Female,FL,103,Orthopedics,Medicaid,9,0,386,Autre,4.9,1.7,4.6,4.6,1927,0,0,0,19.1,1
+Autre,61,Female,TX,105,Orthopedics,Medicare,0,0,184,Autre,2.7,4.0,3.7,4.6,84,0,0,1,23.4,0
+Autre,61,Male,MI,85,General Practice,Private,0,0,347,Autre,1.7,4.8,2.3,4.5,1487,0,0,0,28.0,0
+Autre,34,Female,FL,113,General Practice,Medicare,6,5,336,Autre,4.0,4.2,3.1,3.8,247,0,0,3,46.6,1
+Autre,67,Male,PA,107,General Practice,Medicare,15,0,723,Autre,3.9,1.6,4.6,4.0,292,0,0,2,49.0,1
+Autre,62,Male,NC,50,Pediatrics,Private,8,2,623,Autre,4.9,2.4,4.5,2.6,1190,0,0,1,36.2,1
+Autre,78,Female,CA,48,Internal Medicine,Medicare,4,3,450,Autre,4.8,3.2,2.1,5.0,214,0,0,2,30.9,0
+Autre,51,Male,GA,9,General Practice,Private,5,1,633,Autre,3.5,1.7,4.2,4.3,597,0,0,1,16.9,1
+Autre,61,Female,NC,64,Orthopedics,Private,9,0,696,Autre,4.4,4.6,2.2,4.2,150,0,0,3,27.4,1
+Autre,41,Male,NY,49,Internal Medicine,Private,7,3,32,Autre,4.3,3.6,2.4,4.6,1847,0,0,2,8.7,1
+Autre,68,Male,FL,16,Pediatrics,Medicaid,8,5,159,Autre,4.5,3.3,3.2,3.4,1324,0,0,1,5.6,1
+Autre,58,Female,FL,42,Orthopedics,Medicare,3,1,638,Autre,3.0,2.3,4.6,3.7,153,0,0,0,34.9,1
+Autre,41,Male,NC,120,General Practice,Medicaid,4,3,654,Autre,1.6,2.4,4.0,2.8,1749,0,0,3,19.3,1
+Autre,44,Male,GA,99,Orthopedics,Medicaid,12,0,462,Autre,2.7,4.1,2.2,4.1,1468,0,0,2,15.4,1
+Autre,64,Female,NY,7,Cardiology,Medicaid,10,4,3,Autre,4.5,3.6,2.1,3.9,182,0,0,0,22.3,1
+Autre,67,Female,GA,47,Family Medicine,Medicaid,8,0,565,Autre,2.2,5.0,2.9,2.9,1743,0,0,0,18.4,1
+Autre,41,Female,TX,26,Cardiology,Medicaid,14,0,670,Autre,3.5,4.9,4.9,2.7,745,0,0,0,6.4,1
+Autre,55,Male,NY,86,Neurology,Self-Pay,8,4,670,Autre,3.9,4.1,2.3,3.3,1488,0,0,0,1.9,1
+Autre,34,Male,MI,92,General Practice,Medicaid,12,3,52,Autre,3.7,4.0,4.6,4.7,1661,0,0,2,19.3,1
+Autre,42,Male,TX,14,Pediatrics,Private,1,0,635,Autre,4.7,4.5,4.5,4.8,547,0,0,0,16.2,1
+Autre,44,Male,IL,14,Neurology,Medicare,11,4,475,Autre,3.2,3.9,4.5,3.5,458,0,0,2,43.8,1
+Autre,71,Female,CA,116,Cardiology,Medicaid,14,2,243,Autre,4.7,3.2,4.8,2.5,1206,0,0,2,17.3,0
+Autre,29,Female,IL,59,Cardiology,Self-Pay,15,0,132,Autre,4.9,3.8,2.5,4.5,314,0,0,0,41.4,1
+Autre,46,Female,MI,9,Orthopedics,Medicaid,15,4,23,Autre,3.1,3.6,3.8,3.1,730,0,0,3,20.1,1
+Autre,29,Female,IL,96,General Practice,Private,6,3,700,Autre,3.1,4.3,3.9,4.7,1258,0,0,2,35.0,1
+Autre,62,Male,GA,30,General Practice,Medicare,1,0,180,Autre,2.2,2.8,4.2,4.1,481,0,0,2,3.7,0
+Autre,51,Male,TX,53,Family Medicine,Medicare,1,0,682,Autre,3.8,1.6,2.3,3.8,228,0,0,0,39.6,0
+Autre,48,Male,NC,63,Pediatrics,Medicare,10,3,171,Autre,4.7,3.1,4.6,3.3,53,0,0,1,27.0,1
+Autre,31,Male,IL,24,Pediatrics,Private,11,5,236,Autre,2.5,3.1,4.7,4.2,1481,0,0,0,3.1,1
+Autre,48,Male,NY,24,General Practice,Medicare,13,0,391,Autre,2.2,3.5,3.7,4.5,344,0,0,1,46.8,1
+Autre,37,Female,FL,9,Cardiology,Private,14,1,34,Autre,2.0,2.3,4.6,4.8,1577,0,0,1,33.5,1
+Autre,51,Female,FL,38,Neurology,Self-Pay,2,1,215,Autre,2.1,3.7,3.7,3.1,1715,0,0,0,21.8,1
+Autre,86,Female,IL,112,Family Medicine,Self-Pay,12,5,677,Autre,1.5,4.2,3.2,2.6,1087,0,0,2,37.3,1
+Autre,68,Female,IL,60,Family Medicine,Self-Pay,11,5,446,Autre,3.1,2.8,3.6,3.3,1216,0,0,0,10.1,1
+Autre,57,Female,GA,62,Family Medicine,Medicare,15,1,19,Autre,2.4,4.0,3.7,3.6,263,0,0,0,0.7,0
+Autre,73,Female,FL,45,General Practice,Private,3,3,491,Autre,4.0,4.7,4.8,2.6,780,0,0,1,29.0,0
+Autre,37,Male,PA,13,Internal Medicine,Medicaid,15,1,334,Autre,3.9,2.4,3.5,2.8,1191,0,0,1,37.7,1
+Autre,76,Female,TX,79,Neurology,Medicaid,0,0,493,Autre,3.9,5.0,2.5,4.9,141,0,0,0,42.8,1
+Autre,20,Female,GA,31,Cardiology,Self-Pay,14,5,484,Autre,3.4,4.9,2.0,4.4,444,0,0,1,20.6,1
+Autre,54,Male,NY,13,Family Medicine,Self-Pay,1,0,683,Autre,4.5,4.5,4.6,4.2,939,0,0,2,47.5,0
+Autre,70,Female,OH,88,Orthopedics,Medicaid,10,2,151,Autre,3.5,4.7,3.4,4.1,871,0,0,1,37.2,0
+Autre,67,Male,TX,58,Neurology,Private,2,1,398,Autre,3.6,4.9,4.0,4.9,1396,0,0,0,5.4,0
+Autre,57,Male,OH,9,Orthopedics,Self-Pay,4,1,183,Autre,4.1,2.1,3.9,3.5,340,0,0,1,34.5,1
+Autre,61,Male,CA,34,Cardiology,Medicaid,8,3,456,Autre,4.3,1.7,4.1,4.2,1538,0,0,1,40.9,1
+Autre,53,Male,OH,114,Orthopedics,Medicare,5,3,247,Autre,2.9,3.9,3.4,3.4,358,0,0,1,28.3,1
+Autre,67,Male,FL,89,Orthopedics,Private,4,2,266,Autre,3.0,5.0,4.8,2.9,1073,0,0,2,35.0,0
+Autre,72,Male,NC,94,Internal Medicine,Self-Pay,4,1,288,Autre,2.9,2.3,2.6,3.0,1241,0,0,0,1.2,1
+Autre,59,Female,OH,94,Cardiology,Self-Pay,14,1,271,Autre,4.7,2.6,4.8,4.1,620,0,0,2,34.0,0
+Autre,44,Female,NC,69,Neurology,Private,14,2,206,Autre,4.4,3.7,3.2,2.7,1733,0,0,3,31.9,1
+Autre,34,Male,MI,51,Pediatrics,Medicaid,5,1,226,Autre,3.3,3.2,3.8,3.5,1100,0,0,2,3.7,1
+Autre,58,Male,TX,118,General Practice,Medicare,5,4,100,Autre,2.8,2.6,4.5,4.4,403,0,0,0,5.5,1
+Autre,41,Male,NC,11,Cardiology,Medicaid,13,1,306,Autre,2.6,4.9,4.7,4.9,864,0,0,0,40.0,1
+Autre,62,Male,NC,76,Orthopedics,Medicaid,1,0,465,Autre,3.6,3.0,3.4,3.0,737,0,0,2,47.8,1
+Autre,46,Female,TX,64,Internal Medicine,Self-Pay,4,1,527,Autre,2.1,1.7,3.8,4.7,883,0,0,2,15.8,1
+Autre,54,Male,NC,114,Pediatrics,Medicaid,0,0,176,Autre,4.8,2.8,4.3,2.7,82,0,0,0,35.6,0
+Autre,67,Male,OH,51,Pediatrics,Self-Pay,8,4,600,Autre,4.6,1.9,3.8,3.2,617,0,0,2,10.5,0
+Autre,18,Female,GA,64,Cardiology,Self-Pay,3,0,240,Autre,2.1,4.4,4.2,4.6,1577,0,0,3,20.6,0
+Autre,31,Female,FL,82,Neurology,Medicaid,3,1,172,Autre,3.7,2.1,3.5,3.7,484,0,0,3,34.8,1
+Autre,63,Female,FL,84,Orthopedics,Medicaid,14,4,475,Autre,3.5,4.8,3.1,5.0,978,0,0,2,38.2,1
+Autre,62,Male,FL,13,Neurology,Medicare,15,4,361,Autre,1.8,2.3,2.8,4.0,240,0,0,3,38.4,1
+Autre,79,Female,OH,11,Cardiology,Self-Pay,5,3,630,Autre,1.5,3.9,4.9,4.5,691,0,0,0,42.0,1
+Autre,41,Female,TX,7,Pediatrics,Medicare,5,0,157,Autre,4.6,1.9,2.3,4.3,418,0,0,3,21.5,1
+Autre,52,Male,NC,113,Cardiology,Self-Pay,7,4,184,Autre,3.3,2.9,5.0,3.1,941,0,0,2,45.1,0
+Autre,60,Male,NY,85,Orthopedics,Private,14,4,528,Autre,1.5,1.7,2.6,4.4,76,0,0,2,23.7,1
+Autre,80,Female,NY,87,Orthopedics,Medicaid,13,3,654,Autre,3.9,2.7,3.9,3.8,154,0,0,1,31.3,0
+Autre,58,Male,MI,57,Pediatrics,Self-Pay,14,4,374,Autre,4.9,1.6,2.1,4.9,479,0,0,1,40.5,1
+Autre,26,Female,IL,70,Cardiology,Medicaid,6,0,224,Autre,3.3,1.5,4.8,4.0,686,0,0,3,32.1,1
+Autre,70,Female,NY,105,Neurology,Self-Pay,6,4,37,Autre,5.0,2.3,2.3,3.9,1002,0,0,1,7.4,0
+Autre,62,Male,MI,15,Pediatrics,Private,4,3,41,Autre,4.0,1.8,2.9,4.1,100,0,0,0,49.4,0
+Autre,60,Male,OH,64,Orthopedics,Medicaid,9,4,540,Autre,4.5,3.4,3.4,4.5,819,0,0,0,11.2,1
+Autre,35,Female,IL,115,General Practice,Private,8,3,451,Autre,4.6,2.9,4.2,4.1,1299,0,0,3,18.5,1
+Autre,35,Male,PA,30,Cardiology,Private,1,1,273,Autre,4.0,4.5,2.8,5.0,358,0,0,1,32.4,1
+Autre,76,Female,OH,113,Cardiology,Self-Pay,10,1,191,Autre,4.3,4.1,3.4,2.7,974,0,0,3,7.0,0
+Autre,65,Male,FL,89,Orthopedics,Self-Pay,3,2,418,Autre,2.0,4.2,3.1,4.5,1846,0,0,2,26.2,1
+Autre,31,Female,NY,56,Neurology,Medicare,8,3,691,Autre,2.6,4.1,4.1,4.1,36,0,0,1,44.5,1
+Autre,55,Male,PA,3,Internal Medicine,Medicare,4,1,541,Autre,1.6,3.9,3.6,2.9,249,0,0,3,7.6,1
+Autre,40,Male,NC,35,General Practice,Medicaid,6,4,685,Autre,1.8,1.7,2.8,3.7,1400,0,0,2,17.4,1
+Autre,49,Female,TX,51,Orthopedics,Private,2,1,205,Autre,3.9,2.0,2.2,4.2,798,0,0,1,44.7,0
+Autre,38,Male,MI,51,Family Medicine,Medicaid,9,0,704,Autre,4.9,4.6,4.6,4.9,1765,0,0,1,37.2,1
+Autre,31,Female,GA,18,Cardiology,Medicaid,12,2,16,Autre,2.8,2.5,2.2,4.6,705,0,0,3,11.6,1
+Autre,18,Female,FL,100,Pediatrics,Self-Pay,12,4,252,Autre,2.0,2.6,4.0,2.7,236,0,0,1,17.9,1
+Autre,31,Female,FL,81,Pediatrics,Private,2,2,268,Autre,2.2,4.9,2.2,2.8,739,0,0,3,17.1,1
+Autre,63,Female,GA,76,Orthopedics,Medicare,14,4,114,Autre,3.9,2.7,2.4,3.5,484,0,0,0,19.9,1
+Autre,78,Male,CA,11,Orthopedics,Self-Pay,14,4,356,Autre,2.7,3.6,3.7,4.2,1029,0,0,1,29.1,0
+Autre,51,Male,TX,118,Neurology,Medicaid,2,2,33,Autre,3.4,3.5,2.3,3.7,1852,0,0,3,3.9,0
+Autre,49,Female,NC,66,Family Medicine,Self-Pay,2,0,142,Autre,3.5,1.6,4.7,3.9,1373,0,0,1,7.6,1
+Autre,72,Male,NY,32,Internal Medicine,Medicare,5,3,167,Autre,2.9,2.1,4.9,4.8,387,0,0,1,36.7,0
+Autre,36,Female,NC,76,Neurology,Medicare,11,0,48,Autre,1.7,1.9,3.4,3.7,326,0,0,0,38.8,1
+Autre,20,Female,FL,87,General Practice,Medicare,3,3,518,Autre,2.2,1.9,2.1,3.0,471,0,0,1,32.8,1
+Autre,37,Female,IL,19,Cardiology,Medicare,7,4,642,Autre,1.6,3.7,2.4,4.1,153,0,0,0,20.0,0
+Autre,51,Male,NC,117,Family Medicine,Private,1,1,278,Autre,2.2,2.5,4.7,4.3,1115,0,0,0,21.6,0
+Autre,72,Male,NY,25,Pediatrics,Private,4,4,525,Autre,3.8,3.8,4.6,3.3,1912,0,0,3,44.1,1
+Autre,39,Female,IL,112,Pediatrics,Medicare,2,2,115,Autre,4.5,3.8,3.6,3.9,39,0,0,0,28.0,1
+Autre,37,Male,CA,84,Neurology,Private,13,3,501,Autre,3.0,2.7,4.6,3.1,591,0,0,3,37.9,1
+Autre,71,Male,FL,82,Neurology,Medicare,10,4,120,Autre,4.5,2.6,3.7,5.0,495,0,0,0,3.4,0
+Autre,59,Female,MI,37,Family Medicine,Medicare,15,0,54,Autre,3.3,3.6,2.8,2.8,20,0,0,0,28.4,0
+Autre,58,Female,PA,34,General Practice,Medicaid,10,0,156,Autre,2.2,3.9,4.9,3.6,673,0,0,0,38.1,0
+Autre,61,Male,IL,115,Neurology,Self-Pay,9,0,379,Autre,2.4,4.5,3.7,4.3,1469,0,0,1,34.8,1
+Autre,46,Male,IL,95,Neurology,Self-Pay,0,0,239,Autre,4.0,2.6,3.5,3.6,204,0,0,1,26.7,1
+Autre,55,Female,NC,40,Neurology,Private,9,5,65,Autre,2.1,2.4,2.0,2.6,444,0,0,2,23.1,1
+Autre,41,Male,IL,48,Orthopedics,Self-Pay,7,5,527,Autre,2.6,2.2,3.3,3.2,880,0,0,0,17.0,1
+Autre,78,Male,PA,40,Orthopedics,Medicaid,4,0,697,Autre,2.3,3.7,2.9,3.4,900,0,0,1,43.4,1
+Autre,36,Female,IL,83,Neurology,Self-Pay,1,0,163,Autre,4.3,3.4,3.1,3.3,1601,0,0,2,47.1,1
+Autre,28,Female,CA,37,Neurology,Private,9,0,228,Autre,4.1,2.4,4.1,4.7,124,0,0,0,12.3,1
+Autre,73,Female,NY,93,Family Medicine,Self-Pay,4,1,423,Autre,3.3,3.0,4.3,4.7,120,0,0,1,22.0,0
+Autre,65,Male,TX,46,Internal Medicine,Self-Pay,0,0,413,Autre,3.9,4.8,3.1,5.0,313,0,0,3,1.3,0
+Autre,51,Female,FL,65,Neurology,Self-Pay,6,0,690,Autre,1.6,3.6,3.2,3.7,1048,0,0,2,23.3,1
+Autre,70,Female,PA,51,General Practice,Medicare,12,2,505,Autre,4.6,3.6,3.4,4.8,359,0,0,0,8.0,1
+Autre,42,Female,PA,39,Neurology,Medicaid,13,0,386,Autre,1.5,4.9,4.9,3.1,1027,0,0,1,44.3,1
+Autre,48,Female,MI,23,Family Medicine,Medicare,7,5,454,Autre,2.0,4.1,2.4,4.9,97,0,0,3,30.9,0
+Autre,62,Female,CA,87,General Practice,Self-Pay,5,4,368,Autre,2.8,4.6,2.9,3.1,1922,0,0,2,6.8,1
+Autre,49,Female,NY,96,Orthopedics,Private,10,1,357,Autre,4.5,3.5,2.5,4.3,264,0,0,3,34.9,1
+Autre,49,Male,IL,107,Family Medicine,Medicaid,11,5,183,Autre,2.8,2.3,4.6,3.6,1619,0,0,0,45.6,0
+Autre,71,Female,CA,49,Pediatrics,Private,11,4,575,Autre,2.6,2.5,2.3,3.0,1665,0,0,3,24.2,1
+Autre,52,Male,OH,38,Pediatrics,Medicaid,2,1,668,Autre,4.2,2.7,3.4,4.9,95,0,0,3,8.0,1
+Autre,65,Male,CA,47,Neurology,Self-Pay,15,1,251,Autre,3.8,2.9,3.6,3.9,1012,0,0,3,47.9,1
+Autre,46,Female,NC,39,Neurology,Medicaid,3,2,730,Autre,3.4,4.6,4.1,2.9,172,0,0,0,47.3,1
+Autre,61,Male,IL,111,General Practice,Private,5,5,722,Autre,2.9,4.6,4.7,3.6,1702,0,0,2,19.4,1
+Autre,69,Male,NY,52,Orthopedics,Self-Pay,6,0,521,Autre,3.1,1.5,4.2,3.5,1336,0,0,0,35.8,1
+Autre,26,Male,FL,68,Internal Medicine,Private,5,5,231,Autre,2.9,4.6,3.3,3.0,68,0,0,0,6.3,1
+Autre,61,Male,NY,90,Neurology,Medicare,13,0,110,Autre,2.1,4.6,2.9,4.0,230,0,0,3,25.0,1
+Autre,48,Female,FL,92,Pediatrics,Medicaid,13,2,210,Autre,4.6,1.8,2.5,4.4,1582,0,0,0,5.1,1
+Autre,65,Female,NC,28,Pediatrics,Medicaid,5,3,185,Autre,4.6,2.7,3.9,4.1,1170,0,0,0,45.6,1
+Autre,43,Female,IL,36,Neurology,Self-Pay,12,4,716,Autre,3.3,4.0,2.9,4.7,108,0,0,2,10.6,1
+Autre,40,Female,TX,58,Neurology,Medicaid,9,4,5,Autre,3.8,3.0,4.7,3.0,1676,0,0,2,27.2,1
+Autre,71,Male,FL,113,General Practice,Medicaid,8,1,496,Autre,4.1,2.9,2.7,3.8,225,0,0,0,39.5,1
+Autre,56,Female,GA,72,Family Medicine,Private,13,2,314,Autre,4.9,2.9,4.6,2.6,1061,0,0,0,3.9,0
+Autre,32,Male,OH,28,Pediatrics,Medicaid,6,2,212,Autre,4.3,3.6,4.6,2.9,417,0,0,0,49.2,0
+Autre,37,Female,GA,5,Internal Medicine,Private,5,0,677,Autre,2.8,3.7,3.1,2.5,384,0,0,1,16.7,1
+Autre,44,Male,CA,62,General Practice,Medicaid,6,3,574,Autre,2.9,1.9,3.7,2.7,1467,0,0,2,13.8,1
+Autre,54,Male,IL,36,Pediatrics,Medicare,11,4,515,Autre,2.4,2.1,4.3,2.9,62,0,0,1,38.5,1
+Autre,66,Male,OH,28,Internal Medicine,Medicare,12,4,718,Autre,4.9,3.4,2.7,4.1,56,0,0,1,9.1,1
+Autre,35,Female,NC,23,Family Medicine,Medicare,2,1,462,Autre,4.6,3.9,3.2,4.2,141,0,0,3,31.9,0
+Autre,61,Female,CA,88,Pediatrics,Medicare,3,1,254,Autre,1.8,3.2,4.5,3.2,233,0,0,3,30.0,0
+Autre,41,Female,TX,38,Family Medicine,Self-Pay,1,0,132,Autre,3.5,2.8,5.0,3.0,651,0,0,0,1.6,1
+Autre,90,Male,PA,70,Family Medicine,Medicare,13,2,349,Autre,2.3,3.7,2.3,3.4,191,0,0,1,17.4,1
+Autre,71,Male,FL,27,Pediatrics,Self-Pay,1,0,422,Autre,4.4,4.4,3.9,3.7,1837,0,0,0,41.6,1
+Autre,85,Male,NC,2,Orthopedics,Self-Pay,11,1,470,Autre,4.7,2.1,4.5,4.3,921,0,0,1,31.4,0
+Autre,39,Male,NY,111,Orthopedics,Private,4,3,559,Autre,4.2,4.0,4.1,4.6,1851,0,0,0,35.3,1
+Autre,61,Female,MI,44,Family Medicine,Private,15,2,117,Autre,1.8,1.8,3.1,2.8,1841,0,0,0,31.7,1
+Autre,27,Male,CA,100,Internal Medicine,Private,0,0,493,Autre,4.6,4.8,3.8,4.8,1943,0,0,3,26.3,1
+Autre,26,Male,CA,88,General Practice,Private,15,4,198,Autre,2.4,2.3,4.8,4.9,159,0,0,2,28.6,1
+Autre,51,Male,IL,71,Family Medicine,Medicare,13,5,404,Autre,2.7,4.7,2.6,2.9,407,0,0,3,30.3,0
+Autre,57,Female,PA,19,Neurology,Medicaid,3,3,260,Autre,2.0,4.5,4.5,3.4,1195,0,0,3,46.4,1
+Autre,66,Male,CA,90,Pediatrics,Medicare,7,5,340,Autre,4.7,4.4,2.9,3.7,273,0,0,1,1.2,0
+Autre,45,Female,NY,55,Orthopedics,Self-Pay,2,2,431,Autre,2.0,1.9,3.9,3.7,1940,0,0,0,22.6,1
+Autre,48,Female,CA,9,Orthopedics,Medicare,1,0,522,Autre,1.5,4.4,4.6,4.3,423,0,0,1,12.2,1
+Autre,59,Female,FL,91,Pediatrics,Medicaid,2,0,539,Autre,5.0,3.6,2.6,4.0,1943,0,0,2,34.8,1
+Autre,51,Male,OH,104,Orthopedics,Medicaid,15,1,284,Autre,4.0,3.8,2.4,3.1,915,0,0,1,0.6,0
+Autre,34,Male,FL,8,General Practice,Medicare,8,3,661,Autre,3.9,3.9,4.4,3.3,87,0,0,2,46.2,0
+Autre,74,Male,PA,104,Pediatrics,Self-Pay,7,2,26,Autre,3.8,2.1,3.1,4.7,1886,0,0,2,4.4,1
+Autre,45,Female,NC,52,Pediatrics,Medicare,13,3,380,Autre,4.1,3.2,3.1,3.1,465,0,0,0,10.4,1
+Autre,48,Male,FL,21,Pediatrics,Private,0,0,635,Autre,1.5,3.7,4.7,3.4,135,0,0,2,29.3,0
+Autre,47,Female,PA,23,Neurology,Self-Pay,2,1,626,Autre,4.5,1.7,4.9,3.8,1826,0,0,2,17.4,1
+Autre,47,Female,NY,3,Family Medicine,Private,15,2,484,Autre,4.4,2.5,2.8,2.6,298,0,0,3,38.5,1
+Autre,18,Male,NY,118,Neurology,Medicaid,14,5,62,Autre,1.7,2.2,2.5,3.2,1682,0,0,3,20.1,1
+Autre,62,Male,PA,76,Family Medicine,Medicaid,0,0,604,Autre,1.7,3.0,3.0,3.0,872,0,0,0,4.2,1
+Autre,45,Male,NY,31,Cardiology,Self-Pay,11,5,42,Autre,4.3,1.5,4.8,4.5,951,0,0,1,23.7,1
+Autre,34,Female,NC,80,Neurology,Self-Pay,14,0,417,Autre,3.4,3.5,4.5,3.2,1371,0,0,0,15.6,1
+Autre,30,Male,IL,67,Neurology,Self-Pay,11,3,476,Autre,2.2,4.1,4.6,4.3,135,0,0,2,31.5,1
+Autre,51,Male,OH,3,General Practice,Medicare,11,3,277,Autre,4.5,1.6,3.1,2.6,37,0,0,1,1.2,0
+Autre,31,Female,IL,101,Internal Medicine,Private,0,0,231,Autre,2.1,3.1,4.4,3.3,1005,0,0,0,37.8,1
+Autre,41,Female,NY,25,General Practice,Self-Pay,3,1,689,Autre,4.3,2.6,4.1,3.5,1899,0,0,3,32.1,1
+Autre,59,Male,IL,32,Internal Medicine,Medicaid,6,3,589,Autre,2.1,2.8,3.3,3.4,1408,0,0,2,38.7,1
+Autre,30,Male,OH,43,Neurology,Self-Pay,1,1,508,Autre,1.7,2.2,3.1,4.2,1291,0,0,0,49.9,1
+Autre,52,Male,NC,59,Neurology,Medicaid,14,1,449,Autre,3.0,2.4,3.4,4.6,997,0,0,1,12.5,1
+Autre,54,Male,FL,104,Orthopedics,Medicare,2,2,179,Autre,1.6,3.2,2.6,4.3,337,0,0,3,13.7,0
+Autre,33,Female,TX,38,Orthopedics,Medicare,13,3,410,Autre,3.0,4.3,4.1,4.6,362,0,0,0,30.6,1
+Autre,61,Male,GA,75,Family Medicine,Private,14,5,63,Autre,5.0,4.6,3.5,3.1,1073,0,0,0,19.6,1
+Autre,50,Female,NY,63,Family Medicine,Medicaid,13,3,199,Autre,4.6,3.8,4.5,3.2,1273,0,0,0,43.6,1
+Autre,37,Male,GA,35,Neurology,Medicare,7,4,412,Autre,2.1,1.5,3.8,4.4,226,0,0,2,22.6,1
+Autre,67,Female,PA,7,Neurology,Medicaid,8,5,91,Autre,3.7,4.4,2.5,3.2,527,0,0,2,31.4,0
+Autre,65,Female,FL,114,General Practice,Medicaid,8,5,502,Autre,2.3,4.3,2.0,4.4,279,0,0,1,42.7,1
+Autre,34,Female,CA,90,Orthopedics,Self-Pay,12,5,152,Autre,1.6,3.5,4.0,2.6,185,0,0,1,48.0,1
+Autre,68,Female,OH,101,Internal Medicine,Medicare,14,1,124,Autre,4.8,4.1,2.4,4.9,140,0,0,0,11.9,0
+Autre,46,Male,NC,2,Cardiology,Medicaid,10,3,673,Autre,2.8,4.5,5.0,4.5,1959,0,0,3,1.4,1
+Autre,65,Male,NC,52,Orthopedics,Private,4,1,376,Autre,4.5,4.5,3.1,3.5,909,0,0,2,6.5,0
+Autre,65,Male,MI,73,General Practice,Private,13,5,263,Autre,4.2,2.3,3.6,4.9,1798,0,0,0,42.0,1
+Autre,55,Male,GA,70,Internal Medicine,Self-Pay,1,1,135,Autre,4.8,3.1,4.9,2.6,1572,0,0,0,24.3,1
+Autre,71,Male,IL,56,Internal Medicine,Private,10,4,284,Autre,3.8,4.6,4.0,3.1,71,0,0,2,34.7,1
+Autre,48,Female,CA,87,Neurology,Self-Pay,5,2,332,Autre,2.9,2.0,4.7,4.5,1637,0,0,3,28.7,1
+Autre,73,Female,OH,27,Neurology,Medicare,9,5,37,Autre,4.2,2.3,4.0,3.7,248,0,0,1,20.1,1
+Autre,51,Female,OH,23,Neurology,Self-Pay,3,2,82,Autre,2.4,3.7,4.3,3.3,262,0,0,2,37.8,1
+Autre,22,Male,PA,4,Neurology,Medicare,14,2,225,Autre,2.8,1.7,4.2,3.6,56,0,0,2,17.6,1
+Autre,61,Male,PA,63,Internal Medicine,Medicaid,2,0,108,Autre,2.6,2.8,4.0,3.3,1472,0,0,2,2.3,1
+Autre,25,Female,FL,10,General Practice,Medicaid,8,4,116,Autre,3.8,3.4,2.6,4.2,933,0,0,3,33.9,0
+Autre,71,Male,GA,117,Neurology,Self-Pay,0,0,412,Autre,2.3,3.4,4.5,3.4,1560,0,0,3,26.1,1
+Autre,32,Female,CA,67,Orthopedics,Private,1,0,143,Autre,4.2,4.7,3.0,2.6,1685,0,0,3,2.6,0
+Autre,63,Female,PA,28,Family Medicine,Medicare,6,0,683,Autre,2.0,2.0,4.4,3.0,82,0,0,1,22.9,1
+Autre,84,Female,NY,94,General Practice,Self-Pay,11,3,264,Autre,2.9,1.9,4.9,4.0,1492,0,0,3,7.0,0
+Autre,68,Male,NC,19,Cardiology,Medicaid,8,4,594,Autre,2.0,3.4,2.5,5.0,875,0,0,3,44.0,1
+Autre,44,Male,OH,109,Internal Medicine,Medicaid,13,4,179,Autre,2.6,2.5,4.5,4.5,1010,0,0,1,13.4,1
+Autre,68,Male,MI,98,Pediatrics,Medicare,1,0,27,Autre,3.2,3.0,4.7,4.6,373,0,0,1,26.4,0
+Autre,59,Female,MI,17,Internal Medicine,Medicare,0,0,266,Autre,2.9,3.9,2.4,4.6,442,0,0,1,45.2,1
+Autre,69,Female,GA,59,Cardiology,Medicaid,8,1,115,Autre,4.2,3.9,2.1,4.0,451,0,0,3,12.8,0
+Autre,56,Female,IL,113,Pediatrics,Medicaid,5,1,39,Autre,3.9,3.9,3.9,3.4,1024,0,0,3,19.1,1
+Autre,78,Female,FL,44,General Practice,Medicaid,14,4,90,Autre,1.5,4.6,3.4,3.3,561,0,0,3,35.7,1
+Autre,81,Female,IL,115,Cardiology,Self-Pay,0,0,36,Autre,3.8,2.7,2.6,2.9,533,0,0,0,40.8,1
+Autre,72,Female,OH,24,Pediatrics,Self-Pay,9,0,364,Autre,2.7,4.2,4.7,4.7,1617,0,0,2,10.4,1
+Autre,69,Female,CA,102,Orthopedics,Self-Pay,0,0,548,Autre,1.9,2.8,4.2,4.8,1757,0,0,1,34.8,1
+Autre,59,Female,NC,98,Orthopedics,Medicaid,4,3,292,Autre,2.1,3.7,2.7,4.4,174,0,0,3,2.4,0
+Autre,72,Female,TX,62,Orthopedics,Medicare,9,0,347,Autre,4.9,3.0,4.4,3.6,62,0,0,1,20.9,1
+Autre,40,Male,NC,87,General Practice,Medicare,2,1,513,Autre,3.1,3.3,4.3,3.6,57,0,0,2,7.3,1
+Autre,48,Female,OH,35,Internal Medicine,Medicare,15,2,237,Autre,4.8,3.5,4.6,3.9,311,0,0,1,36.6,1
+Autre,18,Female,IL,30,Family Medicine,Medicaid,9,0,179,Autre,3.2,2.1,3.1,3.6,1126,0,0,2,25.3,1
+Autre,69,Male,TX,120,Family Medicine,Medicaid,8,5,142,Autre,4.9,1.7,2.9,4.2,539,0,0,3,0.6,0
+Autre,41,Female,CA,20,Internal Medicine,Self-Pay,12,4,511,Autre,4.1,4.8,3.8,3.9,395,0,0,2,49.1,0
+Autre,63,Female,TX,47,Cardiology,Medicaid,9,2,474,Autre,2.6,2.9,4.4,4.8,590,0,0,2,19.2,0
+Autre,88,Female,PA,40,Neurology,Medicaid,3,1,55,Autre,3.1,4.2,2.1,4.8,663,0,0,2,37.0,0
+Autre,38,Male,NC,63,Family Medicine,Private,11,2,109,Autre,2.4,5.0,3.6,3.8,1421,0,0,0,26.9,1
+Autre,23,Female,PA,18,Cardiology,Private,7,2,323,Autre,1.6,2.4,4.5,3.1,436,0,0,1,27.5,1
+Autre,64,Female,CA,33,Neurology,Medicare,3,2,672,Autre,4.4,4.8,3.0,4.5,28,0,0,1,22.3,1
+Autre,76,Male,TX,97,Neurology,Medicare,4,0,661,Autre,2.0,2.7,3.4,2.5,165,0,0,2,18.8,0
+Autre,84,Male,PA,87,Pediatrics,Medicare,10,4,472,Autre,2.3,3.8,3.5,4.0,120,0,0,2,2.1,1
+Autre,52,Female,FL,77,Family Medicine,Self-Pay,1,1,447,Autre,2.9,4.8,3.0,2.6,1248,0,0,3,46.7,1
+Autre,63,Male,MI,104,Internal Medicine,Private,0,0,413,Autre,2.9,2.8,2.6,4.8,1414,0,0,3,0.8,1
+Autre,63,Female,CA,42,Cardiology,Medicaid,15,0,657,Autre,4.7,2.7,2.0,4.3,1876,0,0,1,18.2,0
+Autre,39,Male,NC,61,Orthopedics,Private,11,3,104,Autre,4.2,4.2,2.4,3.1,511,0,0,2,36.0,0
+Autre,76,Male,GA,99,General Practice,Private,3,1,39,Autre,3.8,4.4,4.6,4.7,131,0,0,1,20.2,1
+Autre,67,Female,OH,120,General Practice,Self-Pay,12,4,533,Autre,3.9,3.9,4.9,2.8,173,0,0,0,31.6,1
+Autre,49,Male,GA,17,Orthopedics,Medicaid,10,3,567,Autre,2.4,3.0,4.4,2.5,594,0,0,0,24.7,1
+Autre,65,Female,IL,7,General Practice,Medicaid,0,0,16,Autre,2.6,1.8,2.6,3.6,1588,0,0,3,43.7,1
+Autre,74,Female,FL,77,Cardiology,Medicare,15,3,65,Autre,4.8,2.6,3.9,3.3,209,0,0,1,33.9,1
+Autre,46,Male,OH,4,Neurology,Medicare,12,5,280,Autre,3.5,2.8,3.1,3.2,241,0,0,3,44.4,1
+Autre,40,Female,PA,80,Orthopedics,Medicaid,5,5,249,Autre,2.3,3.5,3.7,3.4,632,0,0,3,4.1,1
+Autre,59,Female,GA,15,Internal Medicine,Medicaid,8,3,662,Autre,4.1,4.0,4.4,3.3,1743,0,0,2,40.8,1
+Autre,73,Female,OH,14,Orthopedics,Medicare,15,4,602,Autre,2.9,3.9,4.5,3.0,462,0,0,3,46.0,1
+Autre,32,Female,NC,115,Pediatrics,Medicaid,15,4,581,Autre,2.6,2.8,3.0,2.8,1369,0,0,3,36.7,1
+Autre,64,Male,NY,102,Cardiology,Medicare,10,0,54,Autre,2.4,2.3,5.0,3.3,423,0,0,2,20.4,1
+Autre,55,Male,FL,46,Internal Medicine,Self-Pay,14,0,551,Autre,4.3,4.3,2.3,3.1,227,0,0,2,39.5,1
+Autre,64,Male,IL,63,Neurology,Self-Pay,4,4,222,Autre,3.1,1.8,3.8,4.2,535,0,0,2,42.4,1
+Autre,65,Female,CA,22,Internal Medicine,Medicaid,15,0,687,Autre,2.2,1.8,5.0,2.8,531,0,0,2,10.6,1
+Autre,51,Male,TX,3,Orthopedics,Medicare,4,2,197,Autre,4.6,2.5,4.4,3.7,340,0,0,2,11.7,0
+Autre,21,Male,CA,33,Neurology,Private,2,2,562,Autre,4.1,4.1,3.7,4.1,336,0,0,2,22.1,1
+Autre,67,Female,NY,106,General Practice,Medicare,1,0,223,Autre,4.5,3.0,2.3,4.7,308,0,0,0,14.3,0
+Autre,72,Male,TX,43,Cardiology,Medicaid,9,1,624,Autre,1.7,3.2,4.3,4.5,1245,0,0,1,12.1,1
+Autre,47,Male,CA,2,Pediatrics,Medicaid,9,3,653,Autre,3.4,2.9,4.6,3.6,1942,0,0,1,17.7,1
+Autre,59,Female,MI,63,Neurology,Self-Pay,4,3,570,Autre,4.0,5.0,3.9,2.6,1222,0,0,3,26.3,1
+Autre,69,Female,NC,41,Neurology,Self-Pay,3,3,470,Autre,5.0,4.5,2.2,3.3,1419,0,0,2,2.9,1
+Autre,62,Male,PA,13,Pediatrics,Private,12,0,285,Autre,1.9,2.4,3.3,3.6,380,0,0,3,40.0,0
+Autre,33,Male,IL,28,General Practice,Self-Pay,7,0,270,Autre,4.8,1.8,2.1,4.5,1089,0,0,3,36.4,1
+Autre,71,Male,PA,39,Internal Medicine,Medicaid,6,3,198,Autre,2.9,3.8,3.1,4.0,1682,0,0,0,37.5,1
+Autre,80,Female,OH,51,Orthopedics,Medicaid,7,5,383,Autre,3.2,3.4,3.2,4.4,783,0,0,0,47.8,1
+Autre,90,Male,OH,1,Orthopedics,Private,15,2,107,Autre,3.6,2.0,2.6,4.3,1004,0,0,1,43.4,1
+Autre,75,Female,GA,41,General Practice,Private,5,3,455,Autre,2.0,1.8,4.5,2.9,258,0,0,1,33.9,1
+Autre,54,Male,CA,22,Neurology,Self-Pay,4,4,281,Autre,3.6,3.9,3.3,2.8,814,0,0,3,36.4,1
+Autre,79,Male,OH,98,Family Medicine,Medicare,8,4,401,Autre,3.2,1.8,4.8,3.3,393,0,0,3,3.3,1
+Autre,42,Female,MI,31,Pediatrics,Medicare,0,0,558,Autre,2.8,3.3,4.7,3.7,281,0,0,1,13.5,1
+Autre,39,Female,IL,21,General Practice,Self-Pay,4,1,410,Autre,3.2,3.0,2.6,4.3,154,0,0,2,17.7,0
+Autre,22,Female,TX,78,Internal Medicine,Private,0,0,645,Autre,4.9,4.9,2.5,4.1,1728,0,0,0,41.0,0
+Autre,69,Male,IL,43,Orthopedics,Private,13,5,549,Autre,2.8,2.6,3.8,3.0,1069,0,0,0,48.1,1
+Autre,68,Female,NC,67,Internal Medicine,Private,2,2,709,Autre,4.9,3.7,2.2,4.6,1363,0,0,2,2.7,1
+Autre,72,Female,GA,118,General Practice,Medicaid,13,0,154,Autre,1.8,2.0,4.6,4.0,547,0,0,2,48.2,1
+Autre,44,Female,FL,88,Family Medicine,Private,5,1,204,Autre,1.6,2.0,3.4,3.0,331,0,0,3,8.4,0
+Autre,35,Female,TX,55,Cardiology,Medicaid,13,3,526,Autre,3.6,1.6,4.7,4.2,1674,0,0,3,24.5,1
+Autre,75,Female,GA,39,Cardiology,Medicaid,6,2,407,Autre,3.7,4.5,4.4,4.6,465,0,0,3,30.6,1
+Autre,33,Male,NY,73,Family Medicine,Private,5,2,222,Autre,2.5,2.8,2.5,4.4,1768,0,0,3,6.5,1
+Autre,79,Female,NC,17,Internal Medicine,Self-Pay,2,1,452,Autre,4.4,4.2,4.6,3.9,1448,0,0,0,40.9,0
+Autre,41,Female,TX,50,Pediatrics,Private,11,3,520,Autre,1.8,3.0,2.7,4.0,938,0,0,1,5.0,1
+Autre,58,Male,GA,113,Family Medicine,Medicaid,4,2,486,Autre,2.4,3.5,4.5,4.0,728,0,0,3,2.9,1
+Autre,66,Male,CA,100,Pediatrics,Medicare,1,0,6,Autre,3.8,2.5,2.5,2.7,95,0,0,2,48.5,1
+Autre,30,Male,NC,53,Cardiology,Medicaid,12,1,690,Autre,2.4,2.8,4.7,3.4,1831,0,0,3,37.5,1
+Autre,70,Female,NC,91,Internal Medicine,Private,15,4,718,Autre,3.4,3.0,4.4,3.6,649,0,0,0,37.1,1
+Autre,52,Male,NC,30,Pediatrics,Medicare,7,5,152,Autre,3.7,1.9,5.0,4.9,424,0,0,3,46.8,1
+Autre,22,Male,NC,112,Internal Medicine,Medicaid,15,4,636,Autre,2.5,3.0,2.5,4.8,847,0,0,1,34.5,1
+Autre,34,Female,IL,80,Pediatrics,Medicare,12,3,562,Autre,4.9,2.6,2.6,3.4,433,0,0,0,19.2,1
+Autre,51,Male,OH,82,Cardiology,Self-Pay,8,4,502,Autre,2.8,3.4,4.0,3.3,1896,0,0,0,29.7,1
+Autre,24,Female,PA,23,Internal Medicine,Self-Pay,13,5,729,Autre,1.6,4.2,2.3,4.3,1741,0,0,2,6.1,1
+Autre,36,Male,TX,37,Family Medicine,Medicare,11,4,71,Autre,2.0,4.9,2.3,2.7,71,0,0,2,29.5,1
+Autre,77,Female,NY,68,Cardiology,Medicare,7,3,315,Autre,3.8,3.9,3.6,4.5,282,0,0,3,24.5,0
+Autre,59,Female,IL,118,Neurology,Medicaid,1,1,199,Autre,2.7,4.5,4.8,3.3,1213,0,0,3,49.5,0
+Autre,75,Female,MI,98,Family Medicine,Self-Pay,14,3,695,Autre,4.1,3.8,4.7,3.2,1611,0,0,3,34.1,1
+Autre,37,Male,CA,88,Family Medicine,Self-Pay,1,0,184,Autre,3.1,4.3,3.1,3.7,707,0,0,2,43.8,1
+Autre,38,Male,MI,9,Family Medicine,Private,8,4,22,Autre,3.7,2.0,2.3,3.4,264,0,0,0,33.8,1
+Autre,49,Male,PA,14,Pediatrics,Medicaid,1,1,258,Autre,3.4,3.1,5.0,4.4,1526,0,0,2,3.7,1
+Autre,52,Male,PA,105,Family Medicine,Medicaid,8,0,632,Autre,2.9,4.7,4.1,4.0,1813,0,0,2,18.4,0
+Autre,53,Male,TX,74,Pediatrics,Medicare,15,4,489,Autre,1.9,3.9,2.1,3.3,369,0,0,1,26.6,1
+Autre,51,Female,CA,109,Internal Medicine,Medicaid,5,5,458,Autre,1.8,2.4,4.4,3.5,269,0,0,1,37.3,1
+Autre,59,Female,GA,97,Pediatrics,Medicaid,9,0,414,Autre,2.5,4.1,4.2,4.1,589,0,0,1,45.1,0
+Autre,41,Male,NC,31,Family Medicine,Private,1,0,529,Autre,2.3,3.6,4.7,4.7,1192,0,0,1,0.6,1
+Autre,80,Male,IL,38,Family Medicine,Medicare,7,0,642,Autre,3.6,4.0,3.7,3.5,160,0,0,0,28.6,1
+Autre,47,Male,MI,88,Cardiology,Medicaid,8,1,288,Autre,3.2,2.3,4.8,4.8,1809,0,0,3,44.4,1
+Autre,58,Female,CA,54,Family Medicine,Medicare,14,2,695,Autre,2.1,1.7,4.4,4.8,436,0,0,0,20.7,1
+Autre,65,Male,MI,81,Family Medicine,Private,15,3,214,Autre,1.6,1.6,4.3,4.9,1897,0,0,0,17.2,1
+Autre,51,Male,MI,98,Orthopedics,Medicare,3,2,180,Autre,2.7,2.9,4.0,4.4,170,0,0,0,35.2,0
+Autre,52,Male,CA,79,General Practice,Private,5,1,484,Autre,4.8,2.2,2.6,4.4,147,0,0,3,7.9,1
+Autre,74,Female,NY,49,Family Medicine,Private,0,0,362,Autre,4.7,4.8,2.3,2.7,1648,0,0,1,37.5,0
+Autre,61,Male,GA,107,General Practice,Private,12,3,424,Autre,2.9,4.5,3.2,4.7,1878,0,0,0,44.0,1
+Autre,50,Female,PA,34,Neurology,Medicare,7,1,175,Autre,4.6,3.1,2.7,3.2,154,0,0,0,31.9,0
+Autre,33,Male,NC,32,Cardiology,Medicare,12,2,608,Autre,2.1,4.8,3.3,2.8,85,0,0,0,6.1,1
+Autre,26,Male,PA,63,Pediatrics,Medicare,10,3,550,Autre,4.4,2.7,3.0,4.6,91,0,0,1,49.1,1
+Autre,42,Female,NY,118,Cardiology,Medicaid,12,0,132,Autre,4.5,5.0,2.5,4.1,261,0,0,2,43.5,1
+Autre,62,Male,TX,83,Neurology,Self-Pay,13,0,285,Autre,3.3,2.0,2.2,3.0,1656,0,0,3,47.9,1
+Autre,47,Male,NC,77,Orthopedics,Medicaid,6,1,609,Autre,4.6,4.0,4.4,2.8,540,0,0,0,21.6,0
+Autre,75,Male,GA,95,Family Medicine,Private,11,3,292,Autre,2.9,4.0,4.8,3.9,645,0,0,2,46.3,1
+Autre,24,Female,NC,28,Family Medicine,Private,13,2,602,Autre,2.8,2.7,2.6,2.9,1571,0,0,1,49.4,1
+Autre,47,Male,FL,47,General Practice,Medicare,14,0,228,Autre,3.1,2.7,3.5,3.4,216,0,0,1,9.9,1
+Autre,38,Female,CA,10,Orthopedics,Self-Pay,13,4,611,Autre,2.9,4.3,3.1,4.9,780,0,0,1,17.3,1
+Autre,42,Male,TX,7,Neurology,Medicaid,15,0,708,Autre,3.0,3.4,2.1,3.5,1701,0,0,3,12.4,0
+Autre,55,Female,TX,99,Internal Medicine,Private,7,0,104,Autre,2.6,4.8,2.6,4.0,1803,0,0,3,20.9,0
+Autre,60,Male,NY,70,General Practice,Private,4,4,336,Autre,1.9,4.6,4.6,2.8,1678,0,0,1,17.3,0
+Autre,49,Male,MI,82,Internal Medicine,Self-Pay,12,2,702,Autre,4.2,2.8,2.9,3.4,1117,0,0,1,29.3,1
+Autre,35,Female,OH,37,Neurology,Medicaid,10,0,331,Autre,3.2,5.0,2.1,3.1,1396,0,0,1,7.2,1
+Autre,44,Female,IL,69,Family Medicine,Self-Pay,10,4,168,Autre,2.1,2.1,3.6,3.7,445,0,0,0,31.1,0
+Autre,18,Female,IL,49,Internal Medicine,Medicare,9,3,414,Autre,4.0,2.5,4.7,4.2,190,0,0,3,30.6,1
+Autre,64,Male,NY,114,Orthopedics,Medicaid,5,5,128,Autre,3.7,2.6,2.8,4.3,1070,0,0,3,28.9,1
+Autre,65,Male,NC,3,General Practice,Medicare,13,2,518,Autre,4.3,1.9,4.0,2.9,286,0,0,0,17.4,1
+Autre,81,Male,OH,33,Neurology,Self-Pay,8,1,296,Autre,2.9,4.6,2.2,3.5,1443,0,0,0,33.8,1
+Autre,69,Female,MI,71,Neurology,Private,15,0,495,Autre,4.9,2.2,3.5,4.0,1352,0,0,2,39.7,0
+Autre,60,Female,GA,53,Cardiology,Medicaid,15,5,264,Autre,1.9,2.4,4.5,4.2,92,0,0,0,38.3,1
+Autre,56,Male,IL,82,Neurology,Medicare,9,0,393,Autre,2.4,4.2,2.9,4.0,145,0,0,0,1.2,0
+Autre,54,Male,GA,33,Internal Medicine,Self-Pay,8,5,502,Autre,2.9,3.5,4.0,4.2,782,0,0,0,6.0,1
+Autre,56,Female,IL,4,Cardiology,Private,1,0,288,Autre,4.6,4.3,2.2,4.1,1093,0,0,2,39.3,0
+Autre,60,Male,OH,47,Neurology,Private,7,4,183,Autre,2.6,4.0,2.2,2.8,1523,0,0,2,7.1,0
+Autre,49,Male,NC,20,Neurology,Medicare,11,4,21,Autre,3.1,3.1,4.9,3.9,170,0,0,3,25.8,0
+Autre,33,Female,NY,9,Internal Medicine,Self-Pay,14,3,477,Autre,3.3,4.8,3.1,4.3,464,0,0,2,43.4,0
+Autre,31,Male,CA,77,Pediatrics,Medicaid,4,3,71,Autre,1.5,2.7,3.3,2.9,1777,0,0,3,0.6,1
+Autre,74,Male,MI,69,General Practice,Private,3,3,67,Autre,2.4,1.5,4.3,4.1,834,0,0,3,1.0,1
+Autre,60,Female,OH,17,Internal Medicine,Self-Pay,4,2,208,Autre,1.6,3.1,3.3,3.6,1263,0,0,2,44.7,1
+Autre,37,Male,IL,95,Cardiology,Private,11,1,304,Autre,2.4,4.5,2.1,3.6,589,0,0,0,10.3,0
+Autre,22,Female,PA,24,Cardiology,Medicaid,11,3,283,Autre,4.4,2.9,4.7,3.0,1513,0,0,1,12.5,1
+Autre,25,Male,NY,3,Internal Medicine,Self-Pay,7,4,44,Autre,3.5,2.2,2.9,3.7,331,0,0,1,8.6,1
+Autre,36,Female,OH,61,Neurology,Private,9,0,554,Autre,2.3,3.7,3.2,4.9,1329,0,0,3,7.0,1
+Autre,44,Male,MI,28,Neurology,Self-Pay,5,4,13,Autre,3.8,3.5,4.4,4.8,1132,0,0,0,17.2,1
+Autre,51,Female,NY,85,Cardiology,Medicaid,12,5,117,Autre,2.3,1.6,4.0,3.7,288,0,0,3,34.8,1
+Autre,79,Male,PA,83,Pediatrics,Medicaid,10,5,279,Autre,3.5,2.2,4.8,5.0,174,0,0,0,30.1,1
+Autre,51,Male,TX,23,Neurology,Self-Pay,4,2,663,Autre,1.9,4.2,4.2,2.8,356,0,0,3,39.7,1
+Autre,19,Male,IL,117,Internal Medicine,Medicare,15,3,322,Autre,3.1,1.7,4.1,3.3,461,0,0,1,4.8,1
+Autre,42,Male,NC,20,Family Medicine,Medicare,4,0,311,Autre,3.6,2.8,4.4,4.1,431,0,0,2,31.0,1
+Autre,75,Female,TX,110,Pediatrics,Private,15,3,153,Autre,4.2,1.8,4.2,4.5,713,0,0,0,10.3,0
+Autre,57,Male,IL,112,General Practice,Private,6,5,533,Autre,3.9,4.3,3.8,3.4,946,0,0,1,42.3,1
+Autre,41,Female,IL,109,Cardiology,Medicaid,4,4,567,Autre,4.2,3.0,2.8,3.1,1974,0,0,3,13.7,1
+Autre,43,Female,NY,88,Orthopedics,Medicaid,12,0,124,Autre,4.9,2.1,3.3,3.9,970,0,0,0,32.8,0
+Autre,54,Female,TX,43,Cardiology,Private,6,3,360,Autre,2.0,3.5,2.4,2.7,1243,0,0,0,4.0,1
+Autre,30,Female,IL,21,General Practice,Medicare,3,1,268,Autre,4.0,2.1,4.5,3.0,126,0,0,1,47.0,1
+Autre,72,Male,NC,100,Orthopedics,Medicare,11,0,33,Autre,3.1,4.1,3.1,3.2,207,0,0,2,41.9,1
+Autre,57,Female,CA,57,Orthopedics,Medicare,4,4,267,Autre,4.3,3.8,4.0,3.8,244,0,0,3,18.1,1
+Autre,63,Female,NC,99,Neurology,Self-Pay,15,0,729,Autre,4.5,3.1,2.9,2.9,1742,0,0,3,38.3,1
+Autre,64,Male,TX,75,Orthopedics,Self-Pay,11,1,106,Autre,2.7,3.9,3.6,3.5,416,0,0,2,6.8,0
+Autre,58,Female,FL,109,General Practice,Medicaid,9,2,717,Autre,5.0,3.7,4.3,4.2,870,0,0,2,21.1,0
+Autre,59,Female,FL,2,Cardiology,Self-Pay,10,4,60,Autre,4.6,4.7,2.3,4.4,404,0,0,2,18.3,0
+Autre,57,Female,MI,11,Pediatrics,Private,5,5,231,Autre,2.1,2.0,4.7,2.6,915,0,0,1,45.1,1
+Autre,69,Male,CA,73,General Practice,Self-Pay,4,0,173,Autre,2.5,1.6,4.3,4.0,1579,0,0,2,29.7,1
+Autre,50,Female,NY,13,Orthopedics,Private,5,4,463,Autre,3.2,2.2,4.7,3.6,483,0,0,1,11.1,0
+Autre,43,Female,GA,116,General Practice,Medicare,10,1,224,Autre,3.7,2.7,2.6,4.4,170,0,0,0,15.5,1
+Autre,64,Female,NY,9,Family Medicine,Self-Pay,13,3,717,Autre,1.6,4.8,4.8,4.6,735,0,0,1,15.8,1
+Autre,74,Male,NC,24,General Practice,Medicaid,12,2,277,Autre,1.7,3.1,3.7,2.6,109,0,0,3,46.2,1
+Autre,42,Male,PA,25,Orthopedics,Self-Pay,14,5,471,Autre,2.8,4.0,4.3,3.9,1944,0,0,2,1.2,0
+Autre,58,Female,NC,14,Neurology,Medicaid,6,3,333,Autre,2.7,4.5,2.1,4.8,95,0,0,0,22.3,1
+Autre,71,Female,FL,93,Family Medicine,Private,0,0,139,Autre,3.8,3.0,4.3,3.9,641,0,0,1,45.3,1
+Autre,32,Male,MI,49,Neurology,Medicare,11,3,634,Autre,3.8,4.7,4.6,3.9,322,0,0,3,39.9,0
+Autre,62,Male,CA,45,Orthopedics,Private,2,0,51,Autre,4.3,4.5,2.3,2.8,1964,0,0,2,25.1,1
+Autre,47,Male,MI,26,Neurology,Medicaid,8,2,331,Autre,2.2,3.4,2.7,3.5,846,0,0,1,48.0,1
+Autre,46,Female,MI,102,Pediatrics,Medicaid,0,0,94,Autre,4.2,2.0,4.7,2.5,111,0,0,3,24.1,1
+Autre,32,Female,CA,74,Family Medicine,Private,4,0,68,Autre,3.3,2.0,3.8,3.8,993,0,0,3,24.3,1
+Autre,52,Female,NC,19,Neurology,Private,13,3,311,Autre,1.6,3.8,3.3,3.5,1665,0,0,2,1.6,1
+Autre,48,Male,OH,37,Orthopedics,Self-Pay,15,5,79,Autre,3.2,4.5,2.2,4.1,1369,0,0,2,34.3,0
+Autre,59,Female,NC,58,Orthopedics,Self-Pay,6,2,410,Autre,4.2,2.5,3.5,2.6,1139,0,0,3,22.8,1
+Autre,44,Female,IL,41,Orthopedics,Medicaid,7,2,374,Autre,2.0,4.5,3.7,3.1,1903,0,0,3,20.4,0
+Autre,35,Female,NC,44,Family Medicine,Self-Pay,7,2,639,Autre,2.3,3.6,4.3,4.6,1137,0,0,1,9.5,1
+Autre,33,Female,FL,32,Pediatrics,Medicare,7,4,580,Autre,2.9,4.1,2.5,4.1,493,0,0,3,37.8,1
+Autre,74,Male,NC,58,Neurology,Medicaid,4,0,346,Autre,3.6,4.2,3.0,4.7,1876,0,0,0,48.7,0
+Autre,53,Female,FL,17,Cardiology,Self-Pay,1,1,288,Autre,1.7,4.8,2.6,3.2,1229,0,0,3,8.2,1
+Autre,75,Male,MI,29,Family Medicine,Medicare,6,2,480,Autre,2.3,4.0,3.7,4.6,49,0,0,1,32.5,1
+Autre,59,Female,IL,34,Internal Medicine,Medicaid,3,2,215,Autre,3.2,4.1,2.7,2.7,389,0,0,0,15.7,0
+Autre,47,Female,GA,29,Internal Medicine,Private,15,2,576,Autre,3.5,5.0,3.2,4.0,1208,0,0,2,12.8,0
+Autre,43,Female,TX,99,Pediatrics,Medicaid,0,0,38,Autre,3.4,4.8,2.7,2.8,1824,0,0,0,13.3,0
+Autre,81,Male,MI,87,General Practice,Medicare,5,5,465,Autre,2.4,4.0,4.9,4.6,355,0,0,3,4.8,1
+Autre,40,Female,PA,37,Orthopedics,Medicare,8,5,679,Autre,3.0,3.5,2.7,2.6,444,0,0,1,23.6,1
+Autre,34,Female,NC,29,Family Medicine,Self-Pay,12,5,698,Autre,3.1,3.7,4.6,2.5,1754,0,0,2,6.1,1
+Autre,37,Male,OH,34,General Practice,Medicare,3,1,19,Autre,2.2,2.5,3.9,3.9,351,0,0,0,9.9,1
+Autre,18,Male,MI,102,Neurology,Medicaid,9,1,614,Autre,3.4,3.5,2.4,2.7,1596,0,0,1,33.9,1
+Autre,82,Male,FL,11,Cardiology,Private,6,3,431,Autre,4.7,2.0,3.6,3.2,1439,0,0,0,5.8,1
+Autre,76,Male,NC,58,Orthopedics,Self-Pay,1,1,578,Autre,3.4,1.7,2.3,4.9,65,0,0,3,33.9,0
+Autre,56,Male,FL,112,Neurology,Private,11,0,189,Autre,4.5,3.2,3.6,3.6,516,0,0,2,29.5,0
+Autre,44,Male,FL,25,Family Medicine,Medicare,2,2,308,Autre,4.8,1.9,3.1,4.3,402,0,0,2,16.6,1
+Autre,61,Male,TX,92,Neurology,Self-Pay,1,1,87,Autre,3.0,3.6,4.2,2.6,1266,0,0,1,2.9,1
+Autre,24,Female,NC,39,General Practice,Self-Pay,2,2,469,Autre,2.8,3.4,4.2,3.6,1465,0,0,1,5.6,1
+Autre,67,Male,GA,99,Pediatrics,Private,14,2,686,Autre,2.1,1.8,3.0,4.5,1052,0,0,2,29.3,1
+Autre,75,Male,IL,35,Family Medicine,Private,1,0,342,Autre,3.0,3.8,3.4,4.3,679,0,0,3,22.3,1
+Autre,69,Female,FL,93,Cardiology,Self-Pay,14,5,37,Autre,1.8,4.2,3.1,4.7,461,0,0,0,40.8,0
+Autre,75,Female,FL,24,General Practice,Medicare,12,5,34,Autre,4.3,4.4,2.9,4.1,108,0,0,3,40.4,0
+Autre,67,Female,OH,100,Family Medicine,Private,14,0,579,Autre,2.2,1.6,4.4,3.0,1631,0,0,2,2.7,1
+Autre,23,Male,PA,101,Family Medicine,Self-Pay,13,0,182,Autre,3.0,2.4,4.7,4.4,546,0,0,2,45.3,1
+Autre,59,Female,TX,16,Internal Medicine,Self-Pay,7,5,554,Autre,4.2,3.3,5.0,2.6,264,0,0,0,43.0,1
+Autre,35,Male,TX,18,Neurology,Medicare,7,5,364,Autre,3.9,3.3,3.4,3.6,75,0,0,3,48.8,1
+Autre,35,Female,NY,21,Family Medicine,Private,7,2,42,Autre,4.4,3.2,3.7,3.0,1758,0,0,1,44.1,1
+Autre,50,Male,OH,5,Cardiology,Medicare,9,1,526,Autre,5.0,4.5,3.8,4.5,465,0,0,1,35.9,0
+Autre,41,Male,TX,108,General Practice,Self-Pay,15,0,499,Autre,3.7,4.2,4.9,4.5,358,0,0,2,5.5,1
+Autre,59,Male,CA,109,Pediatrics,Medicare,12,0,508,Autre,4.6,4.8,2.9,4.4,369,0,0,2,40.6,0
+Autre,77,Male,IL,68,Pediatrics,Self-Pay,1,1,345,Autre,4.9,3.0,4.0,3.1,1034,0,0,0,4.6,1
+Autre,60,Female,CA,12,Family Medicine,Medicare,7,2,248,Autre,3.8,3.7,2.4,2.7,56,0,0,1,11.0,1
+Autre,59,Male,PA,85,Pediatrics,Medicare,7,4,585,Autre,4.0,2.0,2.2,4.6,298,0,0,1,0.6,1
+Autre,53,Male,NY,49,Neurology,Medicaid,2,0,232,Autre,4.4,3.0,2.4,3.9,1007,0,0,2,32.1,1
+Autre,36,Female,CA,108,Family Medicine,Medicaid,8,4,242,Autre,4.6,4.9,3.6,4.9,261,0,0,2,20.6,0
+Autre,48,Male,IL,61,Orthopedics,Private,8,2,630,Autre,3.8,4.7,2.7,3.2,1056,0,0,0,35.1,1
+Autre,72,Male,PA,66,Internal Medicine,Self-Pay,6,4,570,Autre,1.8,2.5,3.6,2.5,661,0,0,1,46.7,1
+Autre,61,Male,IL,56,Cardiology,Self-Pay,10,4,570,Autre,3.2,2.6,2.8,3.3,870,0,0,0,47.5,1
+Autre,31,Female,CA,46,General Practice,Medicare,6,4,61,Autre,4.0,5.0,2.7,4.2,168,0,0,3,26.4,1
+Autre,57,Female,FL,61,Neurology,Private,12,4,583,Autre,3.5,4.6,4.2,4.4,1683,0,0,3,6.2,0
+Autre,55,Male,NC,119,General Practice,Self-Pay,15,5,49,Autre,3.3,2.8,2.6,4.3,1648,0,0,1,27.6,0
+Autre,52,Male,NC,35,Neurology,Self-Pay,2,2,254,Autre,1.7,3.7,2.5,2.9,1279,0,0,1,6.4,0
+Autre,40,Male,IL,34,Orthopedics,Medicaid,6,4,504,Autre,4.3,3.9,4.7,3.3,663,0,0,0,30.2,1
+Autre,51,Male,IL,15,General Practice,Medicare,13,1,608,Autre,3.3,3.3,2.0,3.2,130,0,0,1,45.3,1
+Autre,73,Male,FL,74,Pediatrics,Self-Pay,7,2,94,Autre,4.3,4.2,4.1,4.7,198,0,0,0,21.5,1
+Autre,29,Male,NC,16,Orthopedics,Private,9,1,550,Autre,1.8,3.6,2.4,3.0,1875,0,0,3,24.8,1
+Autre,38,Male,FL,61,Neurology,Medicaid,6,2,564,Autre,3.5,4.0,2.3,3.7,452,0,0,1,47.7,0
+Autre,45,Female,FL,1,Orthopedics,Private,1,1,646,Autre,2.6,1.6,2.8,3.4,794,0,0,3,28.3,1
+Autre,39,Male,FL,32,Orthopedics,Self-Pay,14,2,405,Autre,2.6,3.2,3.4,3.6,574,0,0,3,48.0,1
+Autre,36,Male,TX,11,Internal Medicine,Self-Pay,2,1,209,Autre,4.3,2.4,4.6,3.6,823,0,0,3,29.9,0
+Autre,34,Female,IL,65,Internal Medicine,Medicaid,13,1,706,Autre,3.8,4.7,2.0,4.3,1880,0,0,1,11.7,0
+Autre,35,Female,MI,48,Pediatrics,Medicaid,11,5,46,Autre,2.0,2.7,3.2,4.9,1359,0,0,1,10.3,1
+Autre,47,Male,CA,1,Family Medicine,Medicaid,12,5,692,Autre,4.1,2.7,2.7,2.8,672,0,0,0,1.6,1
+Autre,81,Female,OH,68,Neurology,Private,6,2,656,Autre,3.3,3.4,2.7,3.2,1528,0,0,3,46.5,0
+Autre,51,Female,OH,41,Internal Medicine,Medicaid,4,3,570,Autre,1.7,3.5,2.3,3.1,1008,0,0,2,30.9,1
+Autre,67,Male,CA,96,Family Medicine,Medicare,11,0,237,Autre,4.4,3.3,2.2,3.3,228,0,0,2,20.3,1
+Autre,18,Female,CA,99,Internal Medicine,Self-Pay,8,0,627,Autre,1.6,4.6,2.8,4.9,998,0,0,3,47.5,1
+Autre,38,Female,NY,39,Orthopedics,Private,13,1,286,Autre,4.4,2.4,3.8,2.9,620,0,0,2,22.4,1
+Autre,66,Male,CA,36,Family Medicine,Medicare,11,3,386,Autre,4.6,1.7,2.4,3.9,139,0,0,2,38.5,1
+Autre,75,Female,NY,18,Neurology,Medicaid,13,2,374,Autre,2.1,4.4,3.6,3.2,1101,0,0,2,15.6,1
+Autre,61,Male,NC,10,Cardiology,Self-Pay,13,1,280,Autre,4.7,3.3,3.7,2.8,712,0,0,2,3.8,0
+Autre,61,Male,PA,117,Cardiology,Private,8,5,344,Autre,4.1,4.0,3.2,2.6,1530,0,0,1,27.8,1
+Autre,71,Male,GA,10,Neurology,Medicare,13,5,46,Autre,3.2,4.4,4.1,3.4,498,0,0,1,23.8,1
+Autre,41,Female,GA,26,Cardiology,Self-Pay,9,2,283,Autre,4.4,2.6,3.3,4.1,1540,0,0,3,24.2,0
+Autre,47,Female,IL,49,Orthopedics,Private,14,1,722,Autre,4.0,1.7,3.5,3.6,1306,0,0,3,37.2,0
+Autre,64,Female,NC,76,Cardiology,Self-Pay,4,2,291,Autre,4.5,4.6,3.2,3.3,718,0,0,0,5.1,0
+Autre,50,Female,FL,109,Neurology,Medicaid,11,2,548,Autre,4.8,3.2,3.3,4.6,1979,0,0,3,21.5,1
+Autre,59,Female,PA,48,Family Medicine,Medicare,5,3,199,Autre,4.8,3.7,3.6,4.9,43,0,0,0,23.5,0
+Autre,68,Male,MI,98,Cardiology,Private,13,0,481,Autre,4.4,1.7,3.9,3.5,1838,0,0,1,30.6,0
+Autre,70,Female,MI,39,Neurology,Medicaid,7,3,688,Autre,1.9,1.7,2.0,2.8,563,0,0,0,38.9,1
+Autre,43,Male,TX,28,Neurology,Self-Pay,8,4,713,Autre,2.4,2.3,2.7,3.3,1890,0,0,2,28.9,1
+Autre,80,Male,NC,113,Pediatrics,Self-Pay,2,2,8,Autre,4.6,3.9,4.5,4.0,123,0,0,2,27.5,1
+Autre,67,Male,MI,57,Pediatrics,Self-Pay,14,4,498,Autre,3.0,4.4,4.5,4.0,1096,0,0,2,42.3,0
+Autre,60,Female,NY,5,Orthopedics,Medicare,12,0,264,Autre,3.3,1.8,4.3,2.9,361,0,0,1,3.5,0
+Autre,70,Female,TX,64,General Practice,Medicaid,3,2,353,Autre,3.3,2.8,2.3,4.2,925,0,0,1,11.1,1
+Autre,61,Male,TX,78,General Practice,Medicaid,1,1,549,Autre,1.7,1.5,4.4,4.4,1300,0,0,2,40.0,1
+Autre,65,Male,NY,3,Orthopedics,Private,13,2,584,Autre,1.9,3.0,2.0,3.3,110,0,0,0,18.6,1
+Autre,57,Female,NY,109,Neurology,Self-Pay,14,5,242,Autre,2.7,2.4,2.4,3.7,128,0,0,2,2.7,1
+Autre,37,Female,NY,97,Family Medicine,Medicare,3,1,490,Autre,3.9,2.1,2.6,3.5,166,0,0,0,49.1,1
+Autre,61,Female,IL,110,General Practice,Self-Pay,1,1,265,Autre,1.9,4.2,2.5,2.6,1116,0,0,1,18.7,1
+Autre,42,Female,FL,77,Internal Medicine,Self-Pay,0,0,63,Autre,3.3,4.6,3.9,3.9,415,0,0,1,19.5,1
+Autre,42,Female,OH,27,Pediatrics,Self-Pay,6,1,500,Autre,5.0,4.1,3.6,4.9,69,0,0,3,47.3,0
+Autre,61,Male,MI,50,Pediatrics,Private,4,3,148,Autre,3.3,3.5,2.3,3.8,1777,0,0,0,42.5,1
+Autre,56,Female,NC,103,Family Medicine,Private,2,0,168,Autre,3.2,3.6,4.9,2.8,864,0,0,3,4.8,1
+Autre,42,Male,PA,75,Orthopedics,Private,12,1,498,Autre,4.4,4.1,3.9,3.9,483,0,0,1,26.1,1
+Autre,52,Male,OH,99,Pediatrics,Self-Pay,11,1,120,Autre,3.7,2.0,4.8,2.5,1796,0,0,3,3.8,0
+Autre,59,Male,OH,11,General Practice,Medicare,11,3,710,Autre,1.9,2.0,3.2,4.4,58,0,0,3,23.6,1
+Autre,22,Male,NC,45,Pediatrics,Medicare,8,3,346,Autre,2.9,2.3,4.3,3.0,199,0,0,2,16.0,1
+Autre,77,Male,FL,62,Internal Medicine,Private,3,0,565,Autre,2.5,3.0,4.9,2.7,1152,0,0,0,24.7,1
+Autre,44,Female,NY,104,Pediatrics,Medicaid,1,0,729,Autre,4.1,3.7,4.3,3.8,806,0,0,2,11.9,1
+Autre,74,Male,NC,7,Family Medicine,Medicaid,10,0,285,Autre,4.7,2.9,4.7,4.8,1509,0,0,0,30.7,1
+Autre,53,Male,PA,51,Internal Medicine,Medicare,3,3,583,Autre,1.8,2.9,4.9,4.9,428,0,0,0,39.3,1
+Autre,47,Female,OH,53,General Practice,Medicare,10,5,221,Autre,4.3,3.3,4.4,3.3,434,0,0,1,9.0,0
+Autre,33,Female,FL,37,Family Medicine,Self-Pay,3,1,114,Autre,3.5,4.8,3.6,4.5,123,0,0,2,34.6,1
+Autre,42,Male,IL,74,General Practice,Private,13,3,593,Autre,1.6,2.1,4.4,4.1,748,0,0,1,34.4,1
+Autre,52,Male,PA,100,Neurology,Self-Pay,10,1,269,Autre,3.0,3.3,3.5,3.3,474,0,0,3,17.0,0
+Autre,61,Male,CA,100,Neurology,Private,10,3,141,Autre,4.8,1.6,3.1,3.1,1152,0,0,0,12.7,0
+Autre,40,Male,NY,9,Neurology,Medicare,12,1,384,Autre,3.8,3.0,2.1,4.9,257,0,0,0,7.9,1
+Autre,39,Female,TX,6,Cardiology,Private,6,1,339,Autre,1.9,1.5,4.9,5.0,180,0,0,2,14.9,1
+Autre,58,Male,PA,101,Orthopedics,Medicare,9,2,626,Autre,3.9,3.8,4.8,3.0,195,0,0,2,43.2,1
+Autre,62,Female,MI,99,Family Medicine,Self-Pay,14,2,101,Autre,4.5,1.8,2.9,4.2,456,0,0,0,11.2,0
+Autre,67,Female,PA,118,Internal Medicine,Private,12,0,343,Autre,2.5,4.9,4.3,3.3,1697,0,0,1,28.1,1
+Autre,32,Male,CA,96,General Practice,Self-Pay,11,2,640,Autre,2.4,1.9,3.0,2.9,1922,0,0,0,24.9,1
+Autre,63,Male,IL,108,General Practice,Self-Pay,14,0,141,Autre,2.1,3.0,3.0,4.9,387,0,0,0,2.4,0
+Autre,65,Male,NC,47,Internal Medicine,Medicare,0,0,381,Autre,2.6,4.1,2.7,2.9,424,0,0,1,31.9,1
+Autre,54,Female,NY,80,Neurology,Medicaid,2,0,214,Autre,4.6,2.7,4.1,4.7,1607,0,0,2,2.0,1
+Autre,53,Female,OH,53,Internal Medicine,Medicare,12,3,152,Autre,4.9,2.8,2.8,4.4,242,0,0,1,20.0,1
+Autre,80,Male,FL,18,Internal Medicine,Medicare,15,1,279,Autre,3.7,3.0,2.9,4.4,110,0,0,0,23.2,1
+Autre,79,Male,PA,49,Pediatrics,Self-Pay,0,0,80,Autre,2.6,3.9,3.8,3.5,1190,0,0,1,38.9,1
+Autre,57,Female,FL,54,Orthopedics,Medicare,13,5,602,Autre,5.0,3.5,2.0,4.2,125,0,0,1,49.4,0
+Autre,47,Male,PA,39,Neurology,Self-Pay,14,3,394,Autre,4.1,3.5,2.7,2.9,928,0,0,2,21.1,0
+Autre,35,Female,FL,34,Neurology,Medicaid,0,0,55,Autre,3.4,3.6,3.0,3.6,1048,0,0,0,48.9,1
+Autre,72,Female,GA,100,Internal Medicine,Medicare,11,3,408,Autre,4.2,4.0,3.6,4.4,299,0,0,3,30.1,1
+Autre,63,Male,NY,23,Pediatrics,Private,0,0,120,Autre,2.6,3.4,2.1,4.7,773,0,0,2,26.0,1
+Autre,68,Male,OH,106,General Practice,Medicare,4,0,593,Autre,5.0,3.6,4.9,4.9,162,0,0,2,38.6,1
+Autre,57,Female,NY,65,Internal Medicine,Medicaid,4,0,145,Autre,4.6,4.8,2.7,3.2,1493,0,0,2,9.7,1
+Autre,66,Female,NC,47,Orthopedics,Medicare,9,3,93,Autre,4.6,4.2,2.8,4.0,155,0,0,1,4.7,0
+Autre,36,Male,FL,88,Neurology,Self-Pay,11,1,143,Autre,1.7,2.0,2.3,4.8,503,0,0,0,15.2,1
+Autre,24,Male,PA,115,General Practice,Private,6,5,628,Autre,3.0,3.2,3.6,3.1,1690,0,0,1,32.1,0
+Autre,60,Male,NC,104,Neurology,Self-Pay,7,1,322,Autre,4.6,2.0,4.3,3.4,1672,0,0,0,16.6,0
+Autre,43,Female,GA,35,Pediatrics,Self-Pay,9,1,85,Autre,1.7,3.1,3.5,4.9,706,0,0,1,41.8,0
+Autre,26,Male,FL,106,Pediatrics,Self-Pay,4,3,143,Autre,2.6,1.9,4.4,2.6,1063,0,0,3,17.8,1
+Autre,21,Female,FL,78,Family Medicine,Medicaid,0,0,260,Autre,1.8,4.1,3.4,2.9,1251,0,0,2,48.5,0
+Autre,69,Female,NY,21,Internal Medicine,Private,5,1,676,Autre,2.1,2.7,3.3,4.0,82,0,0,1,35.3,1
+Autre,42,Male,FL,18,Internal Medicine,Private,13,5,644,Autre,1.8,4.1,4.8,4.0,408,0,0,1,45.0,1
+Autre,65,Male,GA,43,Neurology,Medicare,11,3,557,Autre,2.0,1.9,2.6,4.2,75,0,0,0,42.5,1
+Autre,53,Male,IL,85,Family Medicine,Self-Pay,5,4,426,Autre,4.6,4.5,2.3,3.5,908,0,0,0,10.4,0
+Autre,57,Female,OH,96,Family Medicine,Self-Pay,0,0,377,Autre,4.4,1.5,4.3,2.6,1283,0,0,2,46.4,1
+Autre,84,Male,PA,105,Internal Medicine,Medicare,6,5,42,Autre,4.6,1.6,2.1,3.4,344,0,0,2,22.3,0
+Autre,22,Male,MI,51,Neurology,Medicaid,15,2,644,Autre,3.8,2.8,4.4,3.6,1097,0,0,0,21.7,1
+Autre,36,Male,OH,3,Cardiology,Private,4,4,209,Autre,2.9,3.0,4.7,4.9,444,0,0,0,7.6,1
+Autre,77,Female,IL,120,Internal Medicine,Self-Pay,14,5,169,Autre,2.0,4.5,4.1,4.1,383,0,0,3,34.5,0
+Autre,41,Female,GA,15,Pediatrics,Medicare,11,1,235,Autre,4.7,4.4,3.8,3.0,437,0,0,0,29.2,1
+Autre,47,Male,NY,97,General Practice,Self-Pay,5,4,143,Autre,3.8,3.9,3.6,3.3,1733,0,0,0,31.7,1
+Autre,56,Male,PA,30,Cardiology,Self-Pay,7,5,700,Autre,4.1,4.6,4.5,3.3,533,0,0,1,40.0,1
+Autre,81,Female,OH,16,Cardiology,Medicaid,13,1,55,Autre,4.4,2.2,3.8,4.1,384,0,0,2,3.7,1
+Autre,39,Male,IL,107,General Practice,Private,1,0,724,Autre,4.8,3.3,3.2,4.4,774,0,0,3,19.8,1
+Autre,32,Male,NC,83,Internal Medicine,Self-Pay,5,5,176,Autre,4.7,4.7,4.8,4.2,665,0,0,3,33.2,1
+Autre,44,Female,NY,111,Neurology,Medicare,7,5,677,Autre,4.0,4.3,2.6,3.9,450,0,0,3,35.4,0
+Autre,52,Female,IL,60,Cardiology,Medicaid,11,5,431,Autre,4.2,3.0,3.6,4.2,942,0,0,1,37.1,1
+Autre,30,Male,IL,57,General Practice,Private,4,0,602,Autre,1.6,4.0,3.1,4.9,974,0,0,1,24.8,1
+Autre,60,Male,OH,113,Internal Medicine,Medicare,15,0,468,Autre,2.8,3.5,4.2,3.9,383,0,0,2,2.8,1
+Autre,54,Female,GA,19,Pediatrics,Self-Pay,9,5,402,Autre,3.4,4.3,3.4,2.9,1417,0,0,1,22.8,0
+Autre,35,Female,PA,47,General Practice,Medicare,7,5,104,Autre,4.4,1.8,4.9,2.5,44,0,0,2,42.5,1
+Autre,51,Male,NC,109,General Practice,Medicaid,7,1,308,Autre,4.3,4.5,3.2,3.9,829,0,0,0,9.4,0
+Autre,55,Male,GA,58,Cardiology,Self-Pay,15,0,114,Autre,3.1,2.1,2.7,3.3,789,0,0,3,36.0,1
+Autre,63,Male,TX,92,Neurology,Private,0,0,286,Autre,2.0,2.8,3.5,3.8,1623,0,0,3,38.2,1
+Autre,63,Male,IL,73,General Practice,Self-Pay,9,0,654,Autre,4.0,2.5,4.3,4.2,1530,0,0,2,17.7,1
+Autre,31,Male,NC,10,General Practice,Private,5,2,2,Autre,4.3,3.4,4.5,4.2,1383,0,0,3,4.9,0
+Autre,32,Female,MI,100,Pediatrics,Medicaid,4,4,55,Autre,5.0,4.6,3.6,3.4,1503,0,0,1,7.5,0
+Autre,63,Male,TX,115,Cardiology,Medicare,12,3,559,Autre,4.6,4.1,4.5,4.0,255,0,0,1,38.0,0
+Autre,39,Female,PA,72,Pediatrics,Self-Pay,15,2,74,Autre,4.5,1.5,3.1,2.5,1091,0,0,0,0.9,1
+Autre,55,Male,NC,20,Pediatrics,Medicare,7,4,309,Autre,3.7,5.0,3.1,3.2,64,0,0,2,36.8,0
+Autre,59,Male,CA,39,Family Medicine,Medicare,0,0,540,Autre,3.7,1.8,4.5,4.1,281,0,0,0,26.4,0
+Autre,66,Female,IL,118,Internal Medicine,Medicare,14,5,405,Autre,1.9,4.2,3.9,3.6,478,0,0,1,27.6,1
+Autre,48,Female,NC,108,General Practice,Medicaid,15,5,327,Autre,2.7,3.8,3.1,4.5,1044,0,0,0,26.0,0
+Autre,65,Male,FL,18,Neurology,Medicaid,12,2,728,Autre,3.2,3.4,2.9,3.8,1766,0,0,2,8.0,1
+Autre,88,Male,IL,67,Orthopedics,Private,2,1,164,Autre,3.8,2.4,2.4,4.3,376,0,0,0,37.1,0
+Autre,30,Male,CA,107,Orthopedics,Medicaid,0,0,163,Autre,3.1,3.1,3.5,2.9,365,0,0,0,24.9,0
+Autre,69,Male,CA,86,Orthopedics,Medicaid,8,0,66,Autre,1.7,1.8,3.5,3.9,1823,0,0,0,42.9,1
+Autre,52,Male,GA,101,Cardiology,Private,10,3,279,Autre,4.6,4.5,4.0,4.5,1987,0,0,0,27.3,1
+Autre,55,Male,PA,32,Neurology,Medicaid,15,0,371,Autre,4.1,4.7,3.2,2.6,1534,0,0,1,8.5,1
+Autre,29,Male,PA,60,General Practice,Private,13,3,294,Autre,4.7,2.4,2.7,4.4,1780,0,0,1,22.8,1
+Autre,48,Male,GA,52,Neurology,Medicaid,13,4,614,Autre,1.7,3.8,4.5,4.4,1401,0,0,0,13.3,0
+Autre,77,Male,OH,16,Internal Medicine,Medicare,15,0,522,Autre,2.4,2.0,4.9,4.8,195,0,0,3,6.3,0
+Autre,65,Female,GA,61,Pediatrics,Medicaid,14,3,318,Autre,2.3,2.2,3.3,4.3,703,0,0,0,23.4,1
+Autre,30,Male,TX,112,Internal Medicine,Private,14,3,77,Autre,3.3,4.9,2.6,3.1,1428,0,0,0,27.8,1
+Autre,51,Male,TX,65,Orthopedics,Medicaid,7,5,382,Autre,2.7,4.8,4.1,3.2,1696,0,0,1,27.0,1
+Autre,18,Male,PA,5,General Practice,Medicaid,12,1,136,Autre,2.3,2.2,4.8,3.8,1762,0,0,3,27.4,1
+Autre,51,Male,FL,32,General Practice,Medicaid,9,2,376,Autre,4.4,4.1,3.1,3.8,1050,0,0,1,47.6,1
+Autre,64,Male,MI,79,Cardiology,Private,6,1,114,Autre,2.8,4.1,2.2,2.8,1622,0,0,1,5.1,0
+Autre,62,Female,TX,89,Cardiology,Self-Pay,4,2,150,Autre,4.1,2.8,4.3,2.9,1527,0,0,0,14.8,0
+Autre,68,Male,CA,89,Pediatrics,Medicaid,9,2,460,Autre,3.5,3.4,2.7,3.6,141,0,0,3,20.2,0
+Autre,75,Female,IL,83,Family Medicine,Self-Pay,1,1,571,Autre,1.7,4.1,2.5,2.6,1501,0,0,3,31.6,1
+Autre,64,Male,CA,17,Family Medicine,Private,0,0,417,Autre,2.6,2.3,3.5,3.8,1761,0,0,1,33.3,0
+Autre,67,Male,CA,30,Family Medicine,Private,12,4,426,Autre,2.0,2.6,3.1,4.9,85,0,0,1,14.0,1
+Autre,52,Female,PA,72,General Practice,Medicare,4,2,634,Autre,4.1,2.7,2.6,3.8,216,0,0,2,8.0,1
+Autre,32,Male,TX,39,Pediatrics,Private,2,2,535,Autre,3.9,1.6,4.5,5.0,945,0,0,1,20.5,1
+Autre,23,Male,NY,53,Orthopedics,Self-Pay,6,2,210,Autre,3.4,3.9,2.6,3.5,1416,0,0,3,2.4,0
+Autre,24,Female,NC,71,Internal Medicine,Medicare,13,4,405,Autre,3.4,2.8,2.5,2.9,355,0,0,3,31.6,0
+Autre,64,Male,NC,120,Family Medicine,Private,4,1,204,Autre,2.3,4.7,4.5,3.4,262,0,0,1,25.1,0
+Autre,36,Male,TX,73,Orthopedics,Private,15,4,70,Autre,1.8,2.1,2.8,5.0,1523,0,0,2,26.9,1
+Autre,30,Female,TX,68,General Practice,Private,3,0,280,Autre,4.8,3.8,2.9,3.8,1213,0,0,1,17.3,0
+Autre,45,Male,GA,41,Orthopedics,Self-Pay,15,1,636,Autre,4.1,2.6,3.6,2.9,699,0,0,3,41.3,1
+Autre,52,Female,FL,8,Internal Medicine,Private,0,0,336,Autre,1.5,4.0,2.6,3.7,593,0,0,0,49.0,1
+Autre,64,Female,CA,64,Family Medicine,Private,10,0,59,Autre,1.6,3.0,4.3,3.6,1746,0,0,0,4.6,1
+Autre,54,Male,MI,21,Internal Medicine,Private,0,0,139,Autre,1.7,4.4,4.9,4.1,528,0,0,2,33.7,1
+Autre,53,Female,TX,57,Pediatrics,Private,14,3,180,Autre,2.2,1.8,3.6,4.1,458,0,0,3,37.6,1
+Autre,54,Female,FL,66,Orthopedics,Private,14,3,498,Autre,3.3,3.4,4.9,2.9,205,0,0,0,5.9,1
+Autre,56,Female,GA,62,General Practice,Medicare,14,2,641,Autre,4.0,1.8,2.0,4.5,257,0,0,1,44.3,1
+Autre,83,Male,TX,8,Internal Medicine,Self-Pay,9,1,396,Autre,2.5,2.2,2.1,3.8,186,0,0,2,22.8,0
+Autre,35,Male,MI,78,Family Medicine,Medicare,6,3,494,Autre,4.5,2.9,2.3,4.3,317,0,0,1,35.8,1
+Autre,60,Male,GA,67,General Practice,Private,8,3,520,Autre,2.3,4.1,3.3,4.5,639,0,0,0,43.5,1
+Autre,47,Female,NC,47,General Practice,Self-Pay,8,1,485,Autre,2.6,1.8,4.1,5.0,797,0,0,1,43.8,1
+Autre,59,Male,FL,88,Pediatrics,Medicare,15,3,3,Autre,3.5,4.6,4.3,4.2,486,0,0,0,21.8,1
+Autre,66,Female,CA,38,General Practice,Private,1,0,532,Autre,4.7,4.5,4.4,4.4,915,0,0,2,37.5,1
+Autre,55,Male,OH,5,Internal Medicine,Private,2,2,676,Autre,4.1,5.0,4.7,4.6,1434,0,0,0,16.3,1
+Autre,62,Male,PA,27,Cardiology,Private,12,2,208,Autre,2.6,3.3,4.0,4.4,161,0,0,1,19.1,1
+Autre,65,Female,TX,56,Neurology,Medicare,11,2,532,Autre,4.4,2.4,3.5,2.9,473,0,0,3,17.5,0
+Autre,72,Male,IL,92,Family Medicine,Private,14,2,687,Autre,4.5,2.5,3.9,2.5,1071,0,0,1,18.3,1
+Autre,52,Female,NY,96,Pediatrics,Medicare,4,2,459,Autre,4.0,4.6,4.8,4.5,96,0,0,1,5.6,1
+Autre,58,Female,CA,101,Internal Medicine,Medicaid,4,4,485,Autre,3.6,2.5,3.2,3.5,1245,0,0,2,22.1,0
+Autre,80,Female,FL,109,Family Medicine,Self-Pay,12,1,79,Autre,3.4,2.6,3.5,4.7,1672,0,0,2,16.6,0
+Autre,36,Male,FL,105,Internal Medicine,Self-Pay,1,1,662,Autre,1.5,2.9,3.7,2.7,1374,0,0,1,45.0,1
+Autre,66,Female,TX,71,Pediatrics,Self-Pay,11,0,348,Autre,2.9,3.9,4.8,4.3,460,0,0,0,39.9,1
+Autre,59,Male,NY,52,Orthopedics,Self-Pay,0,0,305,Autre,4.6,4.8,4.8,2.8,1487,0,0,1,21.8,0
+Autre,78,Male,TX,87,Family Medicine,Self-Pay,2,0,372,Autre,1.6,3.7,4.2,2.9,669,0,0,0,45.9,1
+Autre,47,Female,PA,73,Cardiology,Self-Pay,14,2,693,Autre,1.6,4.6,3.5,2.9,402,0,0,1,12.0,1
+Autre,34,Male,GA,56,Neurology,Medicaid,3,0,567,Autre,4.2,1.6,3.7,4.9,750,0,0,0,32.9,1
+Autre,53,Female,GA,85,Family Medicine,Medicare,1,1,217,Autre,2.9,3.8,4.2,2.9,480,0,0,2,27.8,0
+Autre,64,Male,IL,78,Family Medicine,Medicaid,1,1,67,Autre,2.5,2.2,2.7,2.9,716,0,0,0,40.3,1
+Autre,66,Male,GA,112,Cardiology,Self-Pay,1,0,517,Autre,2.5,3.4,2.4,4.6,1902,0,0,3,12.1,0
+Autre,66,Female,TX,78,General Practice,Self-Pay,13,0,97,Autre,4.1,2.1,2.2,3.9,1012,0,0,2,5.6,0
+Autre,58,Male,GA,110,Internal Medicine,Medicare,4,1,355,Autre,1.5,4.2,4.5,4.5,67,0,0,2,24.7,1
+Autre,43,Male,CA,20,General Practice,Private,3,1,421,Autre,1.7,3.9,3.2,4.8,1459,0,0,1,30.5,1
+Autre,33,Male,PA,10,Cardiology,Medicare,2,1,720,Autre,1.9,4.5,4.0,4.2,462,0,0,1,5.8,1
+Autre,56,Female,CA,2,Family Medicine,Private,5,3,691,Autre,3.9,4.9,4.3,3.3,140,0,0,2,45.6,0
+Autre,88,Male,MI,46,Internal Medicine,Self-Pay,4,4,539,Autre,3.1,3.8,4.3,3.5,1670,0,0,1,5.2,1
+Autre,90,Female,NC,50,Internal Medicine,Medicare,8,4,572,Autre,4.7,2.5,4.4,4.2,453,0,0,1,6.8,1
+Autre,46,Male,CA,21,Pediatrics,Self-Pay,10,1,722,Autre,2.9,2.5,3.8,2.8,147,0,0,0,26.5,1
+Autre,19,Female,PA,93,Orthopedics,Private,12,0,497,Autre,2.2,2.3,4.0,3.7,120,0,0,3,9.5,0
+Autre,38,Male,OH,69,Orthopedics,Self-Pay,2,1,307,Autre,4.8,3.6,3.4,4.7,1904,0,0,3,19.4,1
+Autre,37,Male,CA,30,Internal Medicine,Private,4,3,311,Autre,2.6,2.7,3.2,2.8,576,0,0,2,30.3,0
+Autre,27,Male,GA,41,Orthopedics,Self-Pay,5,1,175,Autre,4.0,2.5,2.9,3.4,1114,0,0,0,29.3,1
+Autre,53,Female,OH,5,Pediatrics,Medicaid,12,2,89,Autre,3.9,3.5,3.7,4.2,943,0,0,0,39.1,0
+Autre,56,Male,NC,73,Cardiology,Medicare,10,0,184,Autre,1.7,3.0,4.8,2.6,406,0,0,2,34.3,1
+Autre,50,Female,IL,49,Orthopedics,Self-Pay,6,4,358,Autre,4.6,4.9,2.4,2.8,1693,0,0,3,28.0,0
+Autre,47,Male,PA,105,General Practice,Private,0,0,622,Autre,3.7,2.2,4.2,2.9,163,0,0,3,2.6,0
+Autre,84,Female,PA,119,Cardiology,Medicare,12,2,7,Autre,3.8,2.8,3.5,3.5,59,0,0,2,40.9,1
+Autre,71,Female,OH,19,Cardiology,Medicaid,8,4,420,Autre,3.2,4.9,4.4,4.8,1021,0,0,0,31.7,1
+Autre,28,Female,OH,58,Neurology,Self-Pay,13,5,121,Autre,3.8,2.4,3.8,4.1,945,0,0,2,34.7,1
+Autre,71,Male,OH,6,Orthopedics,Medicaid,15,1,701,Autre,1.8,4.0,4.2,3.1,1053,0,0,2,25.5,1
+Autre,44,Female,NY,25,General Practice,Medicaid,14,0,524,Autre,4.1,1.6,4.3,2.9,1261,0,0,2,31.8,0
+Autre,75,Female,FL,25,Neurology,Medicaid,12,4,714,Autre,4.5,2.3,2.9,3.4,1514,0,0,1,6.9,1
+Autre,72,Female,NC,43,Cardiology,Self-Pay,2,0,189,Autre,2.6,2.8,2.4,2.7,1260,0,0,0,8.6,1
+Autre,41,Female,NC,60,Family Medicine,Self-Pay,8,2,467,Autre,1.9,3.5,3.2,4.3,614,0,0,1,47.1,1
+Autre,63,Female,TX,62,Orthopedics,Private,3,2,522,Autre,1.5,2.6,3.4,4.7,1795,0,0,2,25.4,0
+Autre,34,Female,IL,74,General Practice,Private,2,0,727,Autre,2.6,3.4,2.6,3.4,1674,0,0,1,36.9,1
+Autre,38,Female,MI,23,Family Medicine,Private,12,3,657,Autre,4.0,3.5,4.5,2.7,1719,0,0,1,6.0,1
+Autre,78,Female,NY,101,Neurology,Medicare,0,0,339,Autre,3.9,4.8,4.6,3.4,408,0,0,0,6.0,1
+Autre,62,Female,PA,15,Neurology,Private,7,3,513,Autre,4.0,2.4,2.9,3.1,1983,0,0,2,29.7,1
+Autre,55,Female,NY,6,Cardiology,Private,5,2,469,Autre,2.5,3.5,3.2,4.5,1060,0,0,0,38.1,1
+Autre,39,Male,OH,48,General Practice,Medicaid,0,0,239,Autre,4.1,4.8,3.0,3.0,1871,0,0,3,24.1,1
+Autre,59,Female,NC,3,Internal Medicine,Self-Pay,14,1,191,Autre,2.8,2.9,4.9,3.3,1070,0,0,1,27.5,0
+Autre,28,Male,IL,88,Orthopedics,Private,10,3,361,Autre,2.5,2.6,3.9,3.6,336,0,0,3,9.7,0
+Autre,19,Female,MI,55,Neurology,Self-Pay,1,0,152,Autre,4.0,1.6,2.8,4.1,1225,0,0,3,47.2,0
+Autre,48,Male,PA,45,Family Medicine,Self-Pay,4,4,225,Autre,5.0,2.5,2.6,4.7,721,0,0,3,40.8,0
+Autre,52,Male,CA,8,Cardiology,Medicaid,1,0,121,Autre,3.1,1.6,2.6,4.8,1459,0,0,3,14.7,0
+Autre,63,Male,GA,107,Family Medicine,Medicaid,3,3,448,Autre,2.6,2.8,2.6,2.8,1934,0,0,0,8.4,1
+Autre,49,Male,MI,19,Orthopedics,Medicare,1,0,215,Autre,1.8,3.2,4.7,3.7,175,0,0,1,24.6,1
+Autre,49,Male,PA,73,Orthopedics,Self-Pay,14,0,222,Autre,4.7,4.9,2.2,3.0,1341,0,0,0,33.2,1
+Autre,18,Female,MI,35,General Practice,Private,15,5,308,Autre,1.7,2.8,3.6,2.6,1229,0,0,3,20.6,1
+Autre,61,Male,NY,41,Family Medicine,Medicare,1,1,426,Autre,2.1,4.9,4.2,4.9,53,0,0,1,13.0,1
+Autre,34,Female,IL,76,Family Medicine,Private,10,4,637,Autre,1.8,1.5,2.4,3.0,530,0,0,0,19.5,1
+Autre,34,Female,FL,65,Cardiology,Medicaid,6,5,462,Autre,2.9,2.3,4.9,4.8,1412,0,0,2,30.0,1
+Autre,59,Female,IL,4,Cardiology,Self-Pay,9,4,493,Autre,3.1,3.2,2.8,2.8,1426,0,0,1,16.7,1
+Autre,44,Female,CA,78,Internal Medicine,Medicaid,6,4,577,Autre,2.0,4.2,2.7,2.5,225,0,0,3,21.1,1
+Autre,70,Female,TX,73,General Practice,Medicaid,13,4,66,Autre,2.9,3.2,4.8,3.8,587,0,0,0,14.7,1
+Autre,55,Male,MI,57,Orthopedics,Private,10,1,555,Autre,4.0,4.4,2.7,4.5,1289,0,0,1,26.1,1
+Autre,60,Male,IL,83,General Practice,Private,12,0,264,Autre,1.7,1.7,3.9,4.5,1658,0,0,2,32.0,1
+Autre,71,Female,OH,119,Family Medicine,Medicare,12,5,217,Autre,4.8,3.9,2.5,4.2,481,0,0,0,49.4,0
+Autre,49,Male,CA,47,Pediatrics,Private,9,0,6,Autre,4.7,3.3,3.2,2.9,1620,0,0,2,20.9,0
+Autre,42,Female,TX,33,Pediatrics,Self-Pay,6,1,78,Autre,1.8,4.3,2.9,2.6,876,0,0,1,21.6,1
+Autre,65,Male,NC,113,Family Medicine,Self-Pay,7,3,562,Autre,4.6,4.4,4.1,3.8,591,0,0,1,21.5,0
+Autre,45,Male,IL,113,Cardiology,Medicaid,2,2,370,Autre,2.0,3.4,3.0,4.1,1127,0,0,1,29.8,1
+Autre,64,Male,MI,24,General Practice,Private,2,0,653,Autre,2.3,2.2,2.7,4.8,1772,0,0,1,11.3,0
+Autre,44,Male,NC,50,Family Medicine,Medicaid,4,2,175,Autre,4.2,3.0,3.8,3.9,739,0,0,0,36.3,0
+Autre,44,Male,CA,26,General Practice,Medicaid,1,1,231,Autre,4.3,3.7,3.8,4.4,284,0,0,2,11.0,0
+Autre,64,Male,PA,67,Neurology,Private,13,3,48,Autre,3.9,1.8,3.8,3.6,1384,0,0,0,32.4,1
+Autre,58,Female,GA,99,General Practice,Private,5,2,651,Autre,4.0,4.4,3.5,4.2,845,0,0,2,7.0,0
+Autre,47,Female,NC,77,Internal Medicine,Medicare,14,5,645,Autre,3.1,3.1,2.9,4.3,224,0,0,2,22.1,0
+Autre,89,Male,PA,48,General Practice,Private,10,1,383,Autre,2.5,4.0,4.0,2.8,744,0,0,1,41.8,1
+Autre,28,Female,MI,28,Family Medicine,Medicare,8,5,600,Autre,3.1,2.9,3.1,4.3,219,0,0,2,13.0,1
+Autre,46,Female,MI,115,Internal Medicine,Medicaid,14,2,444,Autre,4.8,3.5,5.0,4.3,999,0,0,3,9.6,1
+Autre,58,Female,NC,100,Pediatrics,Private,3,0,13,Autre,4.3,1.8,3.1,2.6,682,0,0,1,26.2,1
+Autre,53,Female,NC,111,Family Medicine,Private,2,0,137,Autre,2.0,3.5,3.8,5.0,985,0,0,3,30.6,1
+Autre,49,Female,TX,91,Neurology,Medicaid,10,3,134,Autre,4.5,2.1,5.0,3.9,290,0,0,0,43.0,0
+Autre,59,Female,TX,22,Family Medicine,Private,14,3,513,Autre,2.9,2.6,2.5,4.0,958,0,0,2,19.5,0
+Autre,64,Female,NY,90,Neurology,Medicaid,3,0,707,Autre,4.1,3.0,2.5,4.9,1357,0,0,0,19.1,0
+Autre,47,Female,FL,106,Internal Medicine,Medicaid,10,0,4,Autre,2.2,2.7,2.9,3.0,93,0,0,2,23.8,1
+Autre,36,Male,NY,59,Pediatrics,Medicaid,10,5,18,Autre,3.0,5.0,4.5,4.1,1724,0,0,2,14.4,1
+Autre,36,Female,GA,77,Pediatrics,Medicaid,3,3,321,Autre,4.6,1.6,5.0,4.1,1040,0,0,1,12.8,0
+Autre,52,Female,PA,74,Neurology,Medicare,1,0,41,Autre,3.0,2.4,2.7,2.6,191,0,0,2,9.7,1
+Autre,38,Male,OH,116,Family Medicine,Medicare,5,1,727,Autre,2.0,4.0,3.7,4.9,439,0,0,3,22.6,1
+Autre,58,Male,OH,41,General Practice,Medicaid,3,2,680,Autre,3.6,2.0,4.4,4.9,1771,0,0,1,35.7,1
+Autre,68,Female,NY,23,Internal Medicine,Private,15,2,685,Autre,3.4,3.5,4.3,4.2,376,0,0,2,30.6,0
+Autre,37,Female,MI,67,Orthopedics,Private,0,0,101,Autre,2.3,2.2,4.9,3.0,638,0,0,1,0.9,1
+Autre,56,Female,OH,74,Internal Medicine,Medicare,7,4,209,Autre,4.7,4.4,2.2,4.6,46,0,0,2,19.9,1
+Autre,57,Male,MI,98,Orthopedics,Medicaid,5,0,548,Autre,3.8,2.8,3.9,3.0,1070,0,0,2,4.5,0
+Autre,56,Female,NC,70,Cardiology,Self-Pay,13,3,709,Autre,2.0,1.6,3.4,3.8,1455,0,0,3,46.7,1
+Autre,72,Female,PA,61,Cardiology,Self-Pay,10,0,664,Autre,4.1,3.5,5.0,2.6,708,0,0,3,8.4,1
+Autre,59,Male,PA,97,Pediatrics,Medicare,9,2,186,Autre,4.1,1.7,3.9,2.5,108,0,0,2,36.2,1
+Autre,21,Male,GA,7,Neurology,Medicaid,14,3,458,Autre,4.9,4.7,2.4,3.4,676,0,0,2,25.1,1
+Autre,34,Male,NY,46,Orthopedics,Private,7,2,59,Autre,3.5,1.7,3.7,3.2,338,0,0,3,31.2,1
+Autre,36,Female,OH,100,Internal Medicine,Self-Pay,8,2,210,Autre,2.3,4.9,4.7,3.7,448,0,0,3,32.8,1
+Autre,42,Male,NC,84,Family Medicine,Medicare,7,5,216,Autre,2.5,3.7,2.4,2.7,38,0,0,1,24.6,0
+Autre,50,Male,NC,19,Cardiology,Private,12,3,5,Autre,2.8,3.0,4.7,3.2,998,0,0,1,48.3,0
+Autre,23,Male,OH,5,Neurology,Self-Pay,8,0,313,Autre,3.3,4.6,3.8,4.9,1937,0,0,2,23.1,1
+Autre,30,Male,NY,16,Cardiology,Medicaid,5,4,51,Autre,3.8,2.8,4.4,4.0,1565,0,0,3,13.2,1
+Autre,71,Male,CA,60,Internal Medicine,Medicaid,10,3,481,Autre,4.1,4.8,4.0,4.8,1475,0,0,0,26.5,1
+Autre,57,Female,MI,51,General Practice,Self-Pay,9,1,163,Autre,3.4,4.0,2.8,5.0,1984,0,0,0,13.2,1
+Autre,77,Male,FL,73,General Practice,Medicare,15,2,36,Autre,3.9,2.3,4.2,4.8,129,0,0,3,32.7,0
+Autre,43,Male,IL,72,General Practice,Medicare,10,4,684,Autre,1.6,2.5,2.6,2.5,53,0,0,2,7.5,1
+Autre,31,Male,NC,8,General Practice,Private,5,5,428,Autre,3.5,3.9,3.2,3.9,1097,0,0,2,20.6,0
+Autre,64,Male,NC,32,General Practice,Medicaid,8,2,600,Autre,2.1,3.6,3.4,3.2,1504,0,0,3,28.9,1
+Autre,38,Male,FL,87,Pediatrics,Medicaid,5,4,715,Autre,3.2,1.9,2.3,2.6,1891,0,0,2,41.7,1
+Autre,49,Male,NY,35,General Practice,Medicare,8,2,43,Autre,5.0,3.8,2.1,4.5,278,0,0,0,11.0,0
+Autre,63,Male,CA,63,General Practice,Self-Pay,5,5,677,Autre,4.8,3.5,2.9,4.5,1108,0,0,0,43.1,1
+Autre,63,Male,NC,35,Pediatrics,Medicaid,4,2,439,Autre,1.6,1.6,3.5,2.5,1338,0,0,2,46.8,1
+Autre,39,Male,FL,113,General Practice,Private,10,4,683,Autre,3.8,4.2,2.4,3.1,651,0,0,3,22.6,1
+Autre,59,Female,FL,27,Internal Medicine,Private,0,0,110,Autre,4.6,1.6,3.9,3.0,928,0,0,0,25.7,1
+Autre,58,Male,TX,25,Family Medicine,Private,9,3,662,Autre,3.9,4.2,3.7,4.4,759,0,0,3,10.8,0
+Autre,59,Male,NY,99,Cardiology,Medicaid,11,1,54,Autre,4.2,3.0,4.2,2.9,495,0,0,3,27.7,1
+Autre,71,Male,GA,105,Family Medicine,Medicaid,6,5,439,Autre,2.8,4.4,4.9,4.7,1473,0,0,1,35.1,1
+Autre,62,Female,MI,107,Internal Medicine,Private,15,1,726,Autre,4.4,3.9,2.5,3.2,1486,0,0,2,22.8,0
+Autre,38,Female,GA,101,Pediatrics,Medicaid,13,4,456,Autre,4.6,4.7,3.1,3.7,1978,0,0,3,38.1,1
+Autre,45,Male,TX,66,Neurology,Medicare,0,0,62,Autre,2.8,3.2,2.2,3.8,455,0,0,1,22.4,1
+Autre,74,Female,FL,118,Orthopedics,Medicare,11,2,579,Autre,2.6,2.2,3.2,3.2,25,0,0,2,49.7,1
+Autre,48,Male,CA,35,Cardiology,Medicare,15,5,307,Autre,3.8,5.0,4.6,2.5,402,0,0,2,37.3,1
+Autre,69,Male,MI,117,Internal Medicine,Medicare,6,3,561,Autre,2.4,3.9,4.9,4.9,211,0,0,1,29.5,1
+Autre,33,Male,TX,38,Family Medicine,Private,9,5,22,Autre,2.3,1.6,4.9,4.0,736,0,0,3,22.6,0
+Autre,54,Male,MI,91,General Practice,Self-Pay,0,0,26,Autre,4.5,2.3,4.8,4.7,401,0,0,3,49.7,0
+Autre,47,Female,NC,60,Family Medicine,Self-Pay,12,1,323,Autre,4.7,1.9,4.6,4.3,660,0,0,2,44.8,0
+Autre,58,Male,TX,21,Pediatrics,Medicare,3,1,167,Autre,4.0,3.5,2.5,3.2,498,0,0,2,19.7,1
+Autre,60,Female,CA,74,Internal Medicine,Medicare,3,2,269,Autre,3.3,2.2,4.5,3.1,155,0,0,0,38.2,1
+Autre,34,Female,OH,93,Internal Medicine,Private,1,0,461,Autre,3.5,4.9,2.4,3.2,987,0,0,1,8.0,1
+Autre,43,Female,IL,102,Orthopedics,Self-Pay,12,0,622,Autre,3.7,3.8,2.0,3.8,295,0,0,0,27.6,0
+Autre,33,Male,MI,108,Orthopedics,Private,3,1,430,Autre,4.8,1.5,3.7,2.8,624,0,0,2,2.5,1
+Autre,30,Female,NY,117,Pediatrics,Private,5,1,716,Autre,4.7,2.8,3.0,2.8,246,0,0,0,33.0,0
+Autre,75,Female,CA,119,Internal Medicine,Medicaid,13,5,721,Autre,3.0,2.3,2.0,2.8,170,0,0,2,21.2,1
+Autre,86,Female,NY,84,Pediatrics,Self-Pay,6,4,571,Autre,2.7,4.0,4.0,4.6,1392,0,0,2,47.8,0
+Autre,59,Female,MI,65,Cardiology,Self-Pay,1,0,555,Autre,4.0,2.8,2.2,4.8,802,0,0,1,41.8,1
+Autre,79,Female,OH,1,Neurology,Medicaid,11,2,196,Autre,4.6,2.7,3.2,4.7,912,0,0,2,28.2,0
+Autre,34,Female,FL,60,Internal Medicine,Self-Pay,11,0,668,Autre,2.5,1.6,3.7,4.0,1437,0,0,2,9.2,1
+Autre,42,Male,IL,13,Orthopedics,Medicaid,3,1,129,Autre,4.7,2.2,3.9,4.3,1867,0,0,2,36.5,0
+Autre,47,Male,PA,96,Internal Medicine,Self-Pay,7,0,295,Autre,3.7,3.9,4.3,3.6,622,0,0,3,39.4,0
+Autre,61,Female,TX,70,Internal Medicine,Medicare,2,2,506,Autre,3.5,2.4,2.4,2.6,416,0,0,1,31.8,0
+Autre,34,Male,GA,61,Family Medicine,Self-Pay,12,1,410,Autre,1.6,2.3,3.4,4.1,416,0,0,2,2.6,1
+Autre,72,Female,IL,40,Pediatrics,Self-Pay,7,3,355,Autre,3.2,2.5,2.2,3.3,678,0,0,1,42.8,1
+Autre,35,Female,IL,79,Internal Medicine,Medicaid,3,2,676,Autre,3.0,5.0,5.0,3.9,1096,0,0,1,24.3,1
+Autre,54,Female,NY,89,Pediatrics,Self-Pay,1,0,623,Autre,2.3,3.8,5.0,2.7,1642,0,0,2,19.8,1
+Autre,26,Male,OH,88,Internal Medicine,Medicare,1,1,253,Autre,1.6,4.9,4.6,3.5,184,0,0,0,9.2,0
+Autre,32,Male,NC,99,Pediatrics,Medicare,13,0,111,Autre,2.0,4.2,2.4,2.7,312,0,0,0,18.6,0
+Autre,63,Male,OH,32,Pediatrics,Medicare,7,5,441,Autre,3.2,2.1,2.7,3.6,389,0,0,3,9.1,1
+Autre,70,Male,TX,46,Internal Medicine,Private,0,0,94,Autre,3.3,4.4,4.2,3.3,179,0,0,0,46.8,0
+Autre,70,Female,PA,27,Orthopedics,Private,2,1,92,Autre,2.9,4.6,4.5,3.4,273,0,0,0,49.0,1
+Autre,59,Male,CA,16,Neurology,Medicaid,5,3,702,Autre,3.3,4.6,3.7,3.6,858,0,0,2,34.4,1
+Autre,65,Female,TX,27,Internal Medicine,Private,4,0,148,Autre,3.7,4.8,4.2,2.6,1681,0,0,0,7.1,0
+Autre,40,Male,NY,24,Neurology,Medicare,12,0,566,Autre,2.8,3.5,4.5,3.7,397,0,0,3,12.9,1
+Autre,62,Male,CA,19,Family Medicine,Medicare,10,0,361,Autre,5.0,5.0,4.1,3.2,115,0,0,1,17.1,1
+Autre,61,Male,OH,91,Neurology,Medicaid,11,3,507,Autre,1.7,2.7,2.5,4.4,1481,0,0,2,9.7,1
+Autre,23,Male,MI,69,General Practice,Private,13,1,387,Autre,3.1,4.8,4.4,3.9,747,0,0,0,23.8,0
+Autre,66,Female,NC,112,Neurology,Self-Pay,4,0,709,Autre,4.4,4.7,2.2,3.6,321,0,0,1,4.9,1
+Autre,70,Male,IL,64,Cardiology,Private,4,0,604,Autre,4.9,3.9,3.5,4.0,938,0,0,2,48.0,1
+Autre,35,Male,MI,10,Orthopedics,Medicare,12,5,574,Autre,4.5,3.0,4.2,4.1,32,0,0,3,12.5,1
+Autre,23,Male,FL,37,Orthopedics,Medicare,8,0,174,Autre,3.5,4.0,2.3,3.3,462,0,0,0,44.2,1
+Autre,32,Male,IL,3,Cardiology,Private,8,3,689,Autre,2.3,2.8,3.3,4.8,1625,0,0,2,4.0,1
+Autre,31,Male,CA,12,Family Medicine,Medicaid,4,0,81,Autre,2.6,2.4,4.8,2.7,1293,0,0,2,17.2,1
+Autre,68,Female,IL,112,Cardiology,Medicaid,4,1,79,Autre,3.2,3.2,3.1,4.4,1628,0,0,2,17.1,0
+Autre,67,Female,NC,27,Family Medicine,Medicare,9,4,276,Autre,2.7,2.5,4.3,2.9,496,0,0,3,47.5,1
+Autre,40,Female,PA,81,Cardiology,Private,1,1,181,Autre,2.4,3.9,3.2,4.0,201,0,0,1,13.2,0
+Autre,67,Female,OH,36,Neurology,Medicaid,6,3,657,Autre,2.7,2.7,2.9,4.8,332,0,0,1,12.7,1
+Autre,52,Male,TX,75,Internal Medicine,Medicare,10,0,16,Autre,3.1,2.9,4.2,3.1,278,0,0,1,1.5,1
+Autre,66,Male,OH,31,General Practice,Private,14,5,674,Autre,3.9,1.8,3.4,3.9,168,0,0,2,42.6,1
+Autre,43,Male,IL,62,Internal Medicine,Medicare,9,0,402,Autre,2.9,2.9,3.2,2.7,465,0,0,2,20.9,0
+Autre,48,Female,TX,56,Orthopedics,Medicare,5,5,148,Autre,3.3,2.3,4.4,4.5,97,0,0,0,25.0,0
+Autre,31,Female,IL,69,Internal Medicine,Self-Pay,4,3,13,Autre,1.5,1.7,2.3,3.9,1280,0,0,1,9.8,0
+Autre,67,Female,OH,36,General Practice,Self-Pay,9,3,107,Autre,2.7,2.7,3.1,4.2,1031,0,0,3,48.2,1
+Autre,26,Male,NC,84,Neurology,Self-Pay,1,1,236,Autre,4.0,3.3,3.0,4.7,307,0,0,0,3.2,1
+Autre,54,Female,MI,21,Orthopedics,Self-Pay,3,0,17,Autre,4.8,4.3,4.4,4.0,732,0,0,3,13.8,0
+Autre,57,Female,GA,118,General Practice,Medicaid,12,4,379,Autre,4.8,2.4,3.0,3.2,207,0,0,0,39.0,1
+Autre,31,Male,FL,76,Neurology,Self-Pay,11,0,404,Autre,4.1,4.4,3.8,2.8,1407,0,0,2,38.6,0
+Autre,59,Male,CA,106,Neurology,Medicaid,3,0,512,Autre,2.0,4.2,4.0,4.5,1814,0,0,3,26.0,1
+Autre,57,Female,OH,111,Family Medicine,Self-Pay,6,3,44,Autre,2.8,4.3,3.0,4.1,1909,0,0,3,34.4,1
+Autre,57,Male,IL,87,Family Medicine,Self-Pay,1,0,75,Autre,3.5,2.9,2.9,4.4,143,0,0,0,8.2,0
+Autre,33,Male,TX,66,Cardiology,Medicare,5,4,48,Autre,4.1,4.2,4.3,2.8,208,0,0,2,47.0,1
+Autre,81,Male,NY,80,General Practice,Self-Pay,10,5,685,Autre,4.7,4.3,4.4,4.0,67,0,0,0,38.6,1
+Autre,69,Male,GA,119,Cardiology,Self-Pay,11,0,172,Autre,4.6,2.6,4.4,3.1,589,0,0,1,23.6,0
+Autre,44,Female,FL,7,Pediatrics,Medicaid,6,4,424,Autre,1.9,1.8,4.3,4.6,1442,0,0,2,33.9,1
+Autre,67,Male,MI,74,Internal Medicine,Self-Pay,5,3,418,Autre,2.7,2.8,4.2,4.9,725,0,0,1,28.1,1
+Autre,58,Male,OH,58,Orthopedics,Medicare,4,2,402,Autre,4.5,2.6,2.6,4.7,283,0,0,1,21.9,0
+Autre,33,Female,NC,104,Pediatrics,Self-Pay,14,3,200,Autre,4.0,2.2,4.3,3.8,1598,0,0,3,28.7,0
+Autre,45,Male,PA,73,Orthopedics,Medicare,13,5,519,Autre,4.4,4.9,4.2,3.1,464,0,0,3,35.6,0
+Autre,35,Female,PA,18,Family Medicine,Self-Pay,2,1,372,Autre,3.4,3.8,4.4,3.7,123,0,0,1,23.8,0
+Autre,40,Female,NC,81,Pediatrics,Medicaid,0,0,711,Autre,2.2,4.1,3.8,4.4,1331,0,0,3,18.3,0
+Autre,43,Female,GA,112,Orthopedics,Self-Pay,2,2,114,Autre,3.6,2.5,2.6,4.0,1717,0,0,3,29.4,1
+Autre,69,Male,FL,1,Family Medicine,Medicare,12,1,660,Autre,2.4,4.6,2.4,2.7,496,0,0,2,38.6,1
+Autre,57,Male,MI,111,Pediatrics,Self-Pay,12,0,462,Autre,2.0,3.1,4.5,2.9,1319,0,0,1,28.6,1
+Autre,54,Male,NY,78,General Practice,Private,11,4,596,Autre,4.9,3.9,2.1,3.9,1312,0,0,1,45.9,0
+Autre,39,Male,NY,56,Orthopedics,Medicaid,7,4,38,Autre,4.2,3.3,4.2,4.9,528,0,0,0,8.1,0
+Autre,54,Male,MI,112,Neurology,Self-Pay,6,5,228,Autre,1.7,2.9,4.3,4.5,1206,0,0,0,13.3,1
+Autre,61,Female,NC,91,Pediatrics,Medicaid,4,2,606,Autre,3.4,4.1,4.4,4.0,562,0,0,3,41.1,1
+Autre,64,Female,TX,2,Cardiology,Medicaid,10,5,54,Autre,4.6,4.5,3.9,3.7,958,0,0,3,49.1,0
+Autre,18,Female,FL,3,Cardiology,Medicare,4,0,634,Autre,2.7,4.5,4.8,4.1,375,0,0,0,10.5,1
+Autre,67,Male,IL,71,Neurology,Medicaid,2,0,672,Autre,3.3,4.2,4.6,4.7,1187,0,0,3,30.1,0
+Autre,67,Female,NY,30,Cardiology,Self-Pay,8,2,117,Autre,2.0,4.0,3.6,3.6,868,0,0,3,24.5,0
+Autre,57,Female,CA,5,Pediatrics,Medicare,7,2,264,Autre,1.6,1.8,4.4,3.2,290,0,0,0,4.9,1
+Autre,72,Female,TX,62,Orthopedics,Medicaid,9,4,96,Autre,4.0,4.7,3.7,4.9,1709,0,0,0,22.8,1
+Autre,76,Female,CA,68,Family Medicine,Private,11,0,666,Autre,4.0,4.9,4.2,3.3,1863,0,0,2,20.1,1
+Autre,19,Male,NC,62,General Practice,Self-Pay,10,5,270,Autre,2.5,1.6,4.4,3.5,1161,0,0,2,20.2,1
+Autre,59,Female,PA,81,Internal Medicine,Self-Pay,14,0,142,Autre,1.7,3.1,2.2,3.6,1262,0,0,0,32.6,1
+Autre,61,Female,IL,34,Orthopedics,Medicare,10,0,717,Autre,3.6,2.6,3.1,3.5,368,0,0,0,14.0,1
+Autre,32,Female,PA,48,General Practice,Medicaid,3,3,512,Autre,2.0,3.4,3.3,2.5,639,0,0,1,28.2,1
+Autre,59,Male,CA,1,Pediatrics,Private,5,4,208,Autre,3.9,2.0,4.7,2.9,501,0,0,0,24.5,0
+Autre,50,Female,OH,4,Internal Medicine,Private,4,3,674,Autre,2.3,4.4,4.3,2.7,1390,0,0,0,23.8,0
+Autre,63,Female,PA,76,Pediatrics,Private,9,1,677,Autre,2.6,3.0,2.1,3.2,448,0,0,1,12.6,1
+Autre,55,Male,IL,118,General Practice,Medicare,12,2,342,Autre,3.6,2.1,3.2,4.5,98,0,0,2,42.3,0
+Autre,74,Female,OH,107,Internal Medicine,Self-Pay,2,1,724,Autre,3.1,3.8,3.8,3.3,1254,0,0,3,42.5,1
+Autre,50,Female,CA,23,Family Medicine,Medicare,2,0,504,Autre,1.9,2.4,2.3,2.9,344,0,0,1,44.7,1
+Autre,46,Male,TX,108,Family Medicine,Medicaid,13,1,484,Autre,3.5,2.1,4.6,3.3,1642,0,0,0,18.7,1
+Autre,45,Male,OH,58,Pediatrics,Self-Pay,14,5,531,Autre,2.9,3.4,3.8,2.6,140,0,0,1,22.8,1
+Autre,60,Male,FL,108,General Practice,Private,14,2,235,Autre,4.8,4.5,2.6,2.5,203,0,0,0,8.6,0
+Autre,30,Male,NY,93,Neurology,Medicaid,9,2,160,Autre,5.0,3.2,2.5,3.8,1560,0,0,0,11.2,1
+Autre,53,Female,IL,97,Internal Medicine,Private,12,4,428,Autre,2.5,2.5,2.2,4.9,994,0,0,1,5.8,1
+Autre,76,Female,NC,27,Internal Medicine,Medicaid,8,1,265,Autre,2.5,5.0,2.2,4.3,1607,0,0,0,46.5,1
+Autre,40,Female,PA,14,Family Medicine,Medicare,11,0,619,Autre,1.7,4.5,2.1,4.4,39,0,0,1,39.0,0
+Autre,43,Female,OH,119,Pediatrics,Medicaid,3,3,671,Autre,2.9,2.5,4.7,2.8,541,0,0,3,21.1,1
+Autre,43,Male,MI,61,Internal Medicine,Medicaid,4,3,232,Autre,2.0,1.6,2.3,3.7,702,0,0,1,16.0,0
+Autre,63,Male,MI,49,Cardiology,Private,15,1,438,Autre,2.2,4.5,4.1,4.5,1600,0,0,3,34.4,0
+Autre,54,Female,IL,47,Family Medicine,Private,11,0,580,Autre,3.7,2.9,2.3,3.8,848,0,0,3,49.8,1
+Autre,67,Male,FL,116,Cardiology,Private,1,1,418,Autre,2.9,4.9,4.4,3.9,139,0,0,2,42.7,0
+Autre,49,Female,NC,26,Family Medicine,Self-Pay,15,1,316,Autre,4.2,4.3,4.6,4.6,1626,0,0,1,9.8,0
+Autre,63,Female,NC,77,Neurology,Private,15,3,393,Autre,3.2,4.1,3.1,3.4,1522,0,0,1,16.2,1
+Autre,54,Male,NC,52,General Practice,Medicare,3,0,335,Autre,3.5,1.8,2.7,2.9,384,0,0,0,17.1,0
+Autre,42,Female,NY,76,General Practice,Medicaid,4,0,439,Autre,3.9,2.5,4.2,4.1,1713,0,0,3,15.3,1
+Autre,43,Male,PA,19,Internal Medicine,Medicare,2,0,390,Autre,2.4,2.4,2.7,4.2,482,0,0,2,9.8,1
+Autre,65,Female,FL,14,Orthopedics,Medicaid,15,4,249,Autre,3.3,4.2,2.9,3.2,1832,0,0,1,28.5,1
+Autre,41,Female,GA,20,Cardiology,Self-Pay,12,2,636,Autre,2.3,3.9,4.8,4.9,987,0,0,1,11.7,1
+Autre,53,Female,PA,23,Pediatrics,Private,6,3,448,Autre,2.9,1.7,2.0,4.3,442,0,0,3,16.0,1
+Autre,74,Female,NY,49,Neurology,Medicaid,0,0,116,Autre,4.6,1.7,4.5,4.3,1641,0,0,2,14.1,1
+Autre,64,Female,TX,105,Orthopedics,Medicare,4,2,416,Autre,2.9,3.5,4.3,3.5,326,0,0,2,43.1,1
+Autre,44,Female,FL,33,Neurology,Medicaid,15,0,327,Autre,4.4,2.7,3.8,3.8,1486,0,0,0,24.1,1
+Autre,43,Female,IL,111,Orthopedics,Private,2,1,168,Autre,2.5,2.4,4.5,4.6,850,0,0,2,8.9,0
+Autre,44,Female,NY,10,Orthopedics,Self-Pay,5,0,625,Autre,3.0,4.4,2.9,2.5,1653,0,0,3,38.3,1
+Autre,67,Female,NY,117,Family Medicine,Self-Pay,13,2,614,Autre,2.2,1.7,3.8,4.1,1889,0,0,3,27.3,1
+Autre,36,Female,NY,20,Internal Medicine,Private,1,0,485,Autre,1.9,2.4,2.9,4.9,892,0,0,1,21.5,1
+Autre,71,Female,IL,14,Neurology,Private,3,2,490,Autre,2.2,2.2,5.0,5.0,309,0,0,0,20.4,1
+Autre,66,Female,NC,33,Pediatrics,Self-Pay,12,3,476,Autre,3.1,2.6,2.7,4.1,1800,0,0,0,41.7,1
+Autre,69,Male,MI,82,General Practice,Medicaid,7,1,723,Autre,4.6,2.4,2.5,4.3,634,0,0,1,0.8,1
+Autre,37,Male,OH,72,General Practice,Medicaid,4,2,122,Autre,4.1,4.0,2.3,4.4,1239,0,0,0,47.8,0
+Autre,48,Male,NC,57,Cardiology,Self-Pay,6,2,578,Autre,1.6,3.4,3.2,3.9,1114,0,0,3,9.3,1
+Autre,36,Female,NY,98,Orthopedics,Medicare,1,0,144,Autre,2.9,3.5,4.8,2.7,337,0,0,2,9.6,0
+Autre,68,Male,CA,86,Orthopedics,Private,1,1,282,Autre,2.3,3.5,4.6,3.1,1799,0,0,3,37.6,0
+Autre,43,Female,CA,13,Internal Medicine,Medicaid,14,2,557,Autre,3.8,3.4,4.4,2.9,1398,0,0,0,32.2,1
+Autre,82,Male,IL,89,Orthopedics,Self-Pay,1,0,397,Autre,4.9,3.5,4.7,3.7,548,0,0,0,4.4,0
+Autre,29,Female,TX,109,Internal Medicine,Medicare,7,1,702,Autre,3.6,1.6,4.9,4.0,384,0,0,1,10.8,1
+Autre,54,Female,TX,28,Orthopedics,Medicare,14,4,414,Autre,1.6,2.4,4.3,2.9,369,0,0,2,12.6,0
+Autre,57,Female,IL,62,General Practice,Medicaid,14,4,306,Autre,3.8,3.5,2.1,2.5,770,0,0,2,27.1,1
+Autre,40,Female,CA,49,Orthopedics,Self-Pay,1,1,180,Autre,4.7,4.9,3.0,3.5,1644,0,0,3,35.7,1
+Autre,72,Male,MI,95,General Practice,Medicaid,9,3,10,Autre,4.2,2.0,4.4,3.4,1482,0,0,0,2.3,1
+Autre,38,Female,MI,93,Pediatrics,Medicaid,6,0,718,Autre,4.9,2.8,3.2,2.8,425,0,0,0,31.7,1
+Autre,69,Male,GA,64,Family Medicine,Medicaid,3,2,321,Autre,1.5,3.4,2.4,4.3,465,0,0,2,30.9,1
+Autre,42,Female,CA,81,Neurology,Private,2,1,502,Autre,2.3,2.5,4.7,4.3,1895,0,0,0,34.9,1
+Autre,69,Male,OH,10,Orthopedics,Medicare,6,4,177,Autre,3.0,3.9,2.2,2.6,436,0,0,1,7.4,1
+Autre,61,Male,MI,41,Cardiology,Medicare,15,0,417,Autre,3.2,3.0,3.8,4.4,194,0,0,1,30.2,1
+Autre,73,Male,TX,6,Orthopedics,Medicare,1,1,204,Autre,3.1,3.0,2.9,3.5,283,0,0,2,19.8,1
+Autre,34,Male,FL,100,Internal Medicine,Self-Pay,3,2,336,Autre,3.6,4.0,4.5,3.3,1164,0,0,2,7.8,0
+Autre,29,Female,MI,83,Orthopedics,Self-Pay,8,2,264,Autre,2.3,2.2,3.4,3.3,1368,0,0,0,10.6,1
+Autre,55,Male,PA,114,General Practice,Medicaid,5,3,108,Autre,4.9,2.9,3.2,4.8,1673,0,0,3,24.3,1
+Autre,40,Male,GA,3,Internal Medicine,Self-Pay,1,1,317,Autre,2.0,2.1,4.6,4.6,1924,0,0,0,13.1,1
+Autre,71,Female,OH,21,Family Medicine,Self-Pay,9,5,465,Autre,1.7,4.7,3.3,3.3,1780,0,0,0,42.9,1
+Autre,22,Male,NY,41,General Practice,Medicare,11,2,110,Autre,2.5,2.1,3.4,4.6,486,0,0,2,49.7,1
+Autre,47,Female,TX,117,Family Medicine,Medicare,9,1,599,Autre,4.9,3.0,3.2,4.3,443,0,0,3,19.4,0
+Autre,72,Female,GA,73,Pediatrics,Medicaid,3,1,8,Autre,2.9,4.3,4.4,4.6,996,0,0,1,25.3,1
+Autre,43,Female,FL,17,Neurology,Medicaid,8,5,176,Autre,3.7,4.0,4.8,4.6,790,0,0,1,22.8,1
+Autre,42,Male,MI,65,Cardiology,Private,7,4,141,Autre,4.0,3.5,4.8,4.1,1116,0,0,3,20.9,0
+Autre,42,Female,OH,62,General Practice,Medicare,7,3,512,Autre,3.1,2.2,3.0,3.0,276,0,0,2,16.5,1
+Autre,18,Male,TX,91,Orthopedics,Self-Pay,12,5,71,Autre,4.6,3.3,2.4,2.8,485,0,0,1,39.7,1
+Autre,57,Female,NC,21,Family Medicine,Medicaid,5,2,625,Autre,4.6,4.0,3.5,2.7,341,0,0,1,29.1,1
+Autre,69,Male,IL,80,Internal Medicine,Private,13,0,420,Autre,1.7,3.6,3.7,3.4,817,0,0,3,22.6,1
+Autre,57,Female,TX,30,Cardiology,Private,5,3,182,Autre,4.6,2.9,3.7,3.2,775,0,0,1,10.2,0
+Autre,30,Female,FL,114,Pediatrics,Medicare,12,5,307,Autre,2.4,2.3,3.0,2.8,77,0,0,3,12.3,1
+Autre,76,Female,OH,61,Orthopedics,Medicare,8,2,493,Autre,4.9,2.5,4.3,2.5,317,0,0,0,15.2,1
+Autre,21,Female,OH,92,Orthopedics,Medicaid,10,2,210,Autre,3.4,4.5,2.7,4.2,209,0,0,3,5.5,0
+Autre,59,Male,OH,110,Internal Medicine,Self-Pay,4,3,191,Autre,4.7,4.1,3.9,3.2,597,0,0,2,4.7,0
+Autre,39,Male,MI,41,Cardiology,Self-Pay,15,1,559,Autre,4.6,2.7,4.8,4.0,393,0,0,0,42.6,1
+Autre,66,Female,PA,19,Neurology,Private,5,2,279,Autre,3.5,2.4,2.1,4.9,1755,0,0,1,23.1,0
+Autre,82,Male,NY,77,Neurology,Medicaid,14,3,102,Autre,4.4,2.6,2.3,2.7,1955,0,0,1,45.4,1
+Autre,24,Male,PA,1,Neurology,Medicare,13,1,316,Autre,2.3,4.1,3.7,4.8,200,0,0,2,5.3,1
+Autre,48,Female,OH,24,Family Medicine,Medicare,3,1,476,Autre,2.3,3.9,3.2,2.7,466,0,0,3,12.2,1
+Autre,38,Female,IL,103,Cardiology,Medicare,5,3,41,Autre,4.4,2.0,3.3,2.7,185,0,0,1,24.5,0
+Autre,59,Male,OH,36,Internal Medicine,Private,14,0,175,Autre,4.1,2.8,4.1,4.3,560,0,0,1,15.2,1
+Autre,44,Female,NC,81,Cardiology,Medicare,12,3,180,Autre,1.5,2.2,4.1,4.2,190,0,0,0,4.8,0
+Autre,43,Female,OH,70,Family Medicine,Self-Pay,6,0,423,Autre,3.5,2.5,2.8,4.4,1794,0,0,2,10.0,1
+Autre,67,Male,GA,45,Internal Medicine,Self-Pay,1,1,672,Autre,4.8,3.9,4.5,2.7,973,0,0,0,21.5,1
+Autre,67,Female,GA,27,Orthopedics,Medicare,4,4,670,Autre,5.0,2.3,3.3,2.9,409,0,0,1,43.9,1
+Autre,74,Male,CA,40,Cardiology,Medicaid,14,0,293,Autre,3.5,1.5,2.4,4.7,1590,0,0,0,13.7,0
+Autre,18,Female,NC,29,Internal Medicine,Self-Pay,6,4,130,Autre,2.0,3.9,4.6,4.7,65,0,0,2,45.2,1
+Autre,33,Male,TX,37,Internal Medicine,Medicare,15,5,100,Autre,2.3,4.7,4.1,4.3,256,0,0,3,16.8,1
+Autre,79,Female,NC,85,Cardiology,Private,15,4,269,Autre,4.0,4.4,2.9,4.4,148,0,0,0,10.8,1
+Autre,53,Female,PA,56,General Practice,Self-Pay,6,2,367,Autre,3.0,3.6,2.8,4.4,141,0,0,0,7.5,0
+Autre,79,Female,NC,58,Orthopedics,Medicaid,4,2,392,Autre,4.8,4.4,2.7,5.0,1394,0,0,3,23.2,1
+Autre,37,Male,MI,106,Pediatrics,Private,2,1,254,Autre,2.3,2.9,2.9,3.5,407,0,0,1,4.2,1
+Autre,18,Female,PA,55,Cardiology,Private,13,3,661,Autre,1.7,3.4,2.0,4.4,978,0,0,2,10.2,1
+Autre,54,Male,OH,16,Orthopedics,Medicare,12,4,702,Autre,3.9,3.6,4.0,4.0,331,0,0,3,37.3,0
+Autre,50,Female,IL,96,Pediatrics,Medicare,15,2,668,Autre,2.0,2.1,4.5,3.7,194,0,0,2,3.0,1
+Autre,56,Male,OH,119,Pediatrics,Medicare,3,2,251,Autre,4.4,3.5,3.0,4.4,421,0,0,1,7.3,0
+Autre,33,Female,NC,30,Cardiology,Self-Pay,15,0,238,Autre,3.4,1.8,3.5,3.5,1301,0,0,2,31.4,0
+Autre,63,Female,IL,42,Pediatrics,Medicare,11,5,290,Autre,3.1,1.9,3.8,4.6,420,0,0,0,21.8,1
+Autre,80,Male,IL,57,Cardiology,Medicare,14,5,616,Autre,3.3,3.6,4.9,3.5,97,0,0,3,42.3,1
+Autre,50,Male,IL,117,Orthopedics,Medicare,1,0,482,Autre,4.2,3.8,4.0,3.4,50,0,0,3,33.0,1
+Autre,58,Male,NC,93,Family Medicine,Private,10,4,673,Autre,3.5,2.8,3.3,2.6,1621,0,0,1,18.4,1
+Autre,67,Female,NC,111,General Practice,Private,1,1,169,Autre,3.5,3.0,4.8,2.7,1134,0,0,3,40.2,1
+Autre,49,Female,OH,28,Cardiology,Medicare,6,5,700,Autre,1.7,2.7,4.3,3.5,338,0,0,3,24.5,1
+Autre,76,Male,FL,85,Family Medicine,Self-Pay,1,0,225,Autre,2.9,1.5,4.6,2.7,375,0,0,3,6.1,1
+Autre,48,Female,FL,110,Neurology,Self-Pay,1,0,190,Autre,4.2,2.2,4.8,3.6,1936,0,0,1,9.2,1
+Autre,41,Female,GA,1,Internal Medicine,Medicare,3,2,583,Autre,4.7,3.9,4.3,4.6,318,0,0,1,21.7,1
+Autre,65,Female,OH,110,General Practice,Private,11,0,641,Autre,3.2,3.9,3.3,3.2,1805,0,0,2,29.4,0
+Autre,68,Female,IL,39,Pediatrics,Medicaid,3,3,186,Autre,4.1,2.5,3.1,2.6,340,0,0,3,5.8,0
+Autre,78,Female,MI,31,Cardiology,Medicaid,8,3,668,Autre,4.5,4.6,3.2,2.7,754,0,0,1,47.4,0
+Autre,61,Female,CA,40,Pediatrics,Medicaid,10,2,378,Autre,3.3,3.5,4.9,4.9,381,0,0,0,1.7,1
+Autre,69,Male,PA,62,Pediatrics,Self-Pay,11,3,554,Autre,3.2,4.4,2.4,2.6,150,0,0,1,24.1,0
+Autre,63,Male,FL,38,Neurology,Private,15,5,39,Autre,4.1,2.6,3.6,3.9,1309,0,0,1,9.8,1
+Autre,25,Male,IL,62,Pediatrics,Medicare,6,3,599,Autre,4.7,1.6,3.4,2.9,229,0,0,2,14.1,0
+Autre,40,Male,PA,120,Cardiology,Private,7,4,439,Autre,2.5,4.5,2.0,3.4,1166,0,0,1,47.4,1
+Autre,83,Female,OH,53,Orthopedics,Medicare,7,2,166,Autre,3.4,3.0,3.4,4.0,72,0,0,2,19.1,0
+Autre,73,Female,NY,11,Pediatrics,Self-Pay,15,4,47,Autre,3.5,2.7,4.1,3.6,1855,0,0,2,43.2,1
+Autre,48,Female,FL,12,Cardiology,Medicare,1,1,422,Autre,4.9,2.7,4.4,3.3,435,0,0,1,12.5,0
+Autre,29,Female,NY,23,Orthopedics,Medicaid,5,0,333,Autre,3.1,4.0,4.7,2.7,574,0,0,3,42.6,1
+Autre,59,Male,GA,52,Pediatrics,Self-Pay,14,5,316,Autre,2.7,4.3,3.9,2.5,1855,0,0,0,40.5,1
+Autre,67,Female,NC,109,Orthopedics,Medicare,13,0,668,Autre,3.9,2.8,4.3,4.8,379,0,0,2,36.7,0
+Autre,70,Female,GA,40,Orthopedics,Medicaid,14,5,707,Autre,4.8,3.5,4.8,2.6,664,0,0,2,22.0,1
+Autre,61,Female,IL,13,Neurology,Self-Pay,2,0,43,Autre,3.2,4.2,2.7,4.7,281,0,0,2,19.8,0
+Autre,68,Male,GA,70,Pediatrics,Medicare,4,2,469,Autre,3.0,4.7,3.5,4.2,258,0,0,3,3.8,0
+Autre,74,Male,NY,37,Orthopedics,Self-Pay,8,4,323,Autre,4.5,2.4,2.1,2.8,1728,0,0,1,2.8,1
+Autre,63,Female,PA,31,Pediatrics,Private,14,4,675,Autre,3.8,3.0,3.4,3.5,1019,0,0,1,16.8,1
+Autre,49,Male,TX,22,Pediatrics,Private,6,0,264,Autre,4.0,4.2,3.0,4.9,1896,0,0,0,7.8,1
+Autre,55,Male,GA,41,Pediatrics,Medicaid,2,1,337,Autre,3.3,3.6,4.8,3.3,802,0,0,3,41.2,0
+Autre,49,Male,NC,92,Internal Medicine,Self-Pay,12,4,412,Autre,1.6,3.6,3.3,4.1,584,0,0,1,38.4,1
+Autre,38,Male,TX,66,General Practice,Private,8,3,379,Autre,3.0,2.8,3.2,2.8,781,0,0,0,38.3,1
+Autre,39,Male,PA,71,General Practice,Self-Pay,6,3,450,Autre,3.6,2.8,4.7,2.9,1409,0,0,0,40.8,1
+Autre,43,Male,NY,22,General Practice,Medicaid,0,0,371,Autre,4.6,2.3,4.6,4.4,1370,0,0,2,41.4,0
+Autre,59,Male,GA,82,Cardiology,Medicaid,2,1,413,Autre,3.5,1.8,3.5,3.6,811,0,0,3,32.0,0
+Autre,51,Male,NY,11,Cardiology,Private,13,0,378,Autre,4.3,4.3,3.2,4.4,614,0,0,2,19.9,1
+Autre,69,Female,TX,62,General Practice,Self-Pay,1,0,29,Autre,5.0,4.1,4.0,2.5,1969,0,0,1,44.8,1
+Autre,19,Male,FL,61,Cardiology,Medicare,9,0,176,Autre,1.6,3.3,4.5,4.2,217,0,0,3,24.5,1
+Autre,63,Male,TX,32,General Practice,Self-Pay,3,0,415,Autre,4.0,1.8,3.9,2.6,576,0,0,0,41.3,1
+Autre,49,Male,OH,14,General Practice,Medicaid,7,0,212,Autre,4.3,1.8,3.0,3.2,1134,0,0,0,16.5,1
+Autre,58,Female,CA,94,Family Medicine,Medicare,0,0,2,Autre,4.7,3.2,3.8,3.6,156,0,0,3,41.1,0
+Autre,58,Female,NY,49,Internal Medicine,Self-Pay,14,1,270,Autre,3.7,3.7,3.9,4.5,288,0,0,2,4.7,1
+Autre,53,Male,NC,100,Neurology,Self-Pay,6,5,546,Autre,3.5,1.5,2.1,2.7,1214,0,0,3,46.6,1
+Autre,29,Male,NY,106,Orthopedics,Self-Pay,10,3,690,Autre,3.1,3.4,2.7,3.0,1027,0,0,3,15.2,0
+Autre,44,Female,MI,102,Orthopedics,Private,1,1,281,Autre,3.8,4.4,4.5,4.2,1635,0,0,0,34.3,1
+Autre,43,Female,MI,119,General Practice,Self-Pay,4,2,93,Autre,1.5,4.1,4.4,2.9,1671,0,0,3,0.8,1
+Autre,30,Female,NC,48,Pediatrics,Private,11,0,527,Autre,2.2,3.9,4.6,4.6,823,0,0,3,30.0,1
+Autre,48,Female,TX,107,Orthopedics,Medicaid,15,5,448,Autre,3.7,2.1,4.9,4.2,1712,0,0,2,26.9,1
+Autre,56,Female,TX,72,Pediatrics,Medicaid,14,2,673,Autre,4.8,3.8,3.9,3.5,1705,0,0,0,9.2,0
+Autre,67,Female,OH,22,Internal Medicine,Medicaid,4,0,700,Autre,2.6,3.1,3.7,3.9,167,0,0,1,19.2,1
+Autre,71,Male,PA,49,General Practice,Self-Pay,9,1,121,Autre,3.5,1.7,4.2,3.4,341,0,0,1,18.0,0
+Autre,83,Female,PA,107,Neurology,Medicaid,11,0,344,Autre,1.9,4.2,2.6,2.9,526,0,0,1,14.0,1
+Autre,47,Female,CA,118,Neurology,Medicaid,1,0,220,Autre,2.1,3.0,4.1,4.5,176,0,0,1,50.0,1
+Autre,34,Male,TX,66,Internal Medicine,Private,5,4,330,Autre,4.3,4.4,2.6,4.2,930,0,0,1,11.6,0
+Autre,43,Female,IL,79,Family Medicine,Self-Pay,13,3,254,Autre,3.4,2.9,3.2,4.8,1457,0,0,3,34.8,1
+Autre,53,Male,GA,41,Internal Medicine,Medicaid,7,2,232,Autre,1.7,2.9,2.8,2.6,1451,0,0,0,44.8,0
+Autre,46,Male,GA,25,Neurology,Private,10,4,697,Autre,2.8,4.9,3.3,4.4,1208,0,0,1,5.8,1
+Autre,35,Female,PA,105,Internal Medicine,Medicaid,11,2,419,Autre,1.9,3.9,3.1,3.9,845,0,0,1,10.7,1
+Autre,60,Male,PA,119,Orthopedics,Medicaid,4,1,453,Autre,2.3,4.1,3.9,4.4,362,0,0,2,28.2,0
+Autre,48,Female,PA,20,Pediatrics,Medicaid,13,3,555,Autre,2.5,2.0,5.0,4.3,710,0,0,1,20.7,1
+Autre,64,Male,FL,66,Family Medicine,Private,0,0,698,Autre,2.6,4.0,4.8,2.6,493,0,0,2,38.7,1
+Autre,60,Male,GA,36,Pediatrics,Medicare,0,0,645,Autre,1.7,4.9,4.8,3.2,491,0,0,1,39.3,1
+Autre,43,Female,NC,104,Neurology,Medicaid,2,0,11,Autre,4.9,3.2,2.3,4.6,486,0,0,3,32.1,0
+Autre,56,Male,NY,119,Internal Medicine,Private,1,0,471,Autre,4.1,1.8,3.4,4.9,79,0,0,2,8.0,0
+Autre,72,Male,NC,55,Pediatrics,Medicaid,2,1,104,Autre,3.6,4.0,3.2,2.8,1551,0,0,0,18.6,0
+Autre,42,Male,NY,4,General Practice,Medicare,0,0,559,Autre,4.4,1.6,2.2,2.8,91,0,0,0,35.4,1
+Autre,46,Female,CA,9,Neurology,Medicare,11,1,498,Autre,4.7,4.5,4.1,4.2,196,0,0,0,36.6,0
+Autre,64,Female,MI,2,Orthopedics,Self-Pay,2,1,314,Autre,2.8,2.1,2.6,2.8,1447,0,0,1,25.7,0
+Autre,57,Female,IL,20,Orthopedics,Private,11,2,320,Autre,3.5,3.8,2.3,3.4,872,0,0,3,12.9,0
+Autre,37,Female,GA,14,Internal Medicine,Self-Pay,8,4,129,Autre,2.4,2.7,3.1,3.9,398,0,0,2,17.7,1
+Autre,70,Female,FL,27,Cardiology,Medicare,5,2,196,Autre,3.1,2.6,4.2,2.6,288,0,0,1,43.3,0
+Autre,54,Male,FL,114,Family Medicine,Self-Pay,1,0,210,Autre,3.9,3.2,4.6,3.4,1162,0,0,3,10.7,1
+Autre,82,Female,CA,14,Cardiology,Medicaid,15,4,79,Autre,2.2,4.9,4.7,3.4,212,0,0,2,27.7,1
+Autre,83,Male,PA,19,Neurology,Private,11,2,592,Autre,5.0,3.5,3.2,4.9,1124,0,0,3,12.9,0
+Autre,58,Female,GA,92,Pediatrics,Medicare,0,0,19,Autre,2.1,3.1,3.8,5.0,451,0,0,1,42.9,0
+Autre,55,Female,CA,65,Orthopedics,Private,15,0,528,Autre,3.3,1.6,2.8,2.7,219,0,0,0,20.6,1
+Autre,59,Female,OH,73,General Practice,Medicaid,8,1,667,Autre,2.6,3.0,3.4,4.3,342,0,0,1,36.7,1
+Autre,30,Female,IL,67,Pediatrics,Medicare,4,1,48,Autre,2.3,5.0,2.7,2.5,335,0,0,0,3.2,1
+Autre,61,Male,OH,97,General Practice,Medicaid,12,2,709,Autre,2.0,4.8,2.3,4.8,775,0,0,0,21.9,1
+Autre,72,Female,MI,34,Cardiology,Self-Pay,15,2,467,Autre,2.9,4.6,3.9,3.3,990,0,0,0,28.6,1
+Autre,73,Male,NC,45,Cardiology,Self-Pay,13,2,710,Autre,1.6,3.2,4.7,4.7,1708,0,0,3,6.7,1
+Autre,46,Male,GA,82,Orthopedics,Self-Pay,2,1,293,Autre,2.1,2.5,3.4,3.8,1549,0,0,0,25.4,1
+Autre,61,Male,GA,104,Family Medicine,Private,0,0,631,Autre,3.5,4.5,2.2,3.4,1971,0,0,1,7.3,0
+Autre,45,Male,NY,63,Cardiology,Private,5,0,70,Autre,4.2,4.5,3.1,3.8,1803,0,0,1,23.1,0
+Autre,38,Male,FL,72,Internal Medicine,Medicare,5,5,133,Autre,2.5,4.6,3.4,4.7,280,0,0,3,42.5,0
+Autre,66,Male,FL,16,Cardiology,Medicare,7,2,355,Autre,3.9,2.2,2.8,3.6,471,0,0,1,27.3,1
+Autre,68,Male,PA,47,Internal Medicine,Self-Pay,12,2,14,Autre,2.2,4.0,4.3,4.8,1808,0,0,3,6.4,0
+Autre,61,Female,FL,44,Orthopedics,Self-Pay,3,0,353,Autre,4.2,2.1,2.6,4.3,789,0,0,1,8.0,0
+Autre,72,Male,MI,76,Orthopedics,Self-Pay,6,1,110,Autre,2.1,3.3,2.1,3.0,860,0,0,2,46.5,1
+Autre,32,Male,TX,45,Internal Medicine,Self-Pay,7,3,390,Autre,1.9,1.7,3.2,4.2,1879,0,0,2,30.3,0
+Autre,69,Female,NY,81,General Practice,Private,2,2,473,Autre,3.8,1.9,2.2,2.7,1753,0,0,1,11.8,0
+Autre,23,Male,IL,116,Cardiology,Medicaid,8,0,75,Autre,2.3,1.5,4.8,2.9,401,0,0,2,27.0,1
+Autre,82,Female,CA,107,Neurology,Private,13,2,165,Autre,4.9,2.9,4.3,3.5,1800,0,0,3,8.9,1
+Autre,71,Male,NC,117,Neurology,Self-Pay,2,1,628,Autre,2.2,2.2,3.0,4.1,1445,0,0,1,34.9,1
+Autre,42,Male,TX,90,Family Medicine,Self-Pay,4,1,342,Autre,1.9,4.8,4.7,2.7,1663,0,0,0,6.8,1
+Autre,48,Female,TX,28,Neurology,Private,7,0,701,Autre,2.9,3.2,4.7,4.2,1610,0,0,1,47.1,0
+Autre,76,Male,NC,72,Cardiology,Medicare,1,1,209,Autre,1.8,3.2,3.8,4.7,82,0,0,0,27.8,0
+Autre,38,Female,IL,36,Neurology,Medicare,9,0,74,Autre,2.5,3.3,3.2,4.6,336,0,0,2,8.3,0
+Autre,64,Female,FL,120,Neurology,Private,15,4,268,Autre,3.8,2.0,3.8,4.5,1415,0,0,0,24.2,1
+Autre,26,Male,NY,14,Family Medicine,Self-Pay,6,0,523,Autre,2.0,3.9,3.5,2.6,502,0,0,3,40.2,1
+Autre,58,Male,MI,117,Pediatrics,Medicare,2,2,454,Autre,3.4,4.5,3.5,3.9,246,0,0,0,33.0,0
+Autre,27,Male,IL,15,Cardiology,Self-Pay,13,4,195,Autre,4.4,3.0,4.1,3.5,203,0,0,0,19.2,0
+Autre,55,Male,IL,29,Family Medicine,Medicaid,12,4,330,Autre,2.6,3.8,4.1,4.4,1438,0,0,2,29.2,1
+Autre,75,Male,TX,90,Internal Medicine,Self-Pay,13,4,383,Autre,2.5,3.9,4.0,2.7,655,0,0,3,34.8,1
+Autre,51,Male,GA,34,Family Medicine,Self-Pay,4,0,533,Autre,4.8,4.8,2.4,2.7,1321,0,0,1,24.5,1
+Autre,62,Female,OH,91,General Practice,Self-Pay,3,1,412,Autre,2.3,4.8,3.7,2.8,1518,0,0,2,24.1,1
+Autre,51,Female,CA,103,Cardiology,Medicare,15,0,552,Autre,1.6,2.7,2.9,4.2,364,0,0,0,12.4,0
+Autre,23,Female,NC,39,General Practice,Medicaid,4,1,688,Autre,3.7,3.7,4.4,3.7,436,0,0,1,24.6,1
+Autre,33,Male,PA,113,Family Medicine,Medicare,8,5,178,Autre,2.3,2.8,4.1,3.9,500,0,0,3,44.2,1
+Autre,26,Female,NC,103,Orthopedics,Medicare,11,5,406,Autre,2.9,3.5,4.0,5.0,416,0,0,1,49.3,1
+Autre,55,Male,NC,98,Cardiology,Private,15,1,464,Autre,3.2,2.6,5.0,4.3,1889,0,0,3,42.0,1
+Autre,27,Male,PA,9,Family Medicine,Medicaid,1,1,534,Autre,3.5,4.9,2.2,4.3,1706,0,0,1,36.7,1
+Autre,44,Male,MI,82,Orthopedics,Medicare,11,4,235,Autre,4.7,4.0,2.2,3.9,493,0,0,3,41.9,0
+Autre,48,Male,MI,59,Cardiology,Medicare,7,4,297,Autre,3.3,4.5,4.1,4.6,360,0,0,2,30.9,1
+Autre,38,Male,IL,58,Family Medicine,Medicaid,9,4,256,Autre,3.1,4.6,3.9,3.1,1433,0,0,1,11.8,1
+Autre,25,Male,PA,5,Neurology,Self-Pay,8,3,471,Autre,4.4,4.9,2.9,4.3,1705,0,0,1,28.8,1
+Autre,62,Male,OH,20,Orthopedics,Medicare,5,1,265,Autre,4.8,4.5,2.3,3.4,438,0,0,1,11.8,0
+Autre,53,Male,IL,20,Cardiology,Self-Pay,7,3,646,Autre,2.9,2.6,4.8,4.1,1316,0,0,1,17.4,0
+Autre,69,Female,CA,57,General Practice,Private,9,2,649,Autre,3.5,3.0,3.4,3.5,586,0,0,1,3.0,0
+Autre,45,Female,OH,24,General Practice,Private,8,1,692,Autre,4.8,2.7,4.6,3.4,1547,0,0,1,26.2,0
+Autre,38,Female,MI,72,Orthopedics,Medicare,4,0,627,Autre,4.9,2.9,2.0,3.6,380,0,0,1,3.7,0
+Autre,65,Female,NY,104,Pediatrics,Medicare,14,4,245,Autre,4.8,2.9,3.9,4.4,175,0,0,3,20.3,0
+Autre,69,Male,IL,44,Family Medicine,Private,9,0,38,Autre,4.8,3.8,3.8,4.5,359,0,0,3,43.6,1
+Autre,77,Male,NY,43,Pediatrics,Medicare,4,4,284,Autre,3.3,3.1,4.4,3.0,488,0,0,0,10.9,1
+Autre,38,Male,IL,53,Orthopedics,Medicaid,3,0,634,Autre,2.7,2.4,3.7,4.2,1444,0,0,3,31.1,1
+Autre,43,Female,NC,61,Family Medicine,Self-Pay,11,3,217,Autre,3.7,3.0,2.7,3.8,1064,0,0,0,29.7,1
+Autre,46,Female,TX,18,Pediatrics,Self-Pay,12,5,19,Autre,1.6,3.8,4.1,2.6,361,0,0,3,24.5,1
+Autre,33,Female,NC,23,Pediatrics,Private,6,2,534,Autre,2.7,2.8,3.5,3.0,345,0,0,0,44.3,1
+Autre,75,Male,PA,51,Internal Medicine,Self-Pay,12,3,86,Autre,2.1,3.0,3.3,3.0,1618,0,0,3,12.1,1
+Autre,60,Female,FL,3,Pediatrics,Self-Pay,9,1,564,Autre,4.9,4.4,4.9,3.0,304,0,0,3,3.7,0
+Autre,74,Female,PA,94,General Practice,Self-Pay,11,3,66,Autre,2.9,3.7,4.1,4.8,478,0,0,2,7.1,0
+Autre,64,Female,MI,95,Cardiology,Self-Pay,15,3,663,Autre,4.2,2.7,4.8,2.6,1848,0,0,1,39.9,1
+Autre,75,Female,OH,75,Cardiology,Medicare,5,1,174,Autre,3.7,3.4,2.4,3.5,387,0,0,2,16.3,1
+Autre,64,Female,GA,35,General Practice,Private,14,3,644,Autre,2.2,1.7,4.8,2.9,496,0,0,0,49.1,1
+Autre,39,Female,NC,16,Orthopedics,Self-Pay,5,5,130,Autre,2.0,4.9,3.5,4.3,1111,0,0,3,41.8,1
+Autre,63,Male,OH,16,Orthopedics,Self-Pay,2,0,705,Autre,2.4,3.1,2.7,5.0,1765,0,0,1,4.5,0
+Autre,44,Female,NC,107,Orthopedics,Private,5,4,481,Autre,1.9,3.2,4.4,4.7,868,0,0,1,33.2,1
+Autre,68,Male,FL,8,Orthopedics,Self-Pay,0,0,40,Autre,4.0,4.9,2.6,2.6,333,0,0,1,35.8,1
+Autre,49,Female,IL,106,Pediatrics,Private,8,4,523,Autre,1.8,4.5,2.2,3.2,1478,0,0,1,11.2,1
+Autre,39,Male,CA,31,Family Medicine,Private,8,5,669,Autre,2.3,3.6,2.1,4.9,1193,0,0,1,3.6,0
+Autre,69,Female,MI,79,Pediatrics,Medicare,3,1,596,Autre,1.5,1.8,2.5,4.7,93,0,0,2,41.6,1
+Autre,63,Male,TX,8,Family Medicine,Medicaid,10,3,200,Autre,3.6,4.9,4.6,3.1,1991,0,0,3,13.4,1
+Autre,52,Female,NY,76,General Practice,Medicaid,2,0,695,Autre,3.3,1.9,3.6,3.7,1667,0,0,2,7.3,1
+Autre,67,Male,TX,92,Family Medicine,Medicare,0,0,475,Autre,2.3,3.8,4.6,2.6,203,0,0,3,4.3,0
+Autre,25,Female,GA,90,Internal Medicine,Medicare,12,5,572,Autre,2.7,2.3,3.6,3.4,448,0,0,1,34.4,0
+Autre,64,Female,NC,4,Neurology,Medicare,11,3,158,Autre,5.0,3.8,4.8,3.4,438,0,0,3,38.7,0
+Autre,61,Male,MI,25,Cardiology,Medicare,14,0,338,Autre,3.8,1.6,4.1,4.0,75,0,0,1,10.9,1
+Autre,53,Female,TX,32,Family Medicine,Medicare,9,0,619,Autre,3.8,2.5,2.4,2.5,80,0,0,1,5.3,1
+Autre,37,Female,CA,83,Cardiology,Self-Pay,10,2,370,Autre,2.1,2.6,2.9,2.7,947,0,0,1,13.3,0
+Autre,79,Male,GA,65,Internal Medicine,Medicare,7,1,431,Autre,3.2,2.1,2.3,3.6,355,0,0,3,47.3,1
+Autre,18,Female,FL,88,Orthopedics,Medicare,8,2,453,Autre,2.4,3.4,3.3,3.8,76,0,0,3,11.2,0
+Autre,49,Male,NC,119,Pediatrics,Medicaid,9,2,235,Autre,2.8,4.5,2.6,3.1,1906,0,0,0,32.1,1
+Autre,48,Male,NC,1,Pediatrics,Medicaid,10,4,592,Autre,4.7,3.1,2.4,2.5,882,0,0,0,17.7,1
+Autre,57,Female,IL,118,Internal Medicine,Medicare,12,2,63,Autre,2.9,3.6,4.9,4.0,446,0,0,0,15.0,1
+Autre,53,Female,MI,80,General Practice,Medicaid,3,3,155,Autre,3.8,4.9,3.6,4.9,1474,0,0,3,12.4,0
+Autre,43,Female,MI,57,Cardiology,Medicare,15,1,179,Autre,1.9,2.8,4.4,4.8,246,0,0,3,37.8,1
+Autre,69,Female,PA,108,Neurology,Medicaid,9,0,723,Autre,4.6,3.8,2.6,3.9,676,0,0,0,0.6,1
+Autre,28,Male,IL,119,Orthopedics,Medicaid,4,2,135,Autre,2.4,1.8,3.5,4.7,435,0,0,2,11.4,0
+Autre,83,Male,OH,113,Neurology,Self-Pay,10,4,460,Autre,3.7,1.7,3.4,3.7,687,0,0,1,29.4,0
+Autre,63,Female,CA,2,Orthopedics,Private,0,0,510,Autre,4.2,4.6,3.0,3.3,1983,0,0,3,22.5,1
+Autre,27,Female,GA,68,Neurology,Self-Pay,14,4,685,Autre,4.8,3.4,3.8,4.4,332,0,0,3,44.3,0
+Autre,79,Male,CA,109,Orthopedics,Medicare,5,5,408,Autre,4.4,4.1,3.3,3.4,54,0,0,2,41.3,1
+Autre,41,Male,OH,52,Cardiology,Medicare,9,4,565,Autre,4.4,4.2,4.2,3.9,34,0,0,3,24.8,1
+Autre,53,Female,PA,66,General Practice,Medicaid,0,0,487,Autre,3.2,4.2,3.3,5.0,1597,0,0,2,40.6,1
+Autre,46,Male,IL,3,Orthopedics,Private,1,0,593,Autre,1.6,1.5,4.2,4.0,940,0,0,3,5.1,1
+Autre,67,Female,MI,90,Orthopedics,Medicaid,12,0,289,Autre,1.8,4.2,2.6,3.6,614,0,0,1,22.5,1
+Autre,51,Female,OH,63,Orthopedics,Self-Pay,9,2,605,Autre,4.8,1.7,2.4,4.4,1351,0,0,2,27.1,1
+Autre,73,Male,FL,26,Orthopedics,Self-Pay,2,2,484,Autre,2.7,1.8,4.2,2.7,803,0,0,2,9.9,1
+Autre,46,Male,IL,108,Neurology,Medicare,15,1,378,Autre,4.5,3.3,3.4,4.9,53,0,0,1,13.0,0
+Autre,59,Male,FL,98,Orthopedics,Medicaid,3,2,700,Autre,4.6,3.0,4.7,3.3,736,0,0,3,41.3,0
+Autre,49,Female,OH,76,Neurology,Medicaid,8,2,4,Autre,2.7,4.5,2.1,3.0,597,0,0,2,5.2,1
+Autre,26,Female,GA,108,General Practice,Self-Pay,5,0,392,Autre,4.9,2.6,2.2,4.2,956,0,0,3,5.1,0
+Autre,43,Male,CA,80,Cardiology,Private,2,2,64,Autre,3.7,3.9,3.3,4.3,1303,0,0,0,20.1,1
+Autre,22,Female,GA,72,Orthopedics,Medicaid,1,0,552,Autre,1.8,2.8,3.1,2.8,339,0,0,1,37.9,1
+Autre,31,Female,GA,45,Neurology,Medicaid,10,4,310,Autre,1.7,1.9,3.1,3.3,153,0,0,0,9.6,1
+Autre,50,Male,GA,75,Orthopedics,Medicaid,6,5,303,Autre,2.4,1.9,2.2,4.9,1237,0,0,3,42.0,1
+Autre,69,Female,IL,20,General Practice,Medicaid,3,3,267,Autre,2.0,4.3,4.8,3.5,917,0,0,0,8.7,1
+Autre,27,Male,PA,28,Cardiology,Medicaid,14,3,166,Autre,2.7,4.8,4.9,4.2,1500,0,0,3,9.5,1
+Autre,64,Male,MI,45,Internal Medicine,Medicare,3,2,404,Autre,2.1,3.2,2.8,2.7,388,0,0,3,24.5,1
+Autre,76,Male,TX,94,General Practice,Self-Pay,15,4,713,Autre,3.0,3.6,3.6,2.8,1545,0,0,2,30.1,1
+Autre,66,Female,NY,40,Internal Medicine,Medicare,13,1,715,Autre,4.8,4.0,4.0,3.7,149,0,0,1,48.0,0
+Autre,57,Male,NY,13,General Practice,Medicare,4,2,730,Autre,2.0,1.7,2.2,2.6,246,0,0,3,18.2,1
+Autre,63,Female,PA,42,Internal Medicine,Medicare,14,5,338,Autre,2.0,4.0,2.4,3.6,63,0,0,3,15.6,1
+Autre,53,Female,NY,104,Cardiology,Self-Pay,0,0,313,Autre,2.5,2.6,3.5,3.5,279,0,0,2,42.0,0
+Autre,34,Male,MI,99,General Practice,Medicare,7,1,276,Autre,2.9,3.6,3.6,3.7,348,0,0,1,46.5,1
+Autre,61,Female,GA,102,Cardiology,Medicaid,5,2,4,Autre,2.4,1.8,4.6,4.2,1365,0,0,2,28.3,1
+Autre,48,Male,MI,80,General Practice,Private,4,3,324,Autre,1.8,2.4,4.8,3.0,1096,0,0,3,13.3,1
+Autre,28,Female,GA,33,Family Medicine,Medicaid,13,4,231,Autre,2.3,4.2,2.5,3.9,201,0,0,0,19.6,1
+Autre,41,Male,FL,97,Family Medicine,Medicaid,4,0,623,Autre,2.4,3.6,5.0,4.2,54,0,0,0,42.9,0
+Autre,75,Female,GA,103,Pediatrics,Medicare,2,0,159,Autre,4.4,3.2,5.0,4.4,293,0,0,3,8.8,1
+Autre,59,Female,NY,69,Neurology,Private,6,2,191,Autre,2.4,4.6,4.1,4.7,1896,0,0,2,25.3,1
+Autre,44,Male,CA,19,Internal Medicine,Self-Pay,13,3,86,Autre,4.7,1.6,2.5,2.8,220,0,0,3,37.5,0
+Autre,76,Female,CA,115,Pediatrics,Medicaid,4,1,487,Autre,2.0,4.2,2.8,4.1,1842,0,0,0,47.2,0
+Autre,61,Female,OH,3,Cardiology,Medicare,13,2,588,Autre,2.1,2.5,2.6,4.1,443,0,0,3,43.1,1
+Autre,47,Male,MI,99,Cardiology,Medicare,14,0,29,Autre,2.7,3.8,3.3,4.5,431,0,0,1,32.7,1
+Autre,68,Female,OH,31,Orthopedics,Self-Pay,15,5,170,Autre,2.4,4.1,2.9,3.3,922,0,0,1,45.4,1
+Autre,35,Male,NY,97,Orthopedics,Self-Pay,11,4,583,Autre,2.6,3.5,3.7,4.8,532,0,0,3,21.1,0
+Autre,83,Female,FL,15,Neurology,Medicare,15,0,440,Autre,2.9,4.3,2.0,2.7,244,0,0,1,10.8,1
+Autre,65,Female,FL,106,Cardiology,Private,9,2,176,Autre,3.2,5.0,2.5,3.4,996,0,0,1,10.8,0
+Autre,46,Female,GA,114,Pediatrics,Self-Pay,5,3,406,Autre,3.4,4.5,3.4,2.5,191,0,0,1,27.5,1
+Autre,74,Female,GA,15,General Practice,Medicaid,9,1,10,Autre,2.4,2.3,3.2,4.4,430,0,0,0,9.3,0
+Autre,43,Female,NC,21,General Practice,Private,6,2,432,Autre,4.3,3.5,2.5,3.8,164,0,0,2,4.7,1
+Autre,38,Female,FL,65,Neurology,Medicare,14,4,534,Autre,3.8,3.9,3.0,4.6,122,0,0,2,19.3,1
+Autre,19,Male,TX,32,Neurology,Self-Pay,15,3,271,Autre,4.0,2.8,3.8,2.9,1821,0,0,3,30.6,1
+Autre,51,Male,NY,111,Pediatrics,Medicaid,12,3,711,Autre,2.7,4.5,2.6,3.1,1386,0,0,1,3.0,1
+Autre,60,Male,NC,6,Pediatrics,Private,6,3,352,Autre,2.8,4.3,2.9,4.3,1159,0,0,3,43.2,1
+Autre,52,Male,GA,48,Pediatrics,Private,7,2,541,Autre,2.6,2.7,2.8,3.5,1297,0,0,0,9.1,1
+Autre,76,Male,FL,29,Internal Medicine,Self-Pay,13,3,162,Autre,2.7,4.6,3.2,4.7,1411,0,0,1,37.5,0
+Autre,51,Male,OH,93,Neurology,Private,1,1,7,Autre,5.0,4.1,3.2,4.1,1137,0,0,1,32.8,1
+Autre,46,Female,MI,20,General Practice,Self-Pay,9,1,605,Autre,4.0,3.7,4.5,2.9,683,0,0,1,47.7,1
+Autre,69,Female,MI,81,Family Medicine,Private,12,3,310,Autre,3.0,2.4,3.4,4.1,1819,0,0,2,32.5,1
+Autre,60,Male,CA,111,Neurology,Medicaid,12,1,466,Autre,3.1,3.4,2.9,2.7,791,0,0,1,34.0,1
+Autre,44,Female,IL,94,General Practice,Medicare,7,0,161,Autre,2.7,4.4,4.5,4.3,235,0,0,2,5.7,1
+Autre,25,Female,IL,48,Orthopedics,Medicare,14,3,527,Autre,3.0,3.6,2.5,3.8,156,0,0,3,18.3,1
+Autre,27,Male,NC,7,Cardiology,Medicare,15,3,394,Autre,2.1,1.8,2.9,2.6,114,0,0,3,48.2,1
+Autre,58,Male,NY,11,Neurology,Medicaid,0,0,646,Autre,2.1,1.7,3.9,5.0,845,0,0,3,35.6,1
+Autre,54,Male,IL,114,Orthopedics,Private,13,0,607,Autre,4.1,4.9,2.0,3.9,1229,0,0,1,30.3,1
+Autre,44,Male,NC,20,Family Medicine,Private,8,0,418,Autre,3.0,3.7,3.2,3.2,455,0,0,1,18.9,0
+Autre,48,Female,PA,42,Family Medicine,Medicaid,8,1,146,Autre,2.7,3.8,4.6,4.8,529,0,0,0,34.5,0
+Autre,60,Female,OH,54,Orthopedics,Private,0,0,85,Autre,2.6,2.3,2.9,4.0,720,0,0,0,30.8,1
+Autre,54,Female,GA,101,Cardiology,Private,4,0,544,Autre,1.6,3.6,3.8,2.6,941,0,0,2,11.3,1
+Autre,58,Female,OH,120,General Practice,Medicaid,12,5,37,Autre,2.4,4.6,2.1,4.2,685,0,0,1,44.5,0
+Autre,64,Female,MI,75,Cardiology,Self-Pay,14,4,504,Autre,3.8,4.4,2.8,4.6,177,0,0,2,34.1,1
+Autre,56,Male,NC,45,Internal Medicine,Self-Pay,5,3,139,Autre,2.3,4.3,2.4,2.7,315,0,0,2,24.7,0
+Autre,71,Female,MI,119,Cardiology,Self-Pay,4,0,279,Autre,2.6,4.9,4.6,3.1,1005,0,0,2,10.0,1
+Autre,21,Female,NY,12,Pediatrics,Medicaid,10,0,111,Autre,2.3,2.4,4.0,3.0,1687,0,0,3,45.6,1
+Autre,39,Female,PA,28,Neurology,Medicare,12,3,650,Autre,2.4,3.8,4.3,2.5,324,0,0,3,42.6,1
+Autre,67,Male,NC,55,Orthopedics,Self-Pay,0,0,269,Autre,4.9,1.6,3.3,3.3,393,0,0,0,40.9,1
+Autre,58,Male,MI,103,Pediatrics,Medicare,3,1,207,Autre,4.7,4.4,3.1,2.7,252,0,0,2,11.1,0
+Autre,48,Male,PA,56,Orthopedics,Self-Pay,14,0,157,Autre,5.0,1.9,4.5,3.4,1917,0,0,2,42.9,1
+Autre,55,Male,MI,77,Internal Medicine,Medicare,1,0,121,Autre,3.4,2.5,4.9,2.8,463,0,0,2,46.3,0
+Autre,61,Male,TX,118,General Practice,Medicare,12,5,310,Autre,2.1,4.9,3.9,4.5,250,0,0,1,26.3,0
+Autre,33,Female,NY,103,Pediatrics,Medicare,12,2,580,Autre,3.0,1.7,4.1,2.8,343,0,0,2,1.6,0
+Autre,29,Male,OH,60,Cardiology,Medicaid,13,0,18,Autre,2.1,3.1,4.4,3.3,1012,0,0,3,36.3,1
+Autre,69,Female,TX,6,Internal Medicine,Medicare,8,0,50,Autre,4.9,4.9,3.7,4.7,219,0,0,3,30.6,1
+Autre,46,Female,PA,36,Orthopedics,Self-Pay,10,2,152,Autre,4.3,2.9,4.2,4.6,1772,0,0,1,43.1,1
+Autre,59,Male,FL,80,Family Medicine,Medicaid,10,1,57,Autre,3.0,3.7,2.6,4.9,414,0,0,2,43.5,0
+Autre,82,Female,MI,6,Neurology,Private,9,2,459,Autre,3.7,2.6,2.9,3.9,416,0,0,0,9.0,1
+Autre,77,Male,CA,66,Neurology,Self-Pay,8,2,653,Autre,3.4,2.4,3.9,3.7,204,0,0,3,30.4,0
+Autre,71,Male,PA,48,Neurology,Self-Pay,7,5,140,Autre,4.1,1.7,2.6,4.3,1195,0,0,1,29.9,1
+Autre,69,Female,OH,76,Orthopedics,Private,10,4,199,Autre,3.3,2.1,2.9,4.4,233,0,0,1,43.5,1
+Autre,61,Female,OH,62,Family Medicine,Private,1,1,730,Autre,2.5,2.4,3.1,2.9,958,0,0,2,13.7,1
+Autre,52,Male,PA,35,Internal Medicine,Medicare,0,0,254,Autre,4.8,3.2,2.4,2.8,229,0,0,2,0.5,0
+Autre,67,Male,GA,56,Cardiology,Private,6,0,426,Autre,2.6,3.8,4.7,4.4,1488,0,0,0,21.0,0
+Autre,61,Male,PA,50,Pediatrics,Private,12,1,671,Autre,1.8,3.2,2.7,4.0,1736,0,0,2,37.6,1
+Autre,30,Female,FL,55,Internal Medicine,Self-Pay,11,0,4,Autre,3.6,2.8,3.4,3.4,1625,0,0,2,35.2,1
+Autre,73,Female,OH,82,Family Medicine,Private,10,0,697,Autre,4.2,4.4,3.9,4.2,331,0,0,0,47.2,1
+Autre,55,Male,CA,60,Pediatrics,Medicare,5,2,391,Autre,1.9,4.8,4.8,3.1,366,0,0,0,26.5,1
+Autre,60,Male,PA,85,General Practice,Self-Pay,10,2,517,Autre,2.3,4.8,5.0,4.1,1351,0,0,3,49.7,0
+Autre,59,Female,NC,69,General Practice,Self-Pay,6,4,554,Autre,3.3,1.8,4.8,4.6,1142,0,0,1,25.1,0
+Autre,64,Male,CA,94,Neurology,Private,0,0,647,Autre,4.3,3.3,2.3,4.1,1552,0,0,2,25.5,1
+Autre,76,Female,FL,34,Family Medicine,Medicare,7,0,130,Autre,3.0,1.6,2.1,3.6,163,0,0,2,20.6,1
+Autre,41,Male,IL,107,Cardiology,Private,0,0,5,Autre,4.1,3.8,3.7,3.9,1927,0,0,3,4.7,0
+Autre,25,Male,CA,24,General Practice,Medicare,15,2,145,Autre,2.7,3.6,2.4,2.7,105,0,0,1,49.5,0
+Autre,37,Male,IL,64,General Practice,Self-Pay,9,4,648,Autre,1.6,1.6,4.9,2.5,1383,0,0,2,6.4,1
+Autre,67,Male,GA,43,General Practice,Private,14,3,538,Autre,3.1,4.3,3.9,4.1,81,0,0,3,26.4,1
+Autre,51,Male,TX,106,Orthopedics,Self-Pay,15,1,203,Autre,2.8,3.9,3.5,4.3,143,0,0,2,16.6,1
+Autre,52,Female,IL,44,Internal Medicine,Medicare,12,3,150,Autre,4.9,2.7,4.7,4.8,336,0,0,0,21.3,0
+Autre,42,Male,NC,17,Family Medicine,Medicare,5,3,293,Autre,3.3,4.5,4.5,4.3,364,0,0,0,47.0,1
+Autre,54,Female,PA,57,Neurology,Self-Pay,12,4,90,Autre,2.0,3.8,4.2,3.5,1264,0,0,2,33.6,1
+Autre,48,Male,MI,99,General Practice,Private,11,3,606,Autre,2.7,2.5,2.2,3.3,69,0,0,2,19.9,1
+Autre,68,Male,NC,18,General Practice,Private,4,3,83,Autre,4.8,2.8,3.9,3.9,1356,0,0,1,12.8,1
+Autre,69,Male,GA,21,Internal Medicine,Medicaid,1,0,20,Autre,4.3,2.8,2.5,2.7,377,0,0,1,25.2,0
+Autre,55,Male,FL,60,Family Medicine,Self-Pay,10,0,643,Autre,4.9,4.7,4.1,2.7,761,0,0,2,6.7,0
+Autre,51,Female,CA,14,Family Medicine,Self-Pay,10,2,557,Autre,2.7,3.8,3.8,4.9,553,0,0,3,29.8,1
+Autre,76,Male,CA,17,Neurology,Private,5,5,689,Autre,1.8,3.9,4.7,3.9,418,0,0,1,13.5,0
+Autre,61,Female,OH,16,Internal Medicine,Self-Pay,15,0,586,Autre,2.4,4.0,4.3,3.8,740,0,0,2,49.0,1
+Autre,32,Female,MI,57,Neurology,Medicaid,9,2,85,Autre,4.8,3.2,2.0,3.9,1328,0,0,3,15.6,0
+Autre,68,Female,NY,74,Internal Medicine,Self-Pay,0,0,101,Autre,3.7,3.4,4.4,3.8,1423,0,0,1,6.2,1
+Autre,66,Female,NC,4,Pediatrics,Medicaid,3,2,546,Autre,4.3,2.6,4.0,3.8,1327,0,0,3,12.0,0
+Autre,54,Male,CA,112,Neurology,Medicaid,2,2,566,Autre,4.3,3.5,3.5,3.1,1062,0,0,2,26.2,1
+Autre,68,Female,IL,119,General Practice,Medicare,4,3,257,Autre,2.5,3.1,4.0,3.4,274,0,0,3,4.9,1
+Autre,49,Female,GA,14,Pediatrics,Medicaid,15,2,277,Autre,4.5,4.6,3.5,3.3,1848,0,0,0,6.0,1
+Autre,78,Female,IL,5,Neurology,Self-Pay,8,2,425,Autre,2.7,3.2,4.4,3.8,514,0,0,2,39.8,1
+Autre,67,Female,OH,111,Orthopedics,Medicare,13,0,695,Autre,4.5,4.4,2.9,3.3,478,0,0,0,36.9,1
+Autre,42,Female,PA,18,Cardiology,Medicaid,10,4,450,Autre,1.7,3.7,4.8,2.9,352,0,0,0,27.9,0
+Autre,61,Male,OH,54,Family Medicine,Self-Pay,11,4,428,Autre,3.1,3.8,4.0,4.6,1059,0,0,2,25.2,1
+Autre,51,Male,CA,19,Family Medicine,Medicaid,15,2,304,Autre,1.8,1.8,4.7,3.4,1699,0,0,3,7.3,1
+Autre,76,Female,TX,74,Neurology,Self-Pay,7,1,559,Autre,1.9,2.3,3.0,3.6,281,0,0,0,30.6,1
+Autre,54,Female,OH,62,Internal Medicine,Medicare,11,4,41,Autre,4.3,2.9,2.4,3.7,77,0,0,1,16.6,0
+Autre,42,Female,IL,81,Pediatrics,Medicaid,0,0,458,Autre,3.9,4.4,2.7,4.7,1227,0,0,3,7.9,0
+Autre,58,Male,OH,48,Internal Medicine,Medicaid,10,3,153,Autre,1.9,4.0,4.2,3.8,1082,0,0,3,47.1,1
+Autre,24,Female,IL,38,Internal Medicine,Medicaid,3,1,238,Autre,4.9,2.9,2.6,4.9,1451,0,0,2,38.1,1
+Autre,48,Male,NY,87,Cardiology,Self-Pay,9,3,586,Autre,2.8,2.1,4.6,3.7,1465,0,0,1,16.5,1
+Autre,44,Male,NC,39,Orthopedics,Medicare,5,0,343,Autre,2.3,2.3,2.1,2.7,120,0,0,2,4.6,1
+Autre,36,Male,CA,88,Family Medicine,Medicare,2,1,675,Autre,4.8,2.8,2.0,2.9,418,0,0,3,30.7,0
+Autre,72,Male,GA,64,General Practice,Self-Pay,1,1,113,Autre,1.8,3.8,4.5,3.9,1559,0,0,1,50.0,0
+Autre,47,Male,CA,70,Pediatrics,Medicare,11,4,278,Autre,4.0,3.8,3.6,2.8,64,0,0,0,23.4,0
+Autre,55,Female,NY,108,Internal Medicine,Medicare,8,5,430,Autre,3.5,4.0,2.1,4.4,194,0,0,0,28.9,1
+Autre,53,Male,GA,97,Cardiology,Private,14,0,47,Autre,3.6,1.5,3.6,3.1,1119,0,0,0,35.7,1
+Autre,58,Female,GA,48,General Practice,Self-Pay,12,5,95,Autre,3.7,3.6,3.4,4.9,1714,0,0,2,12.4,0
+Autre,44,Male,NC,112,Cardiology,Medicaid,14,2,663,Autre,4.2,3.9,4.9,4.3,1904,0,0,3,32.4,1
+Autre,39,Female,NC,7,Pediatrics,Medicare,1,1,130,Autre,3.1,2.6,4.2,2.9,338,0,0,1,0.6,1
+Autre,37,Male,TX,43,Orthopedics,Self-Pay,12,0,701,Autre,2.1,1.6,2.4,4.5,526,0,0,3,33.6,1
+Autre,58,Female,FL,78,General Practice,Self-Pay,4,4,709,Autre,4.0,3.9,3.5,4.3,640,0,0,2,15.3,0
+Autre,69,Male,NC,31,Family Medicine,Medicare,9,4,161,Autre,3.4,2.5,2.1,4.8,32,0,0,3,2.2,1
+Autre,62,Male,NC,3,Cardiology,Self-Pay,0,0,100,Autre,4.0,2.3,4.2,3.3,1536,0,0,1,34.3,0
+Autre,69,Male,MI,93,General Practice,Self-Pay,13,2,50,Autre,2.8,4.2,2.7,4.5,490,0,0,1,35.1,1
+Autre,41,Male,MI,36,Pediatrics,Private,13,1,230,Autre,3.9,2.3,2.6,2.6,397,0,0,3,8.6,1
+Autre,63,Male,NY,52,Internal Medicine,Medicare,12,1,580,Autre,3.8,1.8,2.7,3.5,478,0,0,0,8.3,0
+Autre,51,Male,FL,12,Family Medicine,Medicaid,2,1,147,Autre,2.4,2.7,4.0,2.9,1221,0,0,0,11.3,1
+Autre,49,Female,IL,64,Neurology,Self-Pay,2,2,72,Autre,2.6,3.0,2.4,4.8,853,0,0,3,37.0,1
+Autre,28,Male,TX,106,Pediatrics,Private,9,3,45,Autre,1.5,3.7,4.5,3.3,1729,0,0,2,37.0,1
+Autre,27,Male,MI,57,Pediatrics,Medicare,6,5,494,Autre,4.9,2.2,4.4,2.6,146,0,0,3,19.4,1
+Autre,59,Male,NC,71,Pediatrics,Medicaid,5,2,627,Autre,4.6,4.1,4.3,3.3,999,0,0,1,9.5,0
+Autre,48,Male,NC,65,General Practice,Medicaid,2,1,200,Autre,2.0,3.1,4.0,4.0,738,0,0,3,36.2,1
+Autre,33,Male,PA,56,Cardiology,Medicare,0,0,678,Autre,3.4,1.7,4.3,4.4,135,0,0,3,11.4,1
+Autre,48,Male,FL,51,Family Medicine,Medicaid,6,3,144,Autre,4.6,4.7,4.0,4.3,89,0,0,3,39.2,1
+Autre,51,Male,MI,117,Internal Medicine,Self-Pay,5,0,98,Autre,3.3,2.2,2.3,4.7,1875,0,0,2,43.9,0
+Autre,28,Male,FL,6,Orthopedics,Medicaid,6,4,39,Autre,3.8,3.0,2.4,4.7,456,0,0,3,44.1,0
+Autre,48,Male,OH,20,Family Medicine,Medicare,8,1,694,Autre,2.5,2.0,3.1,4.4,183,0,0,3,31.3,1
+Autre,58,Female,GA,103,Cardiology,Private,8,0,383,Autre,2.1,4.4,4.8,4.1,851,0,0,1,42.8,1
+Autre,51,Male,GA,98,Neurology,Medicare,3,3,196,Autre,4.0,2.6,2.3,4.6,99,0,0,1,41.7,0
+Autre,57,Male,FL,33,Cardiology,Self-Pay,2,1,687,Autre,4.1,3.9,2.0,4.6,882,0,0,1,23.4,0
+Autre,75,Female,OH,20,General Practice,Medicaid,14,3,522,Autre,3.0,2.0,3.7,3.1,866,0,0,0,12.9,1
+Autre,64,Female,TX,103,Orthopedics,Medicare,8,3,281,Autre,2.5,2.7,4.3,4.5,152,0,0,0,21.4,1
+Autre,18,Male,IL,72,Cardiology,Medicare,14,4,486,Autre,3.4,4.6,4.3,3.8,216,0,0,1,32.6,0
+Autre,62,Male,PA,61,Cardiology,Self-Pay,12,1,718,Autre,4.8,4.1,2.6,3.0,1137,0,0,2,18.2,0
+Autre,51,Male,IL,59,Neurology,Private,3,0,322,Autre,4.4,3.3,2.3,3.1,1453,0,0,2,45.6,1
+Autre,39,Female,NC,76,Internal Medicine,Medicaid,8,2,123,Autre,2.2,3.1,3.8,3.7,113,0,0,1,21.7,1
+Autre,51,Male,PA,102,Orthopedics,Private,7,0,501,Autre,4.4,4.8,2.4,3.8,538,0,0,1,43.2,1
+Autre,69,Male,IL,13,Pediatrics,Medicaid,0,0,599,Autre,2.5,3.2,2.7,3.5,1128,0,0,1,20.2,0
+Autre,46,Male,OH,120,Neurology,Medicaid,2,2,249,Autre,4.0,4.9,3.8,4.8,1060,0,0,3,47.2,1
+Autre,54,Female,NY,95,Pediatrics,Private,1,0,610,Autre,3.4,4.7,3.3,3.5,1944,0,0,2,28.7,0
+Autre,66,Male,MI,35,Family Medicine,Medicare,0,0,687,Autre,2.5,4.1,2.7,4.5,382,0,0,0,41.9,1
+Autre,36,Male,MI,27,Family Medicine,Medicare,9,4,321,Autre,3.9,4.0,2.6,2.5,333,0,0,0,18.6,1
+Autre,58,Male,CA,31,General Practice,Private,3,0,328,Autre,2.3,1.6,3.9,3.8,312,0,0,1,8.6,1
+Autre,48,Female,NC,36,General Practice,Self-Pay,14,4,15,Autre,4.2,3.8,3.9,3.8,1110,0,0,0,38.1,0
+Autre,59,Male,NY,23,Cardiology,Medicare,1,1,269,Autre,2.6,3.5,4.5,3.2,87,0,0,3,49.2,0
+Autre,73,Female,TX,69,Cardiology,Private,13,1,242,Autre,4.2,4.6,4.1,2.6,1491,0,0,3,41.6,0
+Autre,71,Female,NY,33,Orthopedics,Medicare,0,0,185,Autre,1.9,2.2,4.7,2.7,221,0,0,1,29.7,1
+Autre,56,Male,FL,14,Orthopedics,Self-Pay,5,1,397,Autre,2.7,3.2,3.8,4.6,1602,0,0,0,24.7,1
+Autre,41,Male,CA,23,Pediatrics,Medicaid,15,1,240,Autre,4.7,3.9,3.9,4.2,1001,0,0,0,43.3,1
+Autre,64,Female,PA,25,Neurology,Medicare,5,3,291,Autre,4.6,4.8,2.1,4.6,452,0,0,0,20.0,0
+Autre,69,Male,CA,19,Pediatrics,Private,1,1,349,Autre,3.0,1.8,4.4,5.0,1740,0,0,0,12.6,1
+Autre,32,Male,NY,58,Cardiology,Private,7,2,181,Autre,4.8,1.8,4.8,4.8,1602,0,0,0,10.6,0
+Autre,31,Male,NC,102,General Practice,Medicaid,3,2,443,Autre,1.9,3.4,2.3,3.9,226,0,0,0,24.0,0
+Autre,38,Male,OH,52,Family Medicine,Private,7,1,459,Autre,1.5,3.2,3.3,5.0,78,0,0,2,26.6,1
+Autre,54,Female,NY,113,Internal Medicine,Medicaid,14,5,264,Autre,2.8,2.2,4.1,3.2,1155,0,0,2,24.6,1
+Autre,37,Female,GA,78,Family Medicine,Private,11,1,69,Autre,4.5,2.7,3.9,4.6,1700,0,0,0,20.5,1
+Autre,51,Male,NC,52,Internal Medicine,Medicaid,7,5,578,Autre,3.7,4.5,4.3,4.2,831,0,0,0,35.3,1
+Autre,18,Female,CA,51,Orthopedics,Private,7,0,499,Autre,2.8,2.5,3.2,2.9,275,0,0,2,32.7,1
+Autre,35,Female,FL,101,Family Medicine,Medicare,13,3,12,Autre,2.3,4.1,3.3,3.5,492,0,0,2,30.9,1
+Autre,54,Male,CA,88,Neurology,Medicaid,3,3,145,Autre,2.7,3.6,3.2,4.5,1427,0,0,2,46.2,0
+Autre,48,Female,FL,94,Internal Medicine,Medicaid,2,1,486,Autre,1.6,4.8,2.7,3.8,1107,0,0,0,11.1,0
+Autre,85,Female,CA,12,Internal Medicine,Self-Pay,3,0,383,Autre,2.9,4.7,2.5,4.7,182,0,0,3,39.8,0
+Autre,76,Female,PA,89,Orthopedics,Medicare,10,1,622,Autre,3.5,2.4,4.6,4.3,417,0,0,0,20.2,1
+Autre,33,Male,GA,46,Cardiology,Medicare,9,1,40,Autre,2.2,1.5,4.7,2.8,171,0,0,1,19.5,1
+Autre,53,Male,NY,37,General Practice,Medicare,5,5,725,Autre,4.1,4.9,3.2,4.9,136,0,0,2,25.0,1
+Autre,31,Male,FL,4,General Practice,Medicare,13,1,672,Autre,4.7,2.2,3.7,4.4,373,0,0,0,38.4,1
+Autre,70,Female,OH,119,General Practice,Medicare,0,0,286,Autre,2.4,1.7,4.0,4.2,264,0,0,0,30.9,0
+Autre,65,Female,MI,44,General Practice,Medicare,3,1,597,Autre,2.4,4.1,3.1,2.5,434,0,0,1,12.4,0
+Autre,45,Male,MI,27,Neurology,Private,8,1,606,Autre,4.2,2.7,3.6,4.2,1755,0,0,3,19.0,1
+Autre,69,Female,TX,43,Orthopedics,Medicaid,2,0,39,Autre,2.6,1.7,4.5,2.5,77,0,0,2,6.7,1
+Autre,67,Female,CA,97,Family Medicine,Medicaid,14,1,258,Autre,4.2,3.1,2.1,2.5,114,0,0,0,13.0,0
+Autre,64,Male,PA,72,Neurology,Private,9,4,152,Autre,1.7,1.8,4.6,4.4,1370,0,0,2,2.7,1
+Autre,72,Male,NY,10,General Practice,Medicaid,12,1,461,Autre,4.3,4.1,3.9,3.3,1309,0,0,0,35.6,1
+Autre,18,Male,FL,93,General Practice,Medicaid,13,4,722,Autre,3.2,2.2,2.5,2.6,1811,0,0,1,34.6,1
+Autre,72,Male,CA,14,Internal Medicine,Medicare,11,5,73,Autre,2.8,3.9,3.4,4.4,426,0,0,0,20.1,0
+Autre,75,Male,OH,42,General Practice,Self-Pay,15,3,299,Autre,3.2,4.0,4.9,3.7,1003,0,0,1,42.7,1
+Autre,41,Male,CA,27,Neurology,Self-Pay,1,0,551,Autre,4.2,4.7,2.0,3.7,1164,0,0,0,23.1,1
+Autre,38,Female,OH,99,Family Medicine,Self-Pay,10,3,83,Autre,2.2,4.0,2.8,2.8,1185,0,0,1,13.2,1
+Autre,34,Female,NY,70,Neurology,Self-Pay,12,1,640,Autre,3.5,4.3,3.0,4.2,980,0,0,3,21.6,0
+Autre,71,Male,OH,26,Pediatrics,Medicaid,1,0,689,Autre,3.0,3.7,2.7,2.5,915,0,0,3,10.4,1
+Autre,54,Male,NY,85,Orthopedics,Medicaid,4,1,365,Autre,2.9,4.8,4.8,4.1,692,0,0,3,40.6,0
+Autre,34,Female,FL,34,Family Medicine,Private,13,4,197,Autre,2.4,4.5,4.6,3.5,1242,0,0,1,45.3,0
+Autre,45,Male,PA,111,General Practice,Private,0,0,588,Autre,2.6,4.1,2.3,3.5,1833,0,0,1,46.9,1
+Autre,48,Male,IL,43,Pediatrics,Private,13,2,603,Autre,1.9,4.8,4.2,3.9,1389,0,0,2,38.1,1
+Autre,39,Female,GA,10,Cardiology,Medicare,7,3,94,Autre,2.3,4.7,4.6,3.0,468,0,0,3,18.7,1
+Autre,18,Female,NC,25,Neurology,Medicaid,4,2,616,Autre,3.8,3.2,3.4,4.5,693,0,0,1,10.9,1
+Autre,57,Female,TX,72,Neurology,Self-Pay,11,0,561,Autre,4.2,1.7,2.9,4.3,590,0,0,1,25.9,1
+Autre,55,Male,PA,27,Family Medicine,Medicare,14,5,280,Autre,2.2,4.3,5.0,4.7,406,0,0,2,49.6,1
+Autre,58,Male,TX,15,Pediatrics,Private,10,1,171,Autre,4.6,2.1,2.8,5.0,1482,0,0,0,33.9,1
+Autre,52,Male,NC,82,Orthopedics,Medicaid,5,5,397,Autre,1.9,5.0,3.7,4.0,1374,0,0,0,11.4,1
+Autre,60,Female,PA,76,General Practice,Private,4,0,672,Autre,3.2,1.9,4.6,2.5,380,0,0,2,1.3,1
+Autre,72,Female,FL,110,General Practice,Medicaid,4,1,684,Autre,2.1,1.5,4.1,3.2,507,0,0,1,38.8,0
+Autre,28,Female,PA,60,Cardiology,Private,13,1,180,Autre,3.5,1.7,4.8,3.2,1523,0,0,2,1.5,1
+Autre,60,Male,CA,15,Internal Medicine,Medicaid,4,4,251,Autre,4.1,3.7,3.2,4.7,1551,0,0,0,28.9,1
+Autre,79,Female,CA,119,General Practice,Self-Pay,3,2,52,Autre,4.5,2.3,2.4,4.3,80,0,0,3,31.3,0
+Autre,76,Female,OH,71,Internal Medicine,Private,6,0,484,Autre,1.8,3.9,4.6,3.4,1016,0,0,1,21.9,0
+Autre,31,Female,GA,25,Cardiology,Private,13,3,79,Autre,2.9,3.8,4.4,4.8,1721,0,0,1,20.8,1
+Autre,63,Male,FL,34,Orthopedics,Medicare,11,2,584,Autre,2.9,1.8,2.6,3.1,72,0,0,1,25.1,1
+Autre,42,Female,NC,33,General Practice,Self-Pay,3,3,560,Autre,4.2,1.9,4.7,3.0,742,0,0,1,48.2,1
+Autre,65,Male,TX,12,Family Medicine,Medicaid,15,4,687,Autre,4.3,4.0,2.0,2.7,1715,0,0,0,29.8,0
+Autre,23,Male,NC,76,Cardiology,Self-Pay,15,3,66,Autre,2.2,3.4,4.6,4.6,335,0,0,3,46.8,0
+Autre,26,Male,IL,86,Internal Medicine,Private,0,0,597,Autre,4.9,1.6,2.5,4.7,1841,0,0,3,43.9,0
+Autre,72,Female,TX,21,Family Medicine,Medicare,9,5,211,Autre,2.2,4.0,3.5,3.9,441,0,0,0,33.0,1
+Autre,85,Male,FL,21,Cardiology,Medicaid,15,2,384,Autre,4.4,1.7,4.7,2.9,1976,0,0,3,28.6,1
+Autre,68,Female,NC,68,Neurology,Medicare,11,4,84,Autre,1.6,4.7,4.6,2.5,433,0,0,1,16.3,1
+Autre,46,Female,PA,94,Internal Medicine,Self-Pay,13,0,374,Autre,4.2,3.5,3.9,3.7,1019,0,0,1,29.8,0
+Autre,28,Female,TX,88,Cardiology,Medicaid,3,3,215,Autre,2.0,1.9,2.8,3.0,1160,0,0,0,16.7,1
+Autre,51,Female,PA,58,Family Medicine,Medicaid,1,1,693,Autre,2.4,4.6,3.5,4.0,1395,0,0,0,31.8,1
+Autre,65,Female,CA,106,Internal Medicine,Private,3,2,177,Autre,4.1,1.9,3.4,3.2,1809,0,0,2,40.5,0
+Autre,42,Male,FL,64,General Practice,Self-Pay,13,5,541,Autre,2.9,3.4,4.0,4.0,1133,0,0,3,10.2,1
+Autre,53,Male,PA,32,Neurology,Medicaid,4,2,95,Autre,2.0,1.7,2.8,4.8,957,0,0,0,10.3,0
+Autre,48,Female,CA,105,Cardiology,Self-Pay,8,4,428,Autre,3.4,2.6,3.6,3.5,1447,0,0,3,31.4,1
+Autre,33,Male,PA,90,Internal Medicine,Medicare,9,4,289,Autre,2.1,4.7,3.5,3.3,361,0,0,1,27.9,1
+Autre,69,Male,PA,105,Neurology,Medicaid,4,0,673,Autre,2.1,3.8,2.4,3.0,929,0,0,0,30.7,0
+Autre,62,Female,TX,42,Orthopedics,Medicare,14,2,46,Autre,2.6,1.9,2.9,3.4,259,0,0,0,8.6,1
+Autre,35,Male,TX,13,Pediatrics,Self-Pay,14,1,480,Autre,3.6,1.9,2.1,3.8,269,0,0,2,16.7,1
+Autre,68,Female,TX,31,Pediatrics,Private,6,2,166,Autre,2.8,1.7,2.8,4.8,338,0,0,1,31.8,1
+Autre,63,Male,PA,14,Family Medicine,Self-Pay,4,1,124,Autre,3.5,1.9,2.2,2.8,200,0,0,1,34.1,1
+Autre,30,Male,TX,109,Orthopedics,Private,4,1,180,Autre,1.9,2.2,2.2,4.0,927,0,0,0,12.8,1
+Autre,48,Male,GA,85,Neurology,Self-Pay,8,3,111,Autre,4.2,4.3,3.1,4.8,1440,0,0,3,24.0,0
+Autre,34,Female,PA,23,General Practice,Private,4,1,176,Autre,3.6,2.3,2.3,3.7,1609,0,0,2,24.1,1
+Autre,69,Male,NC,8,Neurology,Medicare,2,1,600,Autre,5.0,4.1,2.1,2.5,301,0,0,2,28.9,1
+Autre,46,Male,TX,8,Family Medicine,Self-Pay,13,1,336,Autre,3.8,2.2,3.0,4.5,1117,0,0,0,3.8,1
+Autre,39,Female,TX,79,Neurology,Private,2,1,440,Autre,3.2,2.1,4.7,3.9,171,0,0,1,46.5,1
+Autre,37,Male,MI,107,Cardiology,Medicaid,13,2,521,Autre,3.4,2.8,4.6,3.6,266,0,0,2,28.0,0
+Autre,35,Male,PA,3,Cardiology,Medicaid,9,5,157,Autre,4.1,3.3,2.6,3.3,1393,0,0,1,28.4,1
+Autre,37,Female,NC,104,Neurology,Self-Pay,2,1,694,Autre,2.5,4.2,2.6,4.9,327,0,0,1,32.3,1
+Autre,73,Female,PA,16,Pediatrics,Self-Pay,10,2,307,Autre,3.2,1.8,2.6,2.6,1009,0,0,2,41.9,1
+Autre,64,Male,FL,5,Family Medicine,Self-Pay,9,2,467,Autre,3.3,1.6,2.9,3.8,776,0,0,1,35.0,1
+Autre,55,Female,CA,32,Pediatrics,Self-Pay,12,1,218,Autre,2.7,3.7,4.6,4.0,925,0,0,0,10.1,1
+Autre,60,Female,GA,57,Cardiology,Self-Pay,7,5,417,Autre,4.6,2.4,2.8,4.0,870,0,0,1,46.5,1
+Autre,28,Female,GA,12,Pediatrics,Private,2,0,91,Autre,2.9,3.3,4.7,3.0,1036,0,0,1,49.7,1
+Autre,64,Male,MI,111,Family Medicine,Medicare,2,2,704,Autre,3.5,3.1,2.7,3.7,467,0,0,1,12.2,0
+Autre,42,Female,PA,63,Cardiology,Medicaid,14,4,563,Autre,1.9,2.5,2.2,2.6,1024,0,0,0,16.4,1
+Autre,66,Female,OH,87,Internal Medicine,Self-Pay,3,3,429,Autre,2.9,3.2,2.1,4.8,1224,0,0,1,17.8,0
+Autre,56,Female,TX,114,Cardiology,Self-Pay,4,2,512,Autre,4.2,4.6,4.6,4.0,452,0,0,3,41.9,1
+Autre,77,Female,GA,18,Family Medicine,Medicare,8,4,524,Autre,4.5,2.5,3.8,5.0,44,0,0,3,1.6,1
+Autre,60,Male,OH,96,Neurology,Self-Pay,0,0,277,Autre,4.9,1.6,4.7,2.6,1935,0,0,3,41.0,1
+Autre,24,Male,NC,15,Family Medicine,Private,12,3,81,Autre,3.0,4.2,4.7,4.3,1988,0,0,2,31.4,1
+Autre,61,Female,OH,48,Family Medicine,Medicare,6,0,661,Autre,3.1,3.1,3.2,4.4,319,0,0,0,31.6,1
+Autre,73,Male,TX,95,Family Medicine,Medicaid,12,4,150,Autre,3.4,2.4,4.1,3.5,59,0,0,1,41.5,1
+Autre,34,Female,TX,103,Internal Medicine,Self-Pay,5,5,654,Autre,2.3,3.1,4.2,3.2,1956,0,0,1,19.5,1
+Autre,77,Male,NC,46,General Practice,Medicaid,14,4,227,Autre,4.1,1.8,3.0,4.1,820,0,0,0,15.9,0
+Autre,43,Male,NC,55,Neurology,Private,12,1,486,Autre,3.6,3.2,2.2,4.9,705,0,0,2,45.5,1
+Autre,62,Female,NC,43,Internal Medicine,Self-Pay,8,3,452,Autre,3.4,4.5,3.9,4.2,936,0,0,1,19.8,1
+Autre,43,Female,FL,25,General Practice,Medicare,5,1,167,Autre,3.0,4.8,4.3,2.9,124,0,0,3,5.6,1
+Autre,23,Female,IL,49,General Practice,Self-Pay,1,1,563,Autre,4.1,4.7,2.6,4.0,1790,0,0,1,46.0,0
+Autre,49,Male,NC,24,Internal Medicine,Medicaid,14,5,438,Autre,4.8,3.2,2.5,4.0,719,0,0,2,37.7,1
+Autre,52,Male,IL,99,Internal Medicine,Self-Pay,12,1,395,Autre,2.7,2.3,2.7,4.3,1345,0,0,1,31.6,1
+Autre,70,Male,CA,89,General Practice,Self-Pay,0,0,245,Autre,4.4,3.9,2.3,3.7,1906,0,0,1,48.1,1
+Autre,59,Male,GA,19,Cardiology,Medicare,8,5,440,Autre,2.4,2.8,4.6,4.8,321,0,0,3,7.7,1
+Autre,22,Female,NC,1,Family Medicine,Private,0,0,169,Autre,2.6,4.6,2.6,2.8,1034,0,0,1,11.3,1
+Autre,71,Male,OH,113,General Practice,Medicaid,12,2,569,Autre,4.9,3.5,2.5,4.1,1422,0,0,0,8.4,0
+Autre,47,Male,IL,35,Internal Medicine,Medicare,4,4,401,Autre,1.7,4.9,2.4,3.9,486,0,0,1,47.7,1
+Autre,72,Female,NC,97,General Practice,Medicaid,3,1,86,Autre,2.8,4.5,2.5,3.5,1745,0,0,3,26.2,0
+Autre,28,Female,GA,102,Orthopedics,Private,12,2,452,Autre,2.1,4.1,3.1,3.2,871,0,0,1,18.1,1
+Autre,51,Female,GA,61,Internal Medicine,Self-Pay,5,1,536,Autre,3.6,2.0,3.9,4.5,1931,0,0,2,25.6,1
+Autre,63,Female,OH,10,General Practice,Self-Pay,11,0,209,Autre,1.7,3.8,4.1,3.1,497,0,0,0,44.2,0
+Autre,69,Male,FL,58,Neurology,Private,6,2,444,Autre,2.3,4.2,2.8,4.3,611,0,0,1,8.3,0
+Autre,66,Male,PA,38,Neurology,Private,14,2,665,Autre,2.2,2.1,2.3,4.9,536,0,0,1,40.4,1
+Autre,60,Male,IL,53,Family Medicine,Self-Pay,10,2,166,Autre,1.6,1.5,2.2,4.6,861,0,0,3,4.2,1
+Autre,49,Female,TX,100,General Practice,Medicare,2,2,265,Autre,1.9,3.2,3.2,4.2,469,0,0,3,34.7,1
+Autre,61,Female,CA,26,General Practice,Medicare,11,2,297,Autre,3.1,4.6,3.7,3.2,430,0,0,2,46.6,1
+Autre,63,Female,IL,100,Cardiology,Medicare,3,3,515,Autre,4.2,2.9,4.1,4.0,316,0,0,2,1.0,1
+Autre,61,Male,NC,26,Neurology,Medicare,12,4,286,Autre,2.1,2.6,3.5,4.9,22,0,0,3,15.3,0
+Autre,35,Male,GA,118,Pediatrics,Medicaid,1,1,75,Autre,3.6,1.6,3.7,3.1,1280,0,0,1,31.2,1
+Autre,69,Male,GA,116,Family Medicine,Private,0,0,596,Autre,1.5,3.7,4.6,2.6,855,0,0,1,45.8,1
+Autre,59,Male,MI,7,Orthopedics,Private,2,1,509,Autre,2.3,2.7,3.2,4.4,1929,0,0,0,22.9,1
+Autre,49,Female,CA,19,Orthopedics,Medicare,9,4,264,Autre,4.1,4.2,4.7,3.5,373,0,0,3,39.4,0
+Autre,63,Female,TX,19,Pediatrics,Medicaid,15,1,159,Autre,4.4,3.4,5.0,4.5,876,0,0,2,30.9,0
+Autre,33,Male,NC,56,Pediatrics,Medicaid,8,0,656,Autre,2.9,4.9,4.5,2.8,1374,0,0,2,31.5,1
+Autre,57,Male,NY,113,Cardiology,Medicaid,5,0,373,Autre,3.2,2.3,3.2,3.4,1554,0,0,2,0.9,1
+Autre,75,Female,MI,70,Neurology,Self-Pay,11,4,87,Autre,2.5,2.6,3.0,4.0,575,0,0,1,12.0,1
+Autre,40,Female,FL,97,Pediatrics,Self-Pay,13,1,327,Autre,4.9,4.1,4.1,4.4,1639,0,0,2,39.0,1
+Autre,80,Male,GA,108,Family Medicine,Medicaid,15,4,166,Autre,2.7,3.9,3.1,3.7,1146,0,0,1,42.8,1
+Autre,59,Male,PA,48,Pediatrics,Medicaid,3,1,322,Autre,3.1,2.6,4.5,3.1,382,0,0,0,10.8,0
+Autre,40,Male,FL,9,General Practice,Self-Pay,1,1,622,Autre,1.8,4.1,3.6,4.9,604,0,0,2,14.6,1
+Autre,35,Male,PA,70,Family Medicine,Medicare,3,1,303,Autre,2.5,1.7,4.6,3.1,436,0,0,3,7.3,1
+Autre,59,Female,NY,48,Cardiology,Self-Pay,9,4,532,Autre,4.9,4.9,3.3,2.6,1301,0,0,0,2.8,1
+Autre,40,Male,NC,18,Orthopedics,Self-Pay,10,1,398,Autre,4.4,3.7,4.3,4.5,968,0,0,3,9.8,1
+Autre,33,Female,MI,45,General Practice,Self-Pay,5,5,189,Autre,2.1,3.1,3.8,5.0,1015,0,0,1,35.0,1
+Autre,72,Female,GA,24,General Practice,Medicare,11,1,98,Autre,1.8,3.3,3.5,2.9,158,0,0,3,9.2,1
+Autre,65,Male,TX,11,Internal Medicine,Medicaid,9,2,384,Autre,4.9,4.5,3.7,4.5,1244,0,0,3,47.9,1
+Autre,37,Female,MI,51,Internal Medicine,Medicaid,4,3,588,Autre,4.4,4.2,2.6,4.3,1511,0,0,2,38.1,1
+Autre,90,Male,OH,19,General Practice,Private,12,1,460,Autre,3.1,4.7,2.7,4.8,195,0,0,2,12.7,0
+Autre,41,Male,CA,80,Internal Medicine,Self-Pay,9,1,27,Autre,4.0,2.5,4.0,3.7,1306,0,0,3,13.9,1
+Autre,48,Male,NC,119,Orthopedics,Medicare,9,4,314,Autre,1.9,2.9,4.0,2.9,481,0,0,2,32.0,1
+Autre,42,Male,FL,37,Orthopedics,Self-Pay,1,0,13,Autre,3.3,2.9,2.5,2.7,979,0,0,0,22.6,1
+Autre,41,Male,OH,9,Family Medicine,Medicare,13,3,340,Autre,3.2,3.9,3.4,4.3,298,0,0,1,31.1,1
+Autre,41,Female,OH,36,Cardiology,Private,2,2,589,Autre,2.2,3.9,3.2,3.5,261,0,0,1,3.1,1
+Autre,76,Male,PA,18,Family Medicine,Private,7,5,520,Autre,3.9,1.9,3.4,4.2,86,0,0,0,8.1,0
+Autre,64,Male,PA,11,Pediatrics,Medicare,15,3,156,Autre,4.7,1.7,2.0,4.6,335,0,0,2,47.1,1
+Autre,73,Female,NC,112,Cardiology,Medicare,3,1,336,Autre,1.8,2.5,2.1,4.7,24,0,0,3,20.4,1
+Autre,18,Female,NY,43,Cardiology,Self-Pay,12,1,718,Autre,4.0,3.7,4.9,2.9,997,0,0,0,1.2,1
+Autre,57,Male,IL,51,Pediatrics,Medicare,0,0,119,Autre,4.7,1.6,4.7,4.7,398,0,0,0,44.4,0
+Autre,62,Male,FL,105,Internal Medicine,Medicare,8,5,416,Autre,2.5,4.3,4.1,4.6,104,0,0,2,19.1,1
+Autre,61,Male,FL,106,Orthopedics,Medicaid,4,4,176,Autre,2.8,3.0,3.8,4.4,658,0,0,1,24.6,0
+Autre,26,Male,TX,87,Cardiology,Self-Pay,7,4,514,Autre,4.5,5.0,2.8,4.3,1105,0,0,2,38.8,0
+Autre,31,Female,MI,91,Orthopedics,Medicare,14,4,362,Autre,4.8,2.9,2.0,4.2,55,0,0,2,25.0,0
+Autre,40,Male,IL,96,Cardiology,Private,15,1,692,Autre,1.6,3.2,2.2,2.8,614,0,0,2,11.8,0
+Autre,55,Male,NY,94,Cardiology,Private,12,1,624,Autre,4.6,1.7,2.5,2.5,567,0,0,3,17.4,1
+Autre,54,Female,FL,76,Family Medicine,Self-Pay,3,3,356,Autre,3.6,4.5,2.6,3.8,1029,0,0,3,34.6,0
+Autre,56,Female,MI,94,Internal Medicine,Private,12,2,654,Autre,3.1,2.7,4.0,4.4,337,0,0,3,4.1,0
+Autre,70,Male,IL,18,Internal Medicine,Self-Pay,1,0,258,Autre,2.9,5.0,2.1,2.7,225,0,0,0,5.5,1
+Autre,68,Female,IL,25,General Practice,Medicaid,7,5,383,Autre,1.9,2.3,2.2,4.8,716,0,0,3,10.5,1
+Autre,68,Female,OH,8,Family Medicine,Private,6,2,535,Autre,2.1,4.0,4.5,2.8,1215,0,0,2,41.5,1
+Autre,62,Male,NC,32,Internal Medicine,Private,3,1,256,Autre,3.1,3.5,3.0,4.2,1646,0,0,0,32.0,1
+Autre,44,Female,IL,67,Internal Medicine,Self-Pay,10,2,198,Autre,1.8,4.1,3.1,3.3,905,0,0,1,22.9,1
+Autre,41,Female,NC,114,General Practice,Medicare,2,0,126,Autre,1.9,2.6,4.3,2.6,274,0,0,1,19.2,0
+Autre,53,Female,IL,77,Orthopedics,Medicare,6,3,617,Autre,4.6,3.6,4.9,4.5,327,0,0,0,24.7,1
+Autre,67,Male,IL,104,Family Medicine,Medicaid,2,2,504,Autre,1.7,1.6,3.3,3.7,1910,0,0,1,3.6,0
+Autre,67,Female,GA,60,Orthopedics,Medicaid,0,0,33,Autre,1.6,4.6,2.4,4.4,83,0,0,2,21.3,1
+Autre,60,Male,OH,88,Neurology,Self-Pay,8,3,214,Autre,1.6,2.1,3.6,3.2,431,0,0,3,27.2,1
+Autre,72,Male,PA,71,Family Medicine,Medicare,11,2,525,Autre,2.7,2.7,2.7,2.9,296,0,0,2,14.7,0
+Autre,55,Male,PA,53,Cardiology,Self-Pay,8,2,570,Autre,3.2,3.0,2.4,4.1,844,0,0,3,22.7,0
+Autre,64,Male,OH,92,Pediatrics,Private,0,0,519,Autre,4.7,3.0,2.1,2.7,1297,0,0,2,47.6,0
+Autre,41,Female,MI,23,Internal Medicine,Private,14,1,406,Autre,1.6,1.6,3.6,3.8,102,0,0,0,25.7,1
+Autre,35,Female,MI,112,Cardiology,Self-Pay,2,0,524,Autre,3.3,2.5,4.1,4.8,238,0,0,3,31.4,1
+Autre,33,Female,NC,86,General Practice,Medicare,7,0,144,Autre,2.5,4.5,4.0,4.5,376,0,0,1,36.1,0
+Autre,36,Male,NC,35,Family Medicine,Medicaid,1,0,702,Autre,3.4,2.3,2.0,2.7,324,0,0,0,18.2,1
+Autre,73,Male,OH,115,Cardiology,Self-Pay,11,1,414,Autre,3.6,3.0,2.9,5.0,997,0,0,1,26.6,0
+Autre,37,Female,TX,120,Orthopedics,Medicaid,9,0,332,Autre,4.4,4.6,4.0,3.1,1161,0,0,0,38.0,0
+Autre,78,Male,OH,100,General Practice,Medicaid,3,0,120,Autre,2.4,3.9,2.9,2.9,1895,0,0,2,19.4,1
+Autre,75,Female,CA,62,Cardiology,Self-Pay,13,1,199,Autre,3.0,3.5,2.7,3.0,437,0,0,2,28.2,0
+Autre,44,Female,PA,1,Pediatrics,Private,6,1,455,Autre,3.1,4.5,4.0,3.1,1311,0,0,1,45.6,1
+Autre,51,Female,NC,81,Orthopedics,Medicare,4,2,232,Autre,3.7,1.9,3.6,4.5,269,0,0,0,41.2,1
+Autre,34,Male,IL,112,Internal Medicine,Medicare,7,5,211,Autre,3.4,2.3,4.6,4.6,66,0,0,3,43.1,1
+Autre,65,Male,GA,25,Internal Medicine,Medicare,1,1,137,Autre,1.6,4.1,3.6,2.8,352,0,0,3,25.6,0
+Autre,68,Male,NC,69,Pediatrics,Private,13,4,82,Autre,3.3,3.9,4.9,3.7,990,0,0,0,16.2,1
+Autre,64,Male,TX,71,Pediatrics,Private,10,2,598,Autre,4.2,3.5,2.5,4.8,1156,0,0,2,44.6,0
+Autre,45,Female,MI,36,Family Medicine,Medicare,8,2,579,Autre,4.1,2.4,4.9,2.9,297,0,0,0,19.0,0
+Autre,30,Female,NC,82,Neurology,Medicare,4,3,419,Autre,2.2,3.2,3.7,4.1,317,0,0,1,10.5,1
+Autre,37,Male,TX,93,Pediatrics,Medicare,14,4,323,Autre,3.2,2.4,4.9,4.8,211,0,0,1,4.2,1
+Autre,54,Male,PA,34,Internal Medicine,Medicaid,2,2,72,Autre,2.0,3.4,4.5,3.6,1353,0,0,1,43.2,1
+Autre,66,Female,OH,67,Internal Medicine,Self-Pay,13,0,260,Autre,3.1,4.0,3.7,4.0,1776,0,0,3,37.0,0
+Autre,66,Male,GA,73,Internal Medicine,Medicare,15,4,105,Autre,3.1,1.6,2.0,2.7,89,0,0,2,35.6,1
+Autre,36,Male,CA,87,General Practice,Self-Pay,5,1,479,Autre,1.6,1.7,4.4,2.6,1415,0,0,1,3.7,1
+Autre,75,Female,PA,89,Family Medicine,Self-Pay,9,1,129,Autre,2.0,4.9,3.1,4.7,846,0,0,0,26.9,1
+Autre,48,Male,PA,38,Neurology,Private,0,0,254,Autre,2.2,4.6,2.7,3.5,555,0,0,1,22.9,1
+Autre,67,Female,GA,102,Internal Medicine,Private,11,3,52,Autre,2.2,2.0,3.9,2.7,325,0,0,0,48.4,1
+Autre,40,Female,NC,33,General Practice,Self-Pay,14,3,560,Autre,2.6,2.1,3.8,3.3,464,0,0,0,19.4,1
+Autre,76,Female,CA,98,General Practice,Self-Pay,3,0,283,Autre,4.6,2.0,2.9,2.7,1357,0,0,2,15.3,0
+Autre,73,Female,PA,8,Pediatrics,Medicare,3,1,725,Autre,2.9,3.5,3.0,3.4,213,0,0,1,11.4,1
+Autre,71,Male,PA,56,Orthopedics,Self-Pay,0,0,666,Autre,4.3,3.3,4.4,2.5,1066,0,0,2,11.6,0
+Autre,70,Female,PA,54,Cardiology,Private,7,3,501,Autre,2.9,2.2,5.0,3.1,1387,0,0,1,21.8,1
+Autre,31,Female,CA,80,Neurology,Medicare,3,2,651,Autre,3.4,4.7,4.0,3.7,339,0,0,0,36.1,0
+Autre,28,Male,GA,10,General Practice,Medicare,6,0,574,Autre,3.0,1.9,3.8,4.7,72,0,0,2,42.1,1
+Autre,50,Female,FL,69,Neurology,Medicare,15,0,356,Autre,1.9,2.5,4.3,2.6,107,0,0,3,6.5,1
+Autre,57,Male,FL,92,Internal Medicine,Medicaid,15,5,673,Autre,4.7,3.9,3.9,2.6,562,0,0,0,43.8,1
+Autre,55,Female,IL,48,Internal Medicine,Private,0,0,27,Autre,1.6,1.9,4.1,3.3,463,0,0,0,3.3,1
+Autre,49,Male,IL,25,Cardiology,Self-Pay,0,0,596,Autre,2.4,4.5,2.4,3.5,502,0,0,0,9.7,0
+Autre,61,Male,OH,116,Pediatrics,Medicare,12,2,544,Autre,2.2,4.8,3.1,5.0,50,0,0,1,26.3,1
+Autre,64,Female,PA,31,Family Medicine,Medicare,7,0,99,Autre,3.8,1.7,3.2,2.9,481,0,0,3,8.0,0
+Autre,22,Female,PA,93,Orthopedics,Medicare,9,4,363,Autre,4.1,3.8,4.3,4.0,424,0,0,3,18.8,0
+Autre,53,Male,CA,20,Family Medicine,Medicare,12,2,588,Autre,3.4,3.4,2.5,4.9,152,0,0,3,16.1,1
+Autre,41,Male,NC,50,Internal Medicine,Medicare,13,1,241,Autre,2.7,4.2,4.8,4.6,435,0,0,0,11.5,1
+Autre,55,Female,MI,26,Pediatrics,Private,14,2,393,Autre,2.6,3.5,3.1,4.9,1282,0,0,3,1.3,1
+Autre,60,Male,MI,65,General Practice,Private,6,5,629,Autre,4.3,4.2,3.5,3.1,1898,0,0,3,19.4,1
+Autre,35,Male,PA,71,Cardiology,Medicaid,5,0,104,Autre,2.6,3.1,4.7,4.1,273,0,0,0,31.4,0
+Autre,41,Female,FL,82,Neurology,Private,1,0,532,Autre,3.0,4.2,2.1,4.9,858,0,0,2,33.1,0
+Autre,55,Male,NY,114,Internal Medicine,Medicare,0,0,501,Autre,4.2,3.1,4.0,2.9,443,0,0,3,7.7,1
+Autre,48,Male,NY,28,Orthopedics,Medicare,5,2,391,Autre,4.7,4.3,4.0,3.5,378,0,0,0,33.7,1
+Autre,70,Female,CA,110,General Practice,Medicaid,0,0,689,Autre,2.9,3.3,2.7,3.1,1925,0,0,2,32.4,1
+Autre,62,Male,TX,99,General Practice,Self-Pay,8,2,411,Autre,2.8,3.0,3.9,4.4,430,0,0,2,21.3,0
+Autre,42,Female,OH,39,Orthopedics,Private,11,5,601,Autre,2.1,1.8,3.1,4.5,121,0,0,2,2.5,1
+Autre,44,Male,NY,112,General Practice,Medicaid,9,2,296,Autre,3.1,3.3,4.0,3.1,315,0,0,3,5.9,1
+Autre,56,Female,NC,48,Internal Medicine,Medicaid,0,0,452,Autre,1.8,3.5,3.7,2.6,518,0,0,0,39.6,1
+Autre,50,Male,GA,9,Family Medicine,Medicare,8,5,380,Autre,3.8,2.7,4.3,4.2,435,0,0,1,35.2,1
+Autre,30,Male,OH,120,Family Medicine,Medicare,1,0,645,Autre,2.8,4.0,4.4,3.7,63,0,0,2,21.6,1
+Autre,59,Male,CA,60,Internal Medicine,Private,13,1,729,Autre,2.6,3.2,2.3,4.5,1330,0,0,0,12.5,1
+Autre,56,Female,MI,106,Pediatrics,Medicare,11,4,18,Autre,4.6,1.9,3.9,3.2,430,0,0,2,41.6,1
+Autre,36,Female,TX,101,Neurology,Medicare,12,1,234,Autre,3.3,4.5,4.0,3.7,280,0,0,1,15.7,1
+Autre,52,Male,NY,66,Orthopedics,Medicare,12,0,682,Autre,4.0,3.9,2.6,3.0,278,0,0,3,20.1,1
+Autre,47,Female,OH,72,Internal Medicine,Self-Pay,2,2,191,Autre,1.7,2.7,3.5,2.8,753,0,0,0,30.9,1
+Autre,36,Male,GA,63,Orthopedics,Medicaid,10,2,235,Autre,1.5,2.9,2.6,3.7,1471,0,0,2,22.0,1
+Autre,66,Male,IL,72,Cardiology,Private,14,1,488,Autre,3.2,3.6,2.5,4.9,681,0,0,2,7.3,0
+Autre,68,Male,CA,18,Orthopedics,Medicaid,9,0,295,Autre,1.8,1.7,2.1,3.1,569,0,0,3,34.4,0
+Autre,49,Male,CA,75,Cardiology,Medicare,12,0,53,Autre,3.4,1.7,3.5,4.5,385,0,0,1,35.0,0
+Autre,50,Female,NY,95,Orthopedics,Medicare,0,0,199,Autre,3.3,5.0,4.4,4.5,354,0,0,3,48.1,1
+Autre,48,Female,CA,113,Orthopedics,Private,4,4,439,Autre,3.3,4.3,3.7,3.7,206,0,0,1,20.1,0
+Autre,56,Male,NC,22,Family Medicine,Medicare,5,0,312,Autre,4.9,4.9,4.0,4.1,147,0,0,3,47.6,0
+Autre,51,Female,NY,48,Internal Medicine,Private,9,5,651,Autre,2.9,3.3,4.7,4.3,538,0,0,3,20.8,0
+Autre,33,Male,FL,76,Family Medicine,Medicaid,4,0,344,Autre,4.9,4.9,3.6,2.8,1673,0,0,1,36.9,1
+Autre,43,Female,IL,71,General Practice,Private,12,5,597,Autre,3.2,3.3,2.2,3.1,638,0,0,0,27.1,1
+Autre,45,Female,GA,112,Cardiology,Self-Pay,1,1,406,Autre,4.1,3.5,5.0,4.3,1579,0,0,1,4.1,1
+Autre,53,Female,IL,116,Neurology,Self-Pay,5,1,521,Autre,2.7,1.8,3.6,2.7,709,0,0,1,43.9,1
+Autre,60,Male,NC,51,Cardiology,Medicaid,3,3,61,Autre,4.9,1.8,4.9,4.5,1652,0,0,3,25.3,1
+Autre,85,Male,GA,54,Family Medicine,Medicare,12,5,34,Autre,1.8,4.1,2.3,3.3,410,0,0,1,19.3,1
+Autre,70,Female,GA,97,Pediatrics,Private,7,1,314,Autre,3.4,2.6,4.3,3.7,246,0,0,3,22.9,1
+Autre,68,Male,NC,83,Cardiology,Private,14,5,644,Autre,4.1,4.6,4.7,3.2,1240,0,0,1,11.1,0
+Autre,66,Male,TX,32,Pediatrics,Medicare,4,4,354,Autre,2.0,2.5,4.5,4.3,358,0,0,1,39.6,1
+Autre,31,Female,NY,77,Pediatrics,Medicare,2,0,558,Autre,2.1,2.2,2.3,3.6,389,0,0,0,35.2,1
+Autre,69,Female,IL,52,Internal Medicine,Self-Pay,6,5,473,Autre,2.5,3.8,2.5,3.3,1728,0,0,0,14.1,1
+Autre,35,Female,PA,113,Internal Medicine,Private,9,2,16,Autre,3.9,4.8,2.1,3.9,1521,0,0,2,20.7,1
+Autre,44,Female,MI,63,Neurology,Self-Pay,9,5,713,Autre,2.0,3.4,4.8,3.7,552,0,0,1,38.6,1
+Autre,24,Female,IL,8,Cardiology,Medicare,13,2,272,Autre,3.8,3.1,3.5,2.6,201,0,0,1,44.6,1
+Autre,42,Female,CA,113,Pediatrics,Medicare,13,1,674,Autre,4.8,3.9,3.1,3.5,408,0,0,3,15.6,0
+Autre,35,Female,IL,85,Cardiology,Medicaid,8,2,466,Autre,2.5,1.8,4.1,4.1,1879,0,0,2,13.5,1
+Autre,67,Male,NC,29,Internal Medicine,Private,11,3,332,Autre,4.6,4.6,4.0,3.0,1899,0,0,2,10.4,0
+Autre,68,Male,FL,35,Internal Medicine,Private,9,1,24,Autre,2.6,4.6,3.5,4.6,1670,0,0,0,13.9,0
+Autre,38,Female,FL,76,Internal Medicine,Private,3,0,174,Autre,2.9,2.5,3.7,3.2,1658,0,0,2,44.2,1
+Autre,50,Female,NY,87,Pediatrics,Self-Pay,11,4,389,Autre,4.4,3.4,2.0,3.4,972,0,0,3,3.3,1
+Autre,80,Female,FL,111,Orthopedics,Private,10,4,334,Autre,3.4,4.4,3.6,4.0,604,0,0,2,15.8,1
+Autre,40,Male,FL,106,General Practice,Medicaid,5,2,572,Autre,2.8,2.5,4.5,4.8,1781,0,0,3,14.1,0
+Autre,31,Male,NC,89,Neurology,Medicare,13,5,609,Autre,4.5,1.7,4.2,2.6,277,0,0,3,27.9,1
+Autre,37,Female,FL,80,Orthopedics,Medicaid,6,2,246,Autre,4.8,4.3,3.3,3.1,1693,0,0,1,36.0,0
+Autre,63,Male,FL,16,Orthopedics,Medicaid,13,2,373,Autre,4.5,4.5,2.7,3.9,1656,0,0,3,38.8,1
+Autre,81,Female,IL,3,Cardiology,Medicare,3,3,40,Autre,2.8,3.6,3.8,4.0,66,0,0,3,16.8,1
+Autre,66,Female,NC,49,Orthopedics,Private,1,0,647,Autre,3.1,2.6,4.5,3.8,321,0,0,2,5.5,1
+Autre,18,Male,FL,5,Neurology,Private,6,5,37,Autre,3.6,4.6,3.3,3.2,316,0,0,0,41.0,1
+Autre,61,Male,NC,10,Family Medicine,Medicaid,13,5,251,Autre,1.6,3.2,2.7,4.2,860,0,0,0,12.6,1
+Autre,36,Female,CA,66,Orthopedics,Medicaid,7,1,336,Autre,4.6,4.7,4.6,4.6,55,0,0,2,40.4,1
+Autre,66,Male,IL,32,General Practice,Private,13,5,141,Autre,4.3,1.5,2.9,2.8,1817,0,0,1,21.8,0
+Autre,63,Male,FL,94,Cardiology,Medicaid,3,0,23,Autre,2.0,5.0,4.5,4.0,360,0,0,3,10.6,0
+Autre,38,Male,FL,4,Orthopedics,Self-Pay,9,5,534,Autre,3.6,4.0,3.3,3.7,1012,0,0,1,31.1,1
+Autre,39,Female,PA,36,General Practice,Private,7,5,340,Autre,3.4,1.8,3.5,4.7,1580,0,0,3,21.5,0
+Autre,40,Female,IL,111,Family Medicine,Medicare,1,1,488,Autre,2.1,4.4,4.6,4.8,27,0,0,2,33.1,1
+Autre,44,Male,NY,57,Family Medicine,Medicare,4,2,287,Autre,2.4,4.0,4.5,3.8,117,0,0,1,16.1,1
+Autre,76,Female,IL,103,Family Medicine,Private,12,4,175,Autre,3.4,3.6,3.9,3.9,782,0,0,0,45.0,1
+Autre,52,Male,IL,55,Neurology,Medicaid,3,1,537,Autre,1.7,4.3,2.8,3.3,186,0,0,0,27.0,1
+Autre,21,Male,IL,114,General Practice,Self-Pay,13,0,599,Autre,3.2,5.0,3.3,4.8,1525,0,0,3,36.1,0
+Autre,59,Male,NY,69,Family Medicine,Medicare,12,4,426,Autre,3.5,4.9,3.2,3.8,133,0,0,2,34.1,0
+Autre,63,Male,NC,71,Internal Medicine,Medicaid,2,1,37,Autre,4.1,3.2,4.7,4.1,1380,0,0,0,26.5,0
+Autre,76,Male,FL,24,General Practice,Medicare,8,4,454,Autre,4.5,3.0,4.7,4.9,214,0,0,1,31.4,1
+Autre,67,Male,NC,26,Family Medicine,Private,11,5,372,Autre,4.9,1.6,2.2,4.5,782,0,0,0,37.6,1
+Autre,27,Female,MI,84,Orthopedics,Self-Pay,5,4,264,Autre,2.3,4.1,4.9,3.2,623,0,0,0,25.3,1
+Autre,59,Female,NC,43,Neurology,Medicaid,13,5,351,Autre,4.9,2.1,3.6,3.4,1948,0,0,1,26.8,1
+Autre,23,Female,NY,40,General Practice,Medicare,4,3,436,Autre,3.4,2.9,3.1,3.4,341,0,0,1,41.4,1
+Autre,43,Male,OH,2,Family Medicine,Private,10,0,379,Autre,3.0,4.5,4.2,3.3,1195,0,0,2,31.4,1
+Autre,27,Male,NY,5,Orthopedics,Self-Pay,5,3,174,Autre,4.6,2.4,4.0,4.1,198,0,0,0,41.5,1
+Autre,33,Female,IL,115,Orthopedics,Self-Pay,1,1,301,Autre,3.7,4.9,3.7,3.2,1871,0,0,0,1.8,0
+Autre,63,Male,OH,5,Family Medicine,Private,13,4,208,Autre,4.7,1.6,2.0,2.6,310,0,0,2,38.7,1
+Autre,39,Male,MI,108,General Practice,Private,4,0,503,Autre,3.0,2.1,3.9,4.2,1574,0,0,3,38.0,1
+Autre,71,Male,NY,77,Neurology,Medicaid,12,1,207,Autre,3.3,4.0,2.5,2.6,1638,0,0,1,22.7,0
+Autre,63,Male,FL,94,Neurology,Medicaid,4,4,454,Autre,4.1,4.3,4.3,4.5,85,0,0,1,38.6,1
+Autre,84,Female,NC,32,Cardiology,Private,12,3,451,Autre,2.0,4.6,4.0,3.8,581,0,0,1,33.3,1
+Autre,63,Female,NY,98,Pediatrics,Self-Pay,4,0,701,Autre,4.2,2.7,4.4,3.4,1772,0,0,1,26.3,0
+Autre,49,Male,NY,12,Internal Medicine,Medicaid,6,5,581,Autre,3.2,4.6,3.1,4.2,410,0,0,2,10.3,1
+Autre,66,Female,IL,3,Cardiology,Private,12,1,238,Autre,3.3,4.8,4.5,3.0,953,0,0,1,32.5,0
+Autre,45,Male,CA,73,Family Medicine,Self-Pay,5,5,97,Autre,2.6,4.7,4.7,3.4,1085,0,0,2,21.7,1
+Autre,35,Female,NC,112,Family Medicine,Medicare,4,3,238,Autre,3.2,4.1,2.9,4.5,172,0,0,3,46.5,0
+Autre,77,Male,NY,3,Orthopedics,Medicare,7,3,671,Autre,2.3,3.6,2.8,4.6,408,0,0,1,47.5,1
+Autre,66,Female,FL,15,Pediatrics,Medicaid,11,0,419,Autre,1.8,1.5,2.1,2.6,1854,0,0,2,37.2,1
+Autre,52,Male,PA,100,Family Medicine,Private,12,4,210,Autre,3.4,4.8,3.9,3.2,1453,0,0,1,13.6,0
+Autre,59,Female,CA,112,Pediatrics,Private,15,1,488,Autre,4.0,3.3,4.6,2.8,1550,0,0,2,43.6,1
+Autre,55,Male,NY,33,Neurology,Medicare,4,0,163,Autre,4.3,2.8,2.9,3.2,374,0,0,3,19.0,1
+Autre,35,Female,NY,69,Pediatrics,Self-Pay,15,0,523,Autre,1.9,2.8,5.0,3.9,285,0,0,3,12.3,1
+Autre,49,Male,NC,120,Orthopedics,Self-Pay,15,0,68,Autre,1.8,2.8,3.3,3.8,689,0,0,3,6.6,1
+Autre,45,Female,MI,80,Family Medicine,Medicare,12,1,155,Autre,4.1,3.0,4.1,4.1,470,0,0,2,30.2,1
+Autre,29,Female,FL,92,Orthopedics,Medicare,7,0,25,Autre,4.4,1.6,3.9,3.5,28,0,0,2,39.9,0
+Autre,60,Male,TX,105,Neurology,Medicare,3,1,677,Autre,2.8,2.1,2.2,4.9,489,0,0,1,23.6,1
+Autre,29,Male,NY,28,Pediatrics,Self-Pay,3,0,337,Autre,3.3,4.0,2.3,3.9,1495,0,0,2,34.7,1
+Autre,79,Male,CA,103,General Practice,Self-Pay,7,1,174,Autre,2.7,4.9,3.2,4.6,1334,0,0,1,4.0,0
+Autre,30,Male,FL,52,General Practice,Medicare,8,2,379,Autre,2.6,4.9,5.0,2.9,89,0,0,1,47.8,1
+Autre,47,Male,IL,94,Orthopedics,Medicare,9,4,254,Autre,2.6,2.8,2.8,4.2,472,0,0,2,38.0,0
+Autre,31,Male,MI,37,General Practice,Medicaid,4,4,204,Autre,1.9,4.5,4.9,2.5,273,0,0,0,24.3,1
+Autre,74,Male,OH,94,Internal Medicine,Medicare,3,1,18,Autre,1.8,2.0,2.7,3.8,123,0,0,2,31.7,1
+Autre,33,Female,NC,33,Cardiology,Medicaid,6,4,603,Autre,2.1,1.9,3.3,3.4,1188,0,0,0,7.3,1
+Autre,59,Female,OH,55,General Practice,Self-Pay,5,4,91,Autre,3.6,4.9,3.3,4.5,1082,0,0,0,3.1,1
+Autre,18,Female,CA,82,Pediatrics,Private,13,3,715,Autre,3.6,3.0,4.4,4.4,604,0,0,1,19.6,1
+Autre,65,Female,NY,49,Neurology,Medicare,1,0,703,Autre,3.4,1.6,4.3,3.6,125,0,0,3,15.6,1
+Autre,68,Male,OH,86,General Practice,Medicare,6,4,318,Autre,4.4,4.4,4.1,4.1,443,0,0,3,12.0,1
+Autre,71,Male,NC,53,Pediatrics,Medicare,6,3,615,Autre,4.7,3.5,2.7,3.6,300,0,0,2,7.2,1
+Autre,70,Male,FL,34,Orthopedics,Medicaid,6,2,372,Autre,3.1,2.7,3.5,3.8,1007,0,0,0,30.2,1
+Autre,65,Male,FL,94,Cardiology,Medicaid,2,1,362,Autre,4.7,4.5,3.7,3.3,1980,0,0,2,27.2,1
+Autre,52,Male,FL,47,Family Medicine,Private,7,4,293,Autre,5.0,1.7,4.8,3.0,1011,0,0,0,6.7,1
+Autre,75,Male,MI,57,Internal Medicine,Medicare,11,4,362,Autre,3.0,3.4,2.3,4.6,119,0,0,0,31.3,1
+Autre,64,Female,CA,84,Internal Medicine,Private,15,5,369,Autre,2.1,3.8,3.4,3.6,738,0,0,1,45.7,1
+Autre,56,Female,PA,50,Cardiology,Private,0,0,462,Autre,5.0,4.7,2.1,5.0,1232,0,0,1,1.5,1
+Autre,42,Male,OH,36,Family Medicine,Private,15,0,628,Autre,4.1,3.1,4.0,4.9,411,0,0,1,24.0,0
+Autre,52,Female,PA,101,Neurology,Medicaid,13,0,244,Autre,2.9,4.7,2.7,3.9,1112,0,0,3,45.3,1
+Autre,19,Female,TX,111,Internal Medicine,Private,10,2,248,Autre,2.1,2.9,3.9,3.4,747,0,0,1,27.6,1
+Autre,83,Female,NC,55,General Practice,Self-Pay,7,1,164,Autre,3.8,4.9,4.1,4.4,1916,0,0,3,43.2,1
+Autre,49,Female,GA,46,General Practice,Medicare,6,1,294,Autre,2.7,2.3,4.9,2.5,43,0,0,3,12.7,0
+Autre,54,Female,NY,36,Neurology,Self-Pay,3,1,17,Autre,1.9,2.7,4.4,3.7,1653,0,0,0,0.7,1
+Autre,71,Female,TX,80,Family Medicine,Self-Pay,7,3,335,Autre,3.9,3.8,3.7,3.9,1679,0,0,2,29.5,1
+Autre,23,Male,OH,84,Internal Medicine,Medicare,6,5,286,Autre,4.6,4.3,3.3,3.3,260,0,0,0,47.2,0
+Autre,54,Male,NY,39,General Practice,Medicare,14,1,368,Autre,3.9,3.6,2.8,2.8,36,0,0,0,40.1,1
+Autre,45,Male,FL,111,General Practice,Medicare,0,0,396,Autre,4.7,3.7,3.9,2.9,96,0,0,3,17.4,0
+Autre,41,Female,FL,84,Family Medicine,Medicare,4,0,388,Autre,4.2,3.1,4.6,3.1,143,0,0,1,6.7,0
+Autre,58,Female,MI,2,Internal Medicine,Private,12,1,373,Autre,4.1,3.6,3.6,4.9,427,0,0,3,8.1,1
+Autre,19,Male,TX,120,Orthopedics,Medicare,7,4,561,Autre,4.8,2.5,3.4,4.6,435,0,0,1,5.6,1
+Autre,60,Male,MI,105,Family Medicine,Medicaid,2,1,468,Autre,2.0,2.4,2.4,4.4,1207,0,0,3,11.4,1
+Autre,49,Male,FL,13,Family Medicine,Self-Pay,8,4,479,Autre,3.5,4.4,2.4,3.3,1616,0,0,1,43.0,1
+Autre,38,Female,FL,81,Neurology,Medicare,14,5,617,Autre,3.4,2.0,3.7,4.2,64,0,0,0,30.5,1
+Autre,55,Male,NY,9,Neurology,Medicaid,14,2,427,Autre,2.2,3.4,2.2,3.2,169,0,0,1,39.2,1
+Autre,58,Female,NC,39,General Practice,Medicare,15,1,526,Autre,4.1,1.7,3.9,2.9,256,0,0,2,4.5,1
+Autre,57,Female,CA,117,Pediatrics,Private,0,0,551,Autre,2.1,3.6,2.6,3.8,1012,0,0,0,40.9,1
+Autre,72,Female,GA,14,Orthopedics,Medicare,8,1,592,Autre,4.0,3.2,3.8,3.1,254,0,0,3,34.3,0
+Autre,23,Female,FL,111,Internal Medicine,Self-Pay,4,4,290,Autre,3.4,3.8,2.9,3.4,785,0,0,2,9.4,1
+Autre,18,Female,TX,30,Neurology,Private,10,0,597,Autre,2.9,2.0,3.1,3.0,955,0,0,1,16.9,1
+Autre,73,Male,FL,86,Cardiology,Self-Pay,4,0,301,Autre,4.9,1.5,2.7,4.1,1611,0,0,3,3.1,0
+Autre,33,Male,GA,95,Orthopedics,Medicare,7,0,594,Autre,1.8,2.7,3.0,2.6,444,0,0,2,49.4,0
+Autre,42,Male,NY,33,Cardiology,Medicaid,11,0,594,Autre,3.6,4.6,4.1,3.2,1893,0,0,2,27.9,1
+Autre,33,Female,PA,90,Orthopedics,Self-Pay,9,5,715,Autre,4.7,4.2,4.9,3.5,1095,0,0,2,7.7,1
+Autre,63,Female,MI,117,Cardiology,Private,0,0,231,Autre,1.8,3.7,3.9,4.6,255,0,0,1,38.7,1
+Autre,39,Male,TX,110,Orthopedics,Self-Pay,11,3,684,Autre,4.1,3.2,3.1,4.1,1756,0,0,0,23.6,1
+Autre,42,Female,TX,61,General Practice,Medicaid,7,0,145,Autre,1.9,3.7,2.5,3.6,1453,0,0,2,10.5,1
+Autre,41,Male,NC,9,Pediatrics,Self-Pay,6,2,407,Autre,4.9,1.6,3.2,2.5,1488,0,0,3,21.2,1
+Autre,66,Female,NC,117,Neurology,Private,0,0,551,Autre,3.7,4.1,4.1,4.8,1342,0,0,0,31.0,0
+Autre,55,Male,PA,15,Internal Medicine,Medicaid,7,4,381,Autre,2.3,2.2,4.8,2.6,1554,0,0,3,46.8,1
+Autre,61,Female,GA,102,Neurology,Private,15,3,204,Autre,3.3,3.6,4.1,4.8,593,0,0,0,2.6,1
+Autre,36,Male,GA,117,Orthopedics,Self-Pay,10,3,36,Autre,3.0,1.6,4.3,3.4,280,0,0,3,2.3,0
+Autre,66,Female,NC,12,Cardiology,Medicare,7,2,331,Autre,3.2,3.6,4.4,4.1,72,0,0,1,2.8,1
+Autre,42,Female,PA,14,Cardiology,Medicare,4,2,155,Autre,2.4,2.9,3.4,3.3,480,0,0,3,27.0,1
+Autre,36,Female,CA,59,Cardiology,Self-Pay,14,1,541,Autre,3.0,3.5,2.3,4.5,1871,0,0,0,27.8,1
+Autre,71,Female,NC,115,Neurology,Self-Pay,13,5,19,Autre,3.9,4.0,4.0,3.0,289,0,0,3,6.9,1
+Autre,63,Male,NC,60,Neurology,Medicaid,8,5,616,Autre,4.1,4.1,3.6,4.4,1230,0,0,0,43.3,1
+Autre,58,Male,NC,1,Orthopedics,Self-Pay,14,4,126,Autre,2.7,3.6,3.7,2.6,1713,0,0,2,40.3,1
+Autre,37,Male,NY,52,Cardiology,Private,5,0,259,Autre,3.6,2.3,2.8,3.8,1080,0,0,3,37.7,0
+Autre,56,Male,NC,70,Pediatrics,Self-Pay,15,2,636,Autre,2.2,2.8,2.2,3.2,1205,0,0,3,40.5,1
+Autre,51,Male,OH,71,Internal Medicine,Medicaid,1,0,546,Autre,4.6,2.0,3.0,3.5,1963,0,0,3,29.6,0
+Autre,43,Male,TX,94,General Practice,Self-Pay,15,1,10,Autre,4.9,4.4,3.7,3.4,301,0,0,2,28.9,0
+Autre,59,Female,CA,80,Pediatrics,Private,10,2,82,Autre,4.7,3.9,4.9,2.9,1836,0,0,0,47.8,0
+Autre,22,Male,GA,60,Orthopedics,Private,9,3,702,Autre,2.9,4.3,4.7,3.9,1802,0,0,0,46.5,1
+Autre,66,Male,NC,109,Neurology,Medicaid,6,1,667,Autre,1.6,3.8,2.8,4.5,458,0,0,2,31.7,1
+Autre,85,Female,CA,72,Cardiology,Self-Pay,5,1,620,Autre,2.5,3.4,3.2,3.7,964,0,0,3,14.8,0
+Autre,71,Male,PA,79,Family Medicine,Self-Pay,4,0,29,Autre,4.4,2.7,2.8,2.7,332,0,0,0,14.9,1
+Autre,33,Male,FL,51,Internal Medicine,Private,0,0,489,Autre,2.0,2.5,4.5,4.0,774,0,0,2,44.8,0
+Autre,51,Male,CA,120,Cardiology,Medicaid,1,1,419,Autre,3.3,4.0,2.5,3.7,1058,0,0,1,24.7,1
+Autre,67,Female,NY,70,Internal Medicine,Self-Pay,14,4,658,Autre,3.4,3.1,3.4,4.2,405,0,0,1,2.1,0
+Autre,65,Female,FL,118,Neurology,Private,9,5,363,Autre,2.7,2.9,4.6,3.9,818,0,0,2,47.2,0
+Autre,43,Male,FL,45,Cardiology,Private,5,5,657,Autre,2.5,2.4,3.9,2.8,1671,0,0,3,40.3,1
+Autre,65,Female,IL,82,Orthopedics,Medicaid,8,0,728,Autre,2.2,4.8,3.5,2.6,398,0,0,1,1.6,0
+Autre,70,Female,NC,51,Pediatrics,Self-Pay,14,0,1,Autre,2.3,1.7,4.2,3.6,595,0,0,0,11.9,0
+Autre,71,Female,NY,21,General Practice,Private,0,0,45,Autre,3.4,4.2,4.2,3.2,1723,0,0,1,0.9,1
+Autre,58,Male,PA,52,Internal Medicine,Self-Pay,14,4,214,Autre,4.8,2.8,4.7,3.8,1237,0,0,0,11.0,1
+Autre,67,Female,MI,22,Pediatrics,Private,6,1,721,Autre,3.8,2.0,4.6,3.4,659,0,0,2,14.5,1
+Autre,32,Female,NC,42,Neurology,Medicare,9,0,493,Autre,4.1,2.7,3.8,4.7,234,0,0,3,37.6,1
+Autre,55,Male,GA,19,Internal Medicine,Medicare,0,0,693,Autre,3.3,2.1,4.6,3.2,48,0,0,1,2.7,1
+Autre,41,Male,NC,87,Orthopedics,Medicare,10,3,245,Autre,4.5,2.8,2.5,3.3,42,0,0,3,2.1,1
+Autre,85,Male,PA,48,Internal Medicine,Private,1,0,29,Autre,3.7,1.7,2.4,4.0,1601,0,0,3,23.0,1
+Autre,44,Male,CA,113,Family Medicine,Private,5,0,725,Autre,5.0,3.6,4.7,4.4,1245,0,0,0,29.5,1
+Autre,31,Male,NC,78,Internal Medicine,Medicare,8,2,180,Autre,3.9,1.8,2.4,2.9,268,0,0,0,42.6,1
+Autre,45,Female,GA,69,Internal Medicine,Private,6,4,352,Autre,4.2,2.8,3.5,4.6,1257,0,0,3,15.4,1
+Autre,37,Male,NC,91,Family Medicine,Medicare,9,4,494,Autre,3.9,2.7,3.0,2.7,50,0,0,3,2.6,0
+Autre,69,Female,NY,5,Internal Medicine,Private,3,0,315,Autre,1.7,3.2,3.6,4.2,848,0,0,1,38.8,1
+Autre,63,Female,NC,69,Family Medicine,Private,6,2,675,Autre,2.3,3.4,4.0,4.9,1310,0,0,1,48.2,1
